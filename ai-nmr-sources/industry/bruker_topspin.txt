@@ -1,0 +1,156 @@
+TopSpin | NMR Data Analysis | Bruker
+
+TopSpin | NMR Data Analysis | Bruker
+EN
+My Bruker
+Contact Expert
+Products &amp; Solutions
+Applications
+Services &amp; Support
+News &amp; Events
+About
+Careers
+Please use at least 2 characters (you are currently using 1 character)
+Languages
+Deutsch
+English
+Español
+Italiano
+Polski
+Português
+Русский
+中文
+日本語
+한국어
+NMR Software
+TopSpin
+Get the most out of your Bruker NMR instrument with TopSpin software for both routine and advanced NMR acquisition and analysis.
+TopSpin 5 – Streamline Tasks. Focus on Your Science
+TopSpin 5.1.0 takes the next step in the evolution of the TopSpin 5 platform, bringing further improvements in usability, automation, stability, and NMR workflow efficiency. Building on the introduction of SpinPilot and Bruker BioSpin IAM in TopSpin 5.0.0, the new release further refines acquisition, processing, and spectrometer control for a more streamlined day-to-day user experience.
+Download
+Highlights of TopSpin 5.1.0 include:
+TopChat provides AI-powered assistance for working with TopSpin, from answering questions to supporting NMR workflows and data analysis.
+Further enhancements to SpinPilot acquisition and automation workflows
+Improved usability and workflow efficiency throughout TopSpin
+Enhancements to acquisition, processing, and spectrometer control
+Continued integration of Bruker BioSpin Identity and Access Management (IAM)
+Improved stability and reliability based on feedback from TopSpin 5.0.0
+Numerous additional enhancements and bug fixes, documented in the TopSpin 5.1.0 release letter
+TopSpin 5.1.0 for Spectrometer Control has been tested and validated on Windows 11 and Alma Linux 9.8.
+Smart Acquisition
+Get high quality data in short time due to effective workflows.
+Advanced Processing
+Profit from fast and flexible algorithms for processing and analysis of NMR data/spectra.
+Modular Application Platform
+Leverage a wide range of add-ons.
+Intelligent Assistance
+Work more efficiently with AI-supported workflows for NMR setup and analysis.
+TopSpin® is Bruker's standard NMR software used in a wide range of workflows. Starting with the control of the spectrometer up to the processing and analysis of multidimensional NMR spectra. The acquisition interface provides easy access to vast NMR experiment libraries including standard Bruker pulse sequences and user generated experiment libraries, for both routine and advanced NMR users. TopSpin provides numerous options for setting up and optimizing NMR experiments, making the setup of sophisticated experiments simple and efficient. For users who must be compliant with the GxP regulations, the software supports the various principles of data integrity.
+TopSpin® offers a fully workflow-oriented user interface and leverages the latest 64-bit features of modern Windows / AlmaLinux / macOS operating systems for optimal performance. The software is designed to accelerate the operation and throughput of sample analysis for increased cost efficiency.
+Get an Industrial / Pharma processing license:
+Get a License
+Get a free academic processing license:
+Get free license
+TopSpin Goes AI
+Meet TopChat, your AI assistant within the TopSpin® NMR software environment. Need help with an acquisition? Looking for the right command or functionality? Or have a question about your NMR workflow? TopChat provides guidance directly within TopSpin, giving users convenient access to information when and where they need it.
+From answering questions to helping users navigate TopSpin’s extensive capabilities, TopChat brings AI-powered assistance into the everyday NMR workflow, so users can spend less time searching for information and more time focusing on their work.
+Download the Whitepaper
+Explore how TopChat brings AI-assisted access to Bruker knowledge directly into TopSpin 5.1.0. The application note covers the underlying Retrieval-Augmented Generation approach, source traceability, practical NMR use cases, prompt optimization, model options, customization possibilities, multilingual support, and data-privacy considerations.
+DOWNLOAD PDF
+TopSpin Features
+AI-assisted guidance with TopChat , providing direct access to TopSpin knowledge, multilingual support, traceable sources, and the option to extend the knowledge base with your own documentation.
+Assisted NMR acquisition , including experiment selection, advanced non-uniform sampling (NUS), bioTop, and the TopSolids method development environment.
+Flexible task automation and scripting for customized NMR workflows.
+GxP-ready functionality supporting data integrity and compliance with audit trails, electronic signatures, and auto-archiving.
+Unlimited offline processing for flexible NMR data processing and analysis.
+Comprehensive NMR analysis tools , including structure elucidation with CMC-se™, small molecule characterization, solid-state NMR, and dynamic NMR.
+Educational tools and resources to support the training of future NMR users.
+Benefits
+One environment from acquisition to analysis , with comprehensive tools for controlling the spectrometer, acquiring, processing, displaying, and analyzing NMR data.
+Expertise at your fingertips with TopChat , helping users find answers, understand TopSpin functionality and get guidance on NMR workflows without leaving the software environment. TopChat supports both quick lookups and broader questions.
+Efficient workflows for users at different experience levels , combining guided functionality for less experienced users with the flexibility and depth required by NMR experts.
+Greater productivity and instrument utilization through streamlined workflows, automation, and efficient sample processing.
+Applications
+TopSpin Python Interface
+Python is the most popular programming language in the scientific community.
+The Python Package Index (PyPI), the official repository for third-party Python
+software, contains more than 290,000 packages with a wide range of features.
+Read More
+Non-Uniform Sampling (NUS) with TopSpin
+Non-Uniform Sampling (NUS) is an acquisition method for NMR experiments with two or more dimensions
+Read More
+TopSpin Educational Package
+This free academia license includes several tools supporting the understanding of NMR experiments and the analysis of the acquired data.
+Read More
+Advanced Chemical Profiling 2.0
+Data processing, interpretation, and automatic report generation are crucial steps in recurring tasks such as formulation screening within the chemical manufacturing industry. Bruker’s new Avance Chemical Profiling Modules simplifies these tasks.
+Read More
+TopChat: Bruker Knowledge at Your Fingertips - An AI Assistant Built into TopSpin 5.1.0
+Learn how TopChat brings Bruker knowledge directly into TopSpin 5.1.0, providing fast, source-traceable answers for NMR workflows, command explanations, troubleshooting, and instrument operation.
+Read More
+Experiment Selector - Intuitive acquisition setup: The parameter available in TopSpin sets have been categorized and displayed as a tree. Only one mouse click is required to prepare an experiment based on the selected parameter set. The spectrometer user can create their own personal selector that matches their preferences.
+Topspin includes rich set of tools supporting the setup and design of experiments using shaped pulses. The detailed behavior of such pulses can be visualized, for example, as magnetization motion or excitation profile.
+TopSpin includes many advanced visualization features like common cursor correlating the signals in all spectra shown.
+Topspin for processing is available for Windows, Linux and macOS. The user interface is highly customizable. You may add your own flow bars or toolbar buttons. The spectra display may be also adapted according to your preferences.
+Specifications
+Supported Operating Systems
+64-bit operating system required for TopSpin
+Windows 10, 11 or Alma Linux 9.4 required for spectrometer control. CentOS 7 is also supported, however it reaches its end of live at June 30 2024.
+Processing version of TopSpin are available for Windows 10, 11 and macOS
+Detailed list of supported operating systems is available here  (requires login)
+Detailed information about licences and more can be found in the TopSpin FAQ
+Go to FAQ
+Accessories
+SpinPilot Automation Software
+Smarter NMR automation with SpinPilot: intuitive workflows, secure user management, and seamless TopSpin 5 integration.
+Read More
+IconNMR
+Integrated into TopSpin, IconNMR™ allows fully automated acquisition and processing and is the ideal solutions for labs with large numbers of samples or many user accessing the spectrometer.
+Read More
+bioTop
+Designed to simplify biomolecular NMR, BioTop automates tasks based on user experience level. The software optimizes and maintains consistency for commonly used and shared parameters
+Read More
+TopSolids
+Automated spectrometer adjustment together with a comprehensive range of pre-defined protocols guarantees optimum spectral quality and high productivity for both expert and novice users
+Read More
+Please add a Collection ID
+Webinars
+On Demand Session - June 16, 2026
+SpinPilot – The Future of NMR Automation
+Discover SpinPilot, the modern successor to IconNMR, streamlining NMR automation with web-based control and secure user management.
+On-Demand
+Deep Learning Based Phase and Baseline Correction on NMR Spectra
+Bruker's commitment in developing artificial intelligence based NMR applications has led to a new function available in TopSpin: the automatic simultaneous phase and baseline correction of 1H NMR spectra.
+On-Demand
+TopSpin News: Python 3 Interface, User Experience and Acquisition Improvements
+In this webinar, we would like to present the latest developments in TopSpin. The main focus will be on the new Python 3 interface, including a preview of the upcoming TopSpin 4.2 release.
+On Demand Session - June 24, 2026
+Advancing Laboratory Efficiency with Connected NMR Workflows and Digital Integration
+Industrial laboratories are under increasing pressure to deliver reliable and operator-independent analytical results faster, with fewer manual steps and across globally distributed sites.
+More Information about TopSpin
+Improving Phase and Baseline Correction: An Extended Algorithm for 1D NMR Spectra in TopSpin 5
+SpinPilot - Automation Software for NMR Labs
+Automatic Peak Picking in 2D NMR Spectra Using Neural Networks
+Accuracy and Long-Term Stability of qNMR Methods with External Calibration
+TopSpin command “sigreg": Deep-Learning Based Signal Region Detection in 1H NMR Spectra
+TopSpin command “apbk": Deep-Learning Based Phase and Baseline Correction of 1H NMR Spectra
+TopSpin command “mldcon": Deep-Learning Based Signal Deconvolution in 1H NMR Spectra
+Exploring 2D HSQC NMR - Application Note
+LabScape
+Service &amp; Life Cycle Support for Magnetic Resonance and Preclinical Imaging
+Bruker’s commitment to provide customers with unparalleled help throughout the buying cycle, from initial inquiry to evaluation, installation, and the lifetime of the instrument is now characterized by the LabScape service concept.
+LabScape Maintenance Agreements, On-Site On-Demand and Enhance Your Lab are designed to offer a new approach to maintenance and service for the modern laboratory
+Download LabScape Brochure
+You need to accept cookies to play this video.
+Contact Information
+Contact Form
+Contact Sales
+Learn more about our Magnetic Resonance and Preclinical Imaging products and solutions.
+Contact Sales
+Contact Form
+Contact Customer Support
+For technical service, please contact our Magnetic Resonance and Preclinical Imaging customer support centers.
+Create a Service Request
+© Copyright Bruker 2026
+Imprint
+UKMSA

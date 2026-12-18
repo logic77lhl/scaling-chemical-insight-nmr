@@ -1,0 +1,61 @@
+Public alpha | Spectra by ROMBO AI
+
+Public alpha | Spectra by ROMBO AI
+Optional analytics cookies. We do not send form fields or sample data. Cookie notice
+Reject
+Accept
+Skip to content
+Spectra
+by ROMBO AI
+Use cases
+Security
+Pricing
+Docs
+Try
+Menu
+Use cases
+Security
+Pricing
+Docs
+Try
+Home
+Changelog
+Public alpha
+14 September 2026 · 0.6.0-alpha
+Public alpha
+Spectra is publicly reachable as version 0.6.0-alpha, with self-service login and a four-step NMR identification workflow.
+Added
+Public web application at https://app.spectra.rombo.ai
+Self-service authentication via email, passkey, or Google
+Compound identification from 1H and 13C data
+Named source families: Bruker, JEOL, Varian, and JCAMP-DX
+Four-step workflow: load, retrieve, validate against physics, review evidence
+Improved
+Product naming is Spectra by ROMBO AI (auth screens also use Spectra AI)
+Known limitations
+Public alpha ( 0.6.0-alpha )
+Broader format matrices are not documented
+Product
+Pricing
+Sample analysis
+Changelog
+Documentation
+Docs home
+Supported data
+Data handling
+Limitations
+FAQ
+Research
+Research and methodology
+ROSE foundation model
+ChemRxiv preprint
+Company
+ROMBO AI website
+GitHub
+Legal
+Terms
+Security
+Spectra by ROMBO AI · © 2026 ROMBO AI S.r.l.
+Open Campus, SS 195 KM 2,300, 09123 Cagliari, Italy
+VAT IT03533390922
+ROMBO AI website

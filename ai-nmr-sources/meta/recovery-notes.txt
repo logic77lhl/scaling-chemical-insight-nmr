@@ -1,0 +1,18 @@
+PAPERS — failed PDF replaced with open-access full text
+prism: papers/prism_pmc_article.html (PMC 274943B), papers/prism_anie_2026_fulltext.xml (JATS 183431B) — full text via EuropePMC
+mmst: papers/mmst_pmc_article.html (PMC 181879B), papers/mmst_anie_2026_fulltext.xml (JATS 95981B) — full text via EuropePMC
+rose/blind/magnet/nmrarena/chemstructllm: ChemRxiv cloudflare-blocked; code repos saved; full text pending
+nmrmind/jcim_review/aip_review: closed access; EuropePMC metadata only
+nmrchallenge: mdsoar download was a Cloudflare challenge page; removed; now trying chemrxiv OA
+nmrnet: only landing HTML (paywalled PDF)
+
+INDUSTRY — saved via curl/web_fetch
+etc portfolio: industry/etconsortium_portfolio.html (5281B, web_fetch text in notes)
+bruker ENC 2026 press: ir.bruker.com cloudflare; page not found on webFetch
+rowan blog: substack timeout; rowan_nmr.html main product page saved
+acd_*: acdlabs.com 403; syngenta case study pdf blocked
+sigma_chemistwin: sigmaaldrich.com timeout; 0B
+
+CODE
+az_hsqc: codeload 17.7MB truncated, range unsupported; git clone running
+other 9 zips verified with tar -tf

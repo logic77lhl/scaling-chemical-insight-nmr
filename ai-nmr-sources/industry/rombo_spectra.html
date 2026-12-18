@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <!-- Google tag (gtag.js) - GA4 + Google Ads -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNBF12R3GQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'granted',
+        'wait_for_update': 500
+      });
+
+      gtag('js', new Date());
+
+      // ── AI referral detection ────────────────────────────────────────────
+      // Classifies the visit source against known LLM assistants so we can
+      // measure traffic from AI surfaces in GA4 (Reports → Acquisition →
+      // Channel groupings → custom "AI Assistants" group).
+      var __ai_source = (function () {
+        try {
+          var ref = (document.referrer || '').toLowerCase();
+          var qs  = (location.search || '').toLowerCase();
+          var ai_hosts = [
+            'chatgpt.com', 'chat.openai.com', 'openai.com',
+            'perplexity.ai', 'www.perplexity.ai',
+            'gemini.google.com', 'bard.google.com',
+            'copilot.microsoft.com', 'bing.com/chat',
+            'you.com', 'claude.ai', 'anthropic.com',
+            'duckduckgo.com/aichat',
+            'meta.ai', 'mistral.ai'
+          ];
+          for (var i = 0; i < ai_hosts.length; i++) {
+            if (ref.indexOf(ai_hosts[i]) !== -1) return ai_hosts[i];
+          }
+          if (qs.indexOf('utm_source=chatgpt') !== -1)   return 'chatgpt.com';
+          if (qs.indexOf('utm_source=perplexity') !== -1) return 'perplexity.ai';
+          if (qs.indexOf('utm_source=copilot') !== -1)   return 'copilot.microsoft.com';
+          if (qs.indexOf('utm_source=gemini') !== -1)    return 'gemini.google.com';
+          if (qs.indexOf('utm_source=claude') !== -1)    return 'claude.ai';
+          return null;
+        } catch (e) { return null; }
+      })();
+
+      // Google Analytics 4
+      gtag('config', 'G-HNBF12R3GQ', {
+        'anonymize_ip': true,
+        'cookie_flags': 'SameSite=None;Secure'
+      });
+
+      // Custom event + user properties for AI referrals (visible in GA4
+      // explorations and used to build a custom channel grouping).
+      if (__ai_source) {
+        gtag('set', 'user_properties', { ai_referrer: __ai_source });
+        gtag('event', 'ai_assistant_referral', {
+          ai_source: __ai_source,
+          page_location: location.href,
+          page_referrer: document.referrer || ''
+        });
+      }
+
+      // Google Ads conversion tracking
+      // Note: Browser cross-origin frame warnings may appear but are harmless - Google uses
+      // cross-origin iframes for tracking which triggers browser security checks.
+      gtag('config', 'AW-17223867024', {
+        'anonymize_ip': true,
+        'cookie_flags': 'SameSite=None;Secure'
+      });
+    </script>
+    
+
+    
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () {
+          (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "s41g100uv8");
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      window.__romboEvents = window.__romboEvents || [];
+      window.romboTrack = function (eventName, params) {
+        var payload = Object.assign({
+          page_location: location.href,
+          page_path: location.pathname
+        }, params || {});
+        window.__romboEvents.push({ event: eventName, params: payload });
+        if (typeof gtag === "function") {
+          gtag("event", eventName, payload);
+        } else {
+          window.dataLayer.push(Object.assign({ event: eventName }, payload));
+        }
+      };
+    </script>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#090C23">
+    <meta name="rombo-page-type" content="spectra">
+
+    <!-- Preconnect: only the 2 most critical origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+    
+    <link rel="dns-prefetch" href="//www.googletagmanager.com">
+    <link rel="dns-prefetch" href="//www.clarity.ms">
+    
+
+    <!-- Fonts: load only needed weights, swap for fast render -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&display=swap">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/custom/style.css">
+    <link rel="stylesheet" href="/css/custom/responsive.css">
+    <link rel="stylesheet" href="/css/custom/scrollbar.css">
+    <link rel="stylesheet" href="/css/custom/newsletter.css"><script>
+      (function () {
+        if (location.hostname === "www.rombo.ai") {
+          location.replace("https://rombo.ai" + location.pathname + location.search + location.hash);
+        }
+      })();
+    </script>
+    <title>Spectra Agent — AI Agent for NMR Analysis | Rombo AI</title>
+    <meta name="description" content="Spectra is Rombo AI's NMR agent: upload a spectrum, get ranked candidate structures with confidence scores, and keep chemists in control.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://rombo.ai/spectra/">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Rombo AI">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Spectra Agent — AI Agent for NMR Analysis | Rombo AI">
+    <meta property="og:description" content="Spectra is Rombo AI's NMR agent: upload a spectrum, get ranked candidate structures with confidence scores, and keep chemists in control.">
+    <meta property="og:url" content="https://rombo.ai/spectra/">
+    <meta property="og:image" content="https://rombo.ai/img/molecule-technology.png">
+    <meta property="og:image:alt" content="Spectra, the Rombo AI agent for NMR analysis">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Spectra Agent — AI Agent for NMR Analysis | Rombo AI">
+    <meta name="twitter:description" content="Spectra is Rombo AI's NMR agent: upload a spectrum, get ranked candidate structures with confidence scores, and keep chemists in control.">
+    <meta name="twitter:image" content="https://rombo.ai/img/molecule-technology.png">
+    <meta name="twitter:image:alt" content="Spectra, the Rombo AI agent for NMR analysis">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="manifest" href="/img/site.webmanifest">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.css"
+          integrity="sha384-nA7usz4cMKo7RylsCZnpe0V9qx5X7sa011o0OrDzrKUE7Ero1gB48Fjaw6SFxVZe" crossorigin="anonymous"
+          media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.css"
+          integrity="sha384-nA7usz4cMKo7RylsCZnpe0V9qx5X7sa011o0OrDzrKUE7Ero1gB48Fjaw6SFxVZe" crossorigin="anonymous"></noscript>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://rombo.ai/#organization",
+      "name": "Rombo AI",
+      "legalName": "Rombo AI S.r.l.",
+      "url": "https://rombo.ai/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://rombo.ai/img/romboai-04-1-2.png",
+        "width": 200,
+        "height": 79
+      },
+      "image": "https://rombo.ai/img/romboai-04-1-2.png",
+      "description": "AI-driven spectral and chemical analysis with Low Field NMR and machine learning.",
+      "foundingDate": "2023",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Cagliari, Italy"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Open Campus, Strada Statale 195 Km 2.300",
+        "addressLocality": "Cagliari",
+        "addressRegion": "Sardinia",
+        "postalCode": "09123",
+        "addressCountry": "IT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.2293491,
+        "longitude": 9.073249
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+39 352 064 8081",
+          "availableLanguage": ["English", "Italian"],
+          "areaServed": ["EU","Worldwide"]
+        }
+      ],
+      "areaServed": ["EU","Worldwide"],
+      "knowsAbout": ["Low-field NMR","Quantitative NMR","Benchtop NMR","Spectral analysis","Machine learning","Deep learning","Foundation models","Crude oil analysis","Transformer mineral oil analysis","Materials chemistry","AutoML"],
+      "industry": ["Artificial Intelligence","Spectroscopy","Industrial Analytics"],
+      "founder": [{
+          "@type": "Person",
+          "@id": "https://rombo.ai/author/andrea-zanda/#person",
+          "name": "Andrea Zanda",
+          "jobTitle": "CEO & Co-founder",
+          "url": "https://rombo.ai/author/andrea-zanda/","sameAs": ["https://www.linkedin.com/in/andreazanda/"]},{
+          "@type": "Person",
+          "@id": "https://rombo.ai/author/carmine-mattia/#person",
+          "name": "Carmine Mattia",
+          "jobTitle": "CTO & Co-founder",
+          "url": "https://rombo.ai/author/carmine-mattia/"}
+      ],
+      "sameAs": ["https://www.linkedin.com/company/rombo-ai/","https://github.com/romboai/rose-1h-nmr","https://huggingface.co/romboai/rose-1h-nmr"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rombo.ai/#website",
+      "name": "Rombo AI",
+      "url": "https://rombo.ai/",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://rombo.ai/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rombo.ai/spectra/#webpage",
+      "url": "https://rombo.ai/spectra/",
+      "name": "Spectra Agent — AI Agent for NMR Analysis | Rombo AI",
+      "isPartOf": { "@id": "https://rombo.ai/#website" },
+      "inLanguage": "en",
+      "description": "Spectra is Rombo AI's NMR agent: upload a spectrum, get ranked candidate structures with confidence scores, and keep chemists in control.",
+      "dateModified": "2026-09-15T00:00:00+02:00",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://rombo.ai/img/molecule-technology.png"
+      },
+      "breadcrumb": { "@id": "https://rombo.ai/spectra/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://rombo.ai/spectra/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rombo.ai/"
+        },{
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spectra Agent",
+          "item": "https://rombo.ai/spectra/"
+        }
+      ]
+    }]
+}
+</script>
+
+</head>
+
+<body>
+
+<button id="UpBtn" class="up-btn d-none" aria-label="Back to top"><span>
+		<svg xmlns="http://www.w3.org/2000/svg" width="23.721" height="28.513" viewBox="0 0 28.513 23.721" aria-hidden="true" focusable="false">
+			<g id="right-arrow" transform="translate(0 0)">
+			<g id="Group_22" data-name="Group 22" transform="translate(0 0) rotate(-90)">
+				<path id="Path_1869" data-name="Path 1869"
+                      d="M28.057,52.1,17.76,41.8a1.565,1.565,0,0,0-2.207,0l-.935.935a1.549,1.549,0,0,0-.456,1.1,1.58,1.58,0,0,0,.456,1.116l6.007,6.02H1.54A1.523,1.523,0,0,0,0,52.511v1.322a1.581,1.581,0,0,0,1.54,1.6H20.694l-6.075,6.054a1.545,1.545,0,0,0,0,2.191l.935.932a1.565,1.565,0,0,0,2.207,0l10.3-10.3a1.574,1.574,0,0,0,0-2.215Z"
+                      transform="translate(-29 -40.346)" fill="#fff"/>
+			</g>
+			</g>
+		</svg>
+		</span>
+</button>
+
+<!-- Menu --><a class="skip-link" href="#main-content">Skip to content</a>
+
+<nav class="container-fluid navbar fixed-top navbar-expand-md navbar-light custom-shadow" style="max-height: 58px; background:#090C2333;">
+    <div class="container custom-container">
+        <!-- Logo -->
+        <a class="navbar-brand" style="padding-left: 10px; padding-bottom: 5px" href="/">
+            <img src="/img/logo-1.svg" alt="Rombo AI Logo" class="img-fluid" >
+        </a>
+        <!-- Toggler/collapsible Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Navbar links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto nev-mobile">
+                <li class="nav-item">
+                    <a class="nav-link menu-item text-white" href="/about/">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link menu-item text-white dropdown-toggle active"
+                       href="#"
+                       id="productsDropdown"
+                       role="button"
+                       data-bs-toggle="dropdown"
+                       aria-expanded="false" aria-current="true">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="productsDropdown">
+                        <li>
+                            <a class="dropdown-item" href="/product/">
+                                Rombo AI Platform
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item active" href="/spectra/" aria-current="page">
+                                Spectra
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link menu-item text-white dropdown-toggle"
+                       href="#"
+                       id="useCasesDropdown"
+                       role="button"
+                       data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Use Cases
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="useCasesDropdown">
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/">
+                                All use cases
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/crude-oil-monitoring/">
+                                Crude Oil Monitoring
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/transformer-oil-monitoring/">
+                                Transformer Oil Monitoring
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/nmr-compound-identification/">
+                                NMR Compound Identification
+                            </a>
+                        </li>
+                    </ul>
+                </li><li class="nav-item d-flex align-items-center">
+                    <a class="nav-link nav-cta" href="/contact/" data-cta-location="header">Contact us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Menu -->
+
+
+<main id="main-content" tabindex="-1" class="page-products">
+
+<div class="container-fluid hero-section">
+  <video class="hero-video" autoplay muted loop playsinline controlslist="nodownload" data-desktop-only="true" preload="none" aria-hidden="true">
+    <source data-src="/img/hero_back_play.mp4" type="video/mp4"/>
+    <track kind="captions" label="No dialogue" default>
+    Your browser does not support the video tag.
+  </video>
+  <div class="mask"></div>
+  <div class="container custom-container w-100 h-100">
+    <div class="row m-0 w-100 h-100">
+      <div class="z-1 col-12 col-lg-7 hero-copy">
+        
+        <p class="hero-eyebrow fw-bold text-uppercase mb-2">Spectra</p>
+        
+        <h1 class="text-white m-0"><span class="text-highlight">Meet Spectra, the AI agent for NMR analysis</span></h1>
+        
+        <p class="hero-sub text-white mb-0">Upload a spectrum and Spectra ranks candidate structures, so your chemists review a shortlist instead of starting from a blank plot.</p>
+        
+        <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+          <a href="https://spectra.rombo.ai" class="btn rounded-pill" target="_blank" rel="noopener noreferrer"
+             style="background:#FE900F; color:#fff; padding:15px 25px;"
+             data-cta-location="spectra_hero">Open Spectra</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  (function () {
+    var isDesktop = window.matchMedia && window.matchMedia("(min-width: 992px)").matches;
+    var video = document.querySelector(".hero-section .hero-video[data-desktop-only='true']");
+    if (!video) return;
+    if (!isDesktop) {
+      video.remove();
+      return;
+    }
+    var source = video.querySelector("source[data-src]");
+    if (!source) return;
+    source.src = source.getAttribute("data-src");
+    video.load();
+    var p = video.play();
+    if (p && typeof p.catch === "function") p.catch(function () {});
+  })();
+</script>
+
+<div class="container-fluid align-self-end mx-0" style="position: relative;">
+  <img class="img-fluid w-100 hero-divider-container" style="bottom:-10px; object-fit: cover; z-index: 1;" src="/img/Separator_Hero.svg" alt="Decorative section divider" aria-hidden="true"/>
+</div>
+
+
+<div class="markdown-content">
+  <section class="container-fluid py-4 py-lg-5" style="background:#FAFAFA;">
+  <div class="container custom_container">
+    <div class="row g-4 align-items-center">
+      <div class="col-12 col-lg-7">
+        <p class="fw-bold text-uppercase mb-2" style="font-size: 14px; color:#FE900F; letter-spacing:.06em;">Product — Spectra Agent</p>
+        <h2 class="fw-bold text-dark" style="font-size: 34px; line-height: 1.15;">From unknown peaks to a ranked shortlist</h2>
+        <p class="text-dark mt-3">
+          Interpreting an NMR spectrum still means a specialist reading it by hand, one spectrum at a time. Spectra turns that first pass into a ranked list of candidates, with confidence scores, so experts spend their time on the decision rather than on hunting peaks.
+        </p>
+        <p class="text-dark">
+          Spectra is an agent you use directly in the browser. It is distinct from Rombo AI Platform, which standardizes validated NMR workflows across industrial laboratories.
+        </p>
+        <div class="mt-4">
+          <a class="button text-decoration-none button-lg" href="https://spectra.rombo.ai" style="width:auto; display:inline-flex;" data-cta-location="spectra_intro" target="_blank" rel="noopener noreferrer">
+  <span class="text-container"><span class="button-text">Open Spectra</span></span>
+</a>
+
+
+
+        </div>
+      </div>
+      <div class="col-12 col-lg-5">
+        <img src="/img/molecule-technology.png" class="img-fluid rounded-4" alt="Spectra, the Rombo AI agent for NMR analysis" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container-fluid py-4 py-lg-5" style="background:#fff;">
+  <div class="container custom_container">
+    <div class="row g-4 justify-content-center text-center">
+      <div class="col-12 col-lg-9">
+        <h2 class="fw-bold text-dark" style="font-size: 30px;">Why spectral interpretation slows teams down</h2>
+        <p class="text-dark mt-3">
+          An unknown or only partly known compound can take days or weeks to assign. The work is hard to repeat across analysts, and the queue grows every time a new library, impurity, or extract arrives.
+        </p>
+      </div>
+    </div>
+    <div class="row g-3 mt-3 justify-content-center">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="p-4 border rounded-4 h-100" style="background:#FAFAFA;">
+          <h3 class="fw-bold h5 text-dark">Experts stuck on first-pass review</h3>
+          <p class="text-dark mb-0" style="font-size: 14px;">Senior chemists spend hours comparing candidates instead of confirming the structure that actually matters.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="p-4 border rounded-4 h-100" style="background:#FAFAFA;">
+          <h3 class="fw-bold h5 text-dark">Decisions wait on the spectrum</h3>
+          <p class="text-dark mb-0" style="font-size: 14px;">Discovery, impurity investigations, and validation stall while the identification sits in an expert queue.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="p-4 border rounded-4 h-100" style="background:#FAFAFA;">
+          <h3 class="fw-bold h5 text-dark">The method does not scale</h3>
+          <p class="text-dark mb-0" style="font-size: 14px;">A manual workflow cannot stay consistent across larger compound sets, sample batches, or multiple project teams.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container-fluid py-4 py-lg-5" style="background:#FAFAFA;">
+  <div class="container custom_container">
+    <div class="row g-4 align-items-start">
+      <div class="col-12 col-lg-5">
+        <h2 class="fw-bold text-dark" style="font-size: 30px;">How Spectra works</h2>
+        <p class="text-dark mt-3">
+          Upload an NMR spectrum to <a href="https://spectra.rombo.ai" rel="noopener noreferrer" target="_blank">spectra.rombo.ai</a>. The agent highlights patterns, proposes structures, and ranks them. Your chemists keep the final call, with a shortlist instead of a blank page.
+        </p>
+        <div class="mt-4">
+          <a class="button text-decoration-none button-lg" href="https://spectra.rombo.ai" style="width:auto; display:inline-flex;" data-cta-location="spectra_solution" target="_blank" rel="noopener noreferrer">
+  <span class="text-container"><span class="button-text">Analyze a spectrum</span></span>
+</a>
+
+
+
+        </div>
+      </div>
+      <div class="col-12 col-lg-7">
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <div class="p-4 border rounded-4 h-100 text-start" style="background:#fff;">
+              <h3 class="fw-bold h5" style="color:#FE900F;">Upload the spectrum</h3>
+              <p class="text-dark mb-0" style="font-size: 14px;">Bring NMR data and sample context into one review workspace instead of scattered files and notebooks.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="p-4 border rounded-4 h-100 text-start" style="background:#fff;">
+              <h3 class="fw-bold h5" style="color:#FE900F;">Match spectral patterns</h3>
+              <p class="text-dark mb-0" style="font-size: 14px;">The agent flags the features that discriminate candidates, so you skip the repetitive first pass.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="p-4 border rounded-4 h-100 text-start" style="background:#fff;">
+              <h3 class="fw-bold h5" style="color:#FE900F;">Rank candidates</h3>
+              <p class="text-dark mb-0" style="font-size: 14px;">Get a scored shortlist of plausible structures so expert time goes to the options that fit the data.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="p-4 border rounded-4 h-100 text-start" style="background:#fff;">
+              <h3 class="fw-bold h5" style="color:#FE900F;">Review and confirm</h3>
+              <p class="text-dark mb-0" style="font-size: 14px;">Chemists stay accountable for assignment, validation, and the project decision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container-fluid py-4 py-lg-5" style="background:#fff;">
+  <div class="container custom_container">
+    <div class="row g-4">
+      <div class="col-12 col-lg-6">
+        <h2 class="fw-bold text-dark" style="font-size: 30px;">What changes in the lab</h2>
+        <ul class="text-dark mt-3">
+          <li>Cut identification from days or weeks toward about one hour in a focused proof of concept.</li>
+          <li>Spend less expert time on peak picking and candidate comparison.</li>
+          <li>Get the same ranking logic across analysts, projects, and compound classes.</li>
+          <li>Handle larger libraries without dropping scientific review.</li>
+          <li>Keep a clear trail from spectrum to shortlist to the reviewed outcome.</li>
+        </ul>
+      </div>
+      <div class="col-12 col-lg-6">
+        <h2 class="fw-bold text-dark" style="font-size: 30px;">Who it helps</h2>
+        <ul class="text-dark mt-3">
+          <li><strong>Discovery teams</strong> get structural hypotheses sooner and prioritize the next experiment faster.</li>
+          <li><strong>Analytical chemists</strong> review and validate instead of screening every peak by hand.</li>
+          <li><strong>Impurity teams</strong> move from an unknown signal to a candidate explanation without waiting in the expert queue.</li>
+          <li><strong>R&amp;D leads</strong> get a repeatable workflow for high-value assignments.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container-fluid text-center text-white py-5" style="background: linear-gradient(135deg, #303767, #3d4580);">
+  <div class="container custom_container">
+    <h2 class="fw-bold text-white" style="font-size: 32px;">Analyze a spectrum with Spectra</h2>
+    <p class="text-white mt-2 mx-auto" style="max-width: 75ch; opacity: .85;">
+      Open Spectra, upload an NMR file, and get ranked candidates with confidence scores. Keep your chemists on the final assignment.
+    </p>
+    <div class="mt-4 d-flex justify-content-center">
+      <a class="button text-decoration-none button-lg" href="https://spectra.rombo.ai" style="width:auto; display:inline-flex;" data-cta-location="spectra_footer" target="_blank" rel="noopener noreferrer">
+  <span class="text-container"><span class="button-text">Go to Spectra</span></span>
+</a>
+
+
+
+    </div>
+  </div>
+</section>
+
+</div>
+
+
+<!-- Footer -->
+<footer><section class="newsletter-section" data-newsletter-section aria-labelledby="newsletter-heading-footer">
+  <div class="container newsletter-container">
+    <div class="newsletter-panel">
+      <div class="newsletter-copy">
+        <h2 id="newsletter-heading-footer" class="newsletter-heading">Rombo AI newsletter</h2>
+        <p class="newsletter-description">NMR, AI and product updates.</p>
+      </div>
+      <form class="newsletter-form" data-newsletter-form data-newsletter-location="footer" data-consent-version="newsletter-signup-v2" data-consent-text="By subscribing, you agree to Rombo AI emails. Unsubscribe at any time." action="https://hook.eu2.make.com/gd23cysjnvg1zok3chyq6qx3nwl3co01" method="POST" aria-describedby="newsletter-privacy-footer">
+
+        <label class="newsletter-email-label" for="newsletter-email-footer">Email address</label>
+        <div class="newsletter-fields">
+          <input class="newsletter-email" name="email" type="email" id="newsletter-email-footer" required autocomplete="email" placeholder="Your email address" aria-describedby="newsletter-privacy-footer">
+          <button class="newsletter-submit" type="submit" disabled>Subscribe</button>
+        </div>
+
+        <div class="newsletter-honeypot" aria-hidden="true">
+          <label for="newsletter-website-footer">Leave this field empty</label>
+          <input type="text" name="website" id="newsletter-website-footer" tabindex="-1" autocomplete="off">
+        </div>
+        <p class="newsletter-status" data-newsletter-status role="status" aria-live="polite" aria-atomic="true"></p>
+        <p class="newsletter-privacy" id="newsletter-privacy-footer"><span>By subscribing, you agree to Rombo AI emails. Unsubscribe at any time.</span></p>
+        <noscript><p class="newsletter-noscript">JavaScript is required to sign up and see confirmation. Please enable it and try again.</p></noscript>
+      </form>
+    </div>
+  </div>
+</section>
+
+    <div class="container-fluid border-bottom">
+        <div class="container custom-container footer-bar">
+            <div class="footer-logo">
+                <img
+                        alt="Rombo AI"
+                        class="img-fluid"
+                        src="/img/romboai-04-1-2.png"
+                        width="200" height="79"
+                        loading="lazy"
+                />
+            </div>
+            <p class="footer-text m-0">
+                ROMBO AI © 2026 |
+                <a href="/blog/">Blog</a>
+                |
+                <a href="https://rombo-ai.breezy.hr/" target="_blank" rel="noopener noreferrer">Careers</a>
+                |
+                <a href="/privacy/">Privacy Policy</a>
+            </p>
+            <a class="footer-linkedin" href="https://www.linkedin.com/company/rombo-ai/"
+               rel="noopener noreferrer" target="_blank" aria-label="Rombo AI on LinkedIn">
+                <img alt="LinkedIn" class="img-fluid"
+                     src="/img/icon-jam-icons-outline-logos-linkedin-1.svg"
+                     width="24" height="24" loading="lazy">
+            </a>
+        </div>
+    </div>
+</footer>
+<script defer src="/js/analytics.js"></script>
+<script defer src="/js/newsletter.js"></script>
+<!-- Footer -->
+
+
+</main>
+<aside class="mobile-feasibility" aria-label="Request a feasibility analysis">
+  <a href="/contact/" data-cta-location="mobile_sticky">Free feasibility analysis →</a>
+</aside>
+<style>
+  .mobile-feasibility { display: none; }
+  @media (max-width: 767px) {
+    body { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+    .mobile-feasibility { display: block; position: fixed; bottom: 0; left: 0; right: 0; z-index: 999;
+      background: #fff; border-top: 1px solid #ddd; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
+    .mobile-feasibility a { display: block; border-radius: 28px; background: #001d6c; color: #fff;
+      text-align: center; padding: 14px 12px; min-height: 48px; font-weight: 600; text-decoration: none; }
+    body:has(.cc-window:not(.cc-invisible)) .mobile-feasibility,
+    body:has(.navbar-collapse.show) .mobile-feasibility { visibility: hidden; }
+    .up-btn { bottom: 90px !important; }
+  }
+</style>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous" defer></script>
+<script defer src="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.js"
+        integrity="sha384-xLPjH6nqG4p/2mu1KJ1t+4KqcvkyXVwBucQtyGK65lDNfKzECxGY/QEYWR+Wompr"
+        crossorigin="anonymous" data-cfasync="false"></script>
+<script defer src="/js/main.js"></script>
+</body>
+</html>

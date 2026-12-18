@@ -1,0 +1,438 @@
+Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts | Nature Computational Science
+
+Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts | Nature Computational Science
+Skip to main content
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+Advertisement
+View all journals
+Saved research
+Search
+Account
+Log in
+Content
+Explore content
+About the journal
+Publish with us
+Subscribe
+Sign up for alerts
+RSS feed
+nature
+nature computational science
+brief communications
+article
+Brief Communication
+Published: 28 March 2025
+Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts
+Fanjie Xu
+ORCID: orcid.org/0009-0007-1007-5427 1 , 2 ,
+Wentao Guo
+ORCID: orcid.org/0000-0001-8058-8323 2 , 3 ,
+Feng Wang 1 ,
+Lin Yao
+ORCID: orcid.org/0000-0002-3437-5607 2 ,
+Hongshuai Wang
+ORCID: orcid.org/0000-0003-3353-372X 2 ,
+Fujie Tang
+ORCID: orcid.org/0000-0001-9761-5359 4 , 5 , 6 ,
+Zhifeng Gao
+ORCID: orcid.org/0000-0001-8433-999X 2 ,
+Linfeng Zhang 2 , 7 ,
+Weinan E 7 , 8 , 9 ,
+Zhong-Qun Tian 1 , 5 &amp;
+Jun Cheng
+ORCID: orcid.org/0000-0001-6971-0797 1 , 5 , 6
+Show authors
+Nature Computational Science
+volume  5 ,  pages 292–300 ( 2025 ) Cite this article
+Save article
+View saved research
+5431 Accesses
+51 Citations
+21 Altmetric
+Metrics details
+A preprint version of the article is available at arXiv.
+Abstract
+The study of structure–spectrum relationships is essential for spectral interpretation, impacting structural elucidation and material design. Predicting spectra from molecular structures is challenging due to their complex relationships. Here we introduce NMRNet, a deep learning framework using the SE(3) Transformer for atomic environment modeling, following a pretraining and fine-tuning paradigm. To support the evaluation of nuclear magnetic resonance chemical shift prediction models, we have established a comprehensive benchmark based on previous research and databases, covering diverse chemical systems. Applying NMRNet to these benchmark datasets, we achieve competitive performance in both liquid-state and solid-state nuclear magnetic resonance datasets, demonstrating its robustness and practical utility in real-world scenarios. Our work helps to advance deep learning applications in analytical and structural chemistry.
+This is a preview of subscription content, access via your institution
+Access options
+Access through your institution
+Access Nature and 54 other Nature Portfolio journals
+Get Nature+, our best-value online-access subscription
+32.70 € / 30 days
+cancel any time
+Learn more
+Subscribe to this journal
+Receive 12 digital issues and online access to articles
+111.21 € per year
+only 9.27 € per issue
+Learn more
+Buy this article
+Purchase on SpringerLink
+Instant access to the full article PDF.
+39,95 €
+Prices may be subject to local taxes which are calculated during checkout
+Additional access options:
+Log in
+Learn about institutional subscriptions
+Read our FAQs
+Contact customer support
+Fig. 1 : A schematic diagram of the NMRNet framework.
+Fig. 2 : Evaluation of the generalization capability of NMRNet.
+Similar content being viewed by others
+Precisely predicting the 1 H and 13 C NMR chemical shifts in new types of nerve agents and building spectra database
+Article
+Open access
+24 November 2022
+Physics-informed deep learning enables fast ultrahigh-resolution nuclear magnetic resonance spectroscopy
+Article
+Open access
+23 January 2026
+NMRexp: A database of 3.3 million experimental NMR spectra
+Article
+Open access
+18 December 2025
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Atomistic models
+Computational science
+NMR spectroscopy
+Physical chemistry
+Machine Learning Applications in Materials Design
+Data availability
+Source data for Fig. 2 and Extended Data Figs. 1 , 2 and 4 are available with this Brief Communication. All structural datasets used for pretraining are publicly accessible. The Aflow dataset 32 is available at https://aflowlib.org/ , the Materials Project dataset 34 is accessible at https://next-gen.materialsproject.org/ and the CSD dataset 33 is accessible at https://www.ccdc.cam.ac.uk/ . All processed NMR datasets used for fine tuning are available via Zenodo at https://doi.org/10.5281/zenodo.13317524 (ref. 44 ).
+Code availability
+The NMRNet code is available via GitHub at https://github.com/Colin-Jay/NMRNet and via Zenodo at https://doi.org/10.5281/zenodo.14741405 (ref. 45 ) under an open-source license. The trained model parameters are available via Zenodo at https://doi.org/10.5281/zenodo.13317524 (ref. 44 ). A demo notebook of NMRNet is available at https://bohrium.dp.tech/notebooks/38356712597 , and an online service is available at https://ai4ec.ac.cn/apps/nmrnet and https://bohrium.dp.tech/apps/nmrnet001 .
+References
+Xue, X. et al. Advances in the application of artificial intelligence-based spectral data interpretation: a perspective. Anal. Chem. 95 , 13733–13745 (2023).
+Article
+Google Scholar
+Lu, X.-Y. et al. Deep learning-assisted spectrum–structure correlation: state-of-the-art and perspectives. Anal. Chem. 96 , 7959–7975 (2024).
+Article
+Google Scholar
+Hu, G. &amp; Qiu, M. Machine learning-assisted structure annotation of natural products based on MS and NMR data. Nat. Prod. Rep. 40 , 1735–1753 (2023).
+Article
+Google Scholar
+Smith, S. G. &amp; Goodman, J. M. Assigning stereochemistry to single diastereoisomers by GIAO NMR calculation: the DP4 probability. J. Am. Chem. Soc. 132 , 12946–12959 (2010).
+Article
+Google Scholar
+Tsai, Y. -H. et al. ML- J -DP4: an integrated quantum mechanics–machine learning approach for ultrafast NMR structural elucidation. Org. Lett. 24 , 7487–7491 (2022).
+Article
+Google Scholar
+Jonas, E., Kuhn, S. &amp; Schlörer, N. Prediction of chemical shift in NMR: a review. Magn. Reson. Chem. 60 , 1021–1031 (2022).
+Article
+Google Scholar
+Cortés, I., Cuadrado, C., Hernández Daranas, A. &amp; Sarotti, A. M. Machine learning in computational NMR-aided structural elucidation. Front. Nat. Prod. 2 , 1122426 (2023).
+Article
+Google Scholar
+Gerrard, W. et al. Impression–prediction of NMR parameters for 3-dimensional chemical structures using machine learning with near quantum chemical accuracy. Chem. Sci. 11 , 508–515 (2020).
+Article
+Google Scholar
+Yang, Z., Chakraborty, M. &amp; White, A. D. Predicting chemical shifts with graph neural networks. Chem. Sci. 12 , 10802–10809 (2021).
+Article
+Google Scholar
+Kuhn, S. &amp; Schlörer, N. E. Facilitating quality control for spectra assignments of small organic molecules: nmrshiftdb2—a free in-house NMR database with integrated lims for academic service laboratories. Magn. Reson. Chem. 53 , 582–589 (2015).
+Article
+Google Scholar
+Gupta, A., Chakraborty, S. &amp; Ramakrishnan, R. Revving up 13 C NMR shielding predictions across chemical space: benchmarks for atoms-in-molecules kernel machine learning with new data for 134 kilo molecules. Mach. Learn. Sci. Technol. 2 , 035010 (2021).
+Article
+Google Scholar
+Jonas, E. &amp; Kuhn, S. Rapid prediction of NMR spectral properties with quantified uncertainty. J. Cheminform. 11 , 50 (2019).
+Article
+Google Scholar
+Zou, Z. et al. A deep learning model for predicting selected organic molecular spectra. Nat. Comput. Sci. 3 , 957–964 (2023).
+Article
+Google Scholar
+Atwi, R. et al. An automated framework for high-throughput predictions of NMR chemical shifts within liquid solutions. Nat. Comput. Sci. 2 , 112–122 (2022).
+Article
+Google Scholar
+Paruzzo, F. M. et al. Chemical shifts in molecular solids by machine learning. Nat. Commun. 9 , 4501 (2018).
+Article
+Google Scholar
+Lin, M. et al. Unravelling the fast alkali–ion dynamics in paramagnetic battery materials combined with NMR and deep-potential molecular dynamics simulation. Angew. Chem. 133 , 12655–12661 (2021).
+Article
+Google Scholar
+Lin, M., Fu, R., Xiang, Y., Yang, Y. &amp; Cheng, J. Combining NMR and molecular dynamics simulations for revealing the alkali–ion transport in solid-state battery materials. Curr. Opin. Electrochem. 35 , 101048 (2022).
+Article
+Google Scholar
+Lin, M. et al. A machine learning protocol for revealing ion transport mechanisms from dynamic NMR shifts in paramagnetic battery materials. Chem. Sci. 13 , 7863–7872 (2022).
+Article
+Google Scholar
+Zhou, G. et al. Uni-Mol: a universal 3D molecular representation learning framework. In Proc. International Conference on Learning Representations (eds Yan, L. et al.) (ICLR, 2023).
+Kwon, Y., Lee, D., Choi, Y.-S., Kang, M. &amp; Kang, S. Neural message passing for nmr chemical shift prediction. J. Chem. Inf. Model. 60 , 2024–2030 (2020).
+Article
+Google Scholar
+Han, J. et al. Scalable graph neural network for nmr chemical shift prediction. Phys. Chem. Chem. Phys. 24 , 26870–26878 (2022).
+Article
+Google Scholar
+Cordova, M. et al. A machine learning model of chemical shifts for chemically and structurally diverse molecular solids. J. Phys. Chem. C 126 , 16710–16720 (2022).
+Article
+Google Scholar
+Liu, S. et al. Multiresolution 3D-densenet for chemical shift prediction in NMR crystallography. J. Phys. Chem. Lett. 10 , 4558–4565 (2019).
+Article
+Google Scholar
+Jeong, K. et al. Precisely predicting the 1 H and 13 C NMR chemical shifts in new types of nerve agents and building spectra database. Sci. Rep. 12 , 20288 (2022).
+Article
+Google Scholar
+Gao, P., Zhang, J., Peng, Q., Zhang, J. &amp; Glezakou, V.-A. General protocol for the accurate prediction of molecular 13 C/ 1 H nmr chemical shifts via machine learning augmented DFT. J. Chem. Inf. Model. 60 , 3746–3754 (2020).
+Article
+Google Scholar
+Wu, A. et al. Elucidating structures of complex organic compounds using a machine learning model based on the 13 C NMR chemical shifts. Precis. Chem. 1 , 57–68 (2023).
+Article
+Google Scholar
+Ai, W.-J. et al. A very deep graph convolutional network for 13 C NMR chemical shift calculations with density functional theory level performance for structure assignment. J. Nat. Prod. 87 , 743–752 (2024).
+Article
+Google Scholar
+Vergnet, J., Saubanère, M., Doublet, M.-L. &amp; Tarascon, J.-M. The structural stability of P2-layered Na-based electrodes during anionic redox. Joule 4 , 420–434 (2020).
+Article
+Google Scholar
+Landrum, G. et al. Rdkit. Zenodo https://doi.org/10.5281/zenodo.14779836 (2024).
+Larsen, A. H. et al. The Atomic Simulation Environment—a Python library for working with atoms. J. Phys. Condens. Matter 29 , 273002 (2017).
+Article
+Google Scholar
+Ong, S. P. et al. Python Materials Genomics (pymatgen): a robust, open-source Python library for materials analysis. Comput. Mater. Sci. 68 , 314–319 (2013).
+Article
+Google Scholar
+Curtarolo, S. et al. Aflow: an automatic framework for high-throughput materials discovery. Comput. Mater. Sci. 58 , 218–226 (2012).
+Article
+Google Scholar
+Groom, C. R., Bruno, I. J., Lightfoot, M. P. &amp; Ward, S. C. The cambridge structural database. Acta Cryst. B 72 , 171–179 (2016).
+Article
+Google Scholar
+Jain, A. et al. Commentary: the materials project: a materials genome approach to accelerating materials innovation. APL. Mater. 1 , 011002 (2013).
+Article
+Google Scholar
+Cordova, M. et al. ShiftML. Zenodo https://doi.org/10.5281/zenodo.6782653 (2022).
+Luo, W. et al. Bridging machine learning and thermodynamics for accurate p K a prediction. JACS Au 4 , 3451–3465 (2024).
+Article
+Google Scholar
+Yao, L. et al. Node-aligned graph-to-graph: elevating template-free deep learning approaches in single-step retrosynthesis. JACS Au 4 , 992–1003 (2024).
+Article
+Google Scholar
+Abramson, J. et al. Accurate structure prediction of biomolecular interactions with AlphaFold3. Nature 630 , 493–500 (2024).
+Article
+Google Scholar
+Zhang, D. et al. DPA-2: a large atomic model as a multi-task learner. NPJ Comput. Mater. 10 , 293 (2024).
+Article
+Google Scholar
+Devlin, J., Chang, M.-W., Lee, K. &amp; Toutanova, K. BERT: pre-training of deep bidirectional transformers for language understanding. In Proc. NAACL-HLT (eds Burstein, J. et al.) (Association for Computational Linguistics, 2019).
+Fang, X. et al. MolParser: end-to-end visual recognition of molecule structures in the wild. Preprint at https://arxiv.org/abs/2411.11098v2 (2024).
+Bergwerf, H. Molview: an attempt to get the cloud into chemistry classrooms. Comm. Comput. Chem. Educ. 9 , 1–9 (2015).
+Google Scholar
+Momma, K. &amp; Izumi, F. Vesta 3 for three-dimensional visualization of crystal, volumetric and morphology data. J. Appl. Crystallogr. 44 , 1272–1276 (2011).
+Article
+Google Scholar
+Xu, F. et al. NMRNet dataset. Zenodo https://doi.org/10.5281/zenodo.13317524 (2024).
+Xu, F. NMRNet v1.0.0 code. Zenodo https://doi.org/10.5281/zenodo.14741405 (2025).
+Download references
+Acknowledgements
+We thank Y. Ren and J. Zhang for their contributions to the design of the manuscript’s cover. We thank Y. Tang and J. Qiu for his valuable improvements to the schematic diagram. We are also grateful for the insightful discussions and suggestions from Y. Liu, J. Zou, Y. Zhuang, Y. Jin, F. Fu, W. Luo, G. Zhou and J. Wang. F.T. acknowledges the National Key R&amp;D Program of China (grant no. 2024YFA1210804) and a startup fund at Xiamen University. J.C. acknowledges the National Natural Science Foundation of China (grant nos. 22225302, 92470201, 22021001, 92461312, 21991151, 21991150, 92161113 and 22411560277), the Fundamental Research Funds for the Central Universities (20720220009), Laboratory of AI for Electrochemistry (AI4EC), IKKEM (grant nos. RD2023100101 and RD2022070501).
+Author information
+Authors and Affiliations
+State Key Laboratory of Physical Chemistry of Solid Surface, College of Chemistry and Chemical Engineering, Xiamen University, Xiamen, China
+Fanjie Xu, Feng Wang, Zhong-Qun Tian &amp; Jun Cheng
+DP Technology, Beijing, China
+Fanjie Xu, Wentao Guo, Lin Yao, Hongshuai Wang, Zhifeng Gao &amp; Linfeng Zhang
+Department of Chemistry, University of California, Davis, CA, USA
+Wentao Guo
+Pen-Tung Sah Institute of Micro-Nano Science and Technology, Xiamen University, Xiamen, China
+Fujie Tang
+Laboratory of AI for Electrochemistry, Tan Kah Kee Innovation Laboratory, Xiamen, China
+Fujie Tang, Zhong-Qun Tian &amp; Jun Cheng
+Institute of Artificial Intelligence, Xiamen University, Xiamen, China
+Fujie Tang &amp; Jun Cheng
+AI for Science Institute, Beijing, China
+Linfeng Zhang &amp; Weinan E
+Center for Machine Learning Research, Peking University, Beijing, China
+Weinan E
+School of Mathematical Sciences, Peking University, Beijing, China
+Weinan E
+Authors Fanjie Xu View author publications
+Search author on: PubMed   Google Scholar
+Wentao Guo View author publications
+Search author on: PubMed   Google Scholar
+Feng Wang View author publications
+Search author on: PubMed   Google Scholar
+Lin Yao View author publications
+Search author on: PubMed   Google Scholar
+Hongshuai Wang View author publications
+Search author on: PubMed   Google Scholar
+Fujie Tang View author publications
+Search author on: PubMed   Google Scholar
+Zhifeng Gao View author publications
+Search author on: PubMed   Google Scholar
+Linfeng Zhang View author publications
+Search author on: PubMed   Google Scholar
+Weinan E View author publications
+Search author on: PubMed   Google Scholar
+Zhong-Qun Tian View author publications
+Search author on: PubMed   Google Scholar
+Jun Cheng View author publications
+Search author on: PubMed   Google Scholar
+Contributions
+J.C., F.T. and Z.G. contributed to the design of the work. F.X. and W.G. completed data collection and cleaning. F.X. developed the NMRNet code. F.X., W.G. and Z.G. contributed to the software development. F.X., W.G. and F. T. performed data analysis. All authors participated in the discussion and wrote the manuscript.
+Corresponding authors
+Correspondence to
+Fujie Tang , Zhifeng Gao or Jun Cheng .
+Ethics declarations
+Competing interests
+The authors declare no competing interests.
+Peer review
+Peer review information
+Nature Computational Science thanks Joshua D. Hartman, Nav Nidhi Rajput and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. Primary Handling Editor: Kaitlin McCardle, in collaboration with the Nature Computational Science team. Peer reviewer reports are available.
+Additional information
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Extended data
+Extended Data Fig. 1 Performance of NMRNet in liquid-state NMR prediction.
+NMRNet’s correlation scatter plots of predicted versus experimental chemical shifts for ( a ) 1 H, ( b ) 11 B, ( c ) 13 C, ( d ) 15 N, ( e ) 17 O, and ( f ) 19 F in the nmrshiftdb2-2024 dataset. ( g ) Comparison of the prediction error (MAE) for different elements in the nmrshiftdb2-2024 dataset when using (marked as ‘w/ pre-training’) or not using pre-trained (marked as ‘w/o pre-training’) weights and when predicting a single element versus all elements simultaneously. ( h ) Comparison of prediction error (MAE) for different elements in the nmrshiftdb2-2024 dataset using different proportions of the training set, noting that the data volume for the 19 F element does not support a 0.1% setting. To facilitate the presentation, both the horizontal and vertical axes are scaled logarithmically. Comparison of prediction error (MAE) for different elements in ( i ) the nmrshiftdb2-2018 dataset and ( j ) the QM9NMR dataset against previous studies. Note that DetaNet has not reported results for 19 F.
+Source data
+Extended Data Fig. 2 Performance of NMRNet in solid-state NMR prediction.
+NMRNet’s correlation scatter plots of predicted versus DFT-calculated chemical shifts (chemical shieldings) for ( a ) 1 H, ( b ) 13 C, ( c ) 15 N, and ( d ) 17 O in the ShiftML1 dataset. ( e ) Distribution of chemical shifts for four elements in the ShiftML1 dataset. ( f ) The impact of four strategies on the prediction error (MAE) for 1 H in the ShiftML1 dataset using NMRNet. Samples represent individual atoms with labeled chemical shifts; each data point corresponds to the absolute error between predicted and actual shifts. The sample sizes (n) is 29,913. S1-S3 utilized pre-trained weights on molecular dataset, differing in their use of the unit cell with intra-cell distance matrix, the unit cell with global distance matrix, and cutoff radius = 6 Å as the local environment for a single atom, respectively. S4 modifies the pre-training in S3 to pre-training with the cutoff format on a large-scale crystal database. ( g ) Comparison of the prediction error (RMSE) for different elements in the ShiftML1 dataset using NMRNet with previous studies. ( h ) NMRNet’s correlation scatter plot of predicted versus DFT-calculated chemical shifts (chemical shieldings) for 23 Na in the NN-NMR dataset.
+Source data
+Extended Data Fig. 3 Six examples used in configuration determination.
+The top three are for the structure revision task, and the bottom three are for the chiral isomer identification task.
+Extended Data Fig. 4 Structural representations by NMRNet.
+Local structural representations of and their relationship with chemical shifts for all Na + in P2-type Na 2/3 (Mg 1/3 Mn 2/3 )O 2 using t-SNE for the ( a ) pre-trained NMRNet and ( b ) fine-tuned NMRNet. ( c ) Extract the interaction information between each central atom (represented as Na1) and its local environment (Na 13 Mg 8 Mn 16 O 39 ) from the results of the 64-head attention mechanism of the Transformer, each head’s results are represented as a separate row, and these results are then concatenated together. Identical elements are arranged in ascending order based on their distances from the central atom. The darker color in the visualization indicates stronger correlations between the central atom and its local environment. ( d ) A unit cell of Na 2/3 (Mg 1/3 Mn 2/3 )O 2 . ( e ) The local environment of Na extracted from the infinite crystal structure corresponding to the unit cell in ( d ).
+Source data
+Supplementary information
+Supplementary Information (download PDF )
+Supplementary Notes 1 and 2, Figs. 1–14, Tables 1–31 and additional references.
+Peer Review File (download PDF )
+Source data
+Source Data Fig. 2 (download ZIP )
+Statistical source data for Fig. 2a,c.
+Source Data Extended Data Fig. 1 (download ZIP )
+Statistical source data for Extended Data Fig. 1a–j.
+Source Data Extended Data Fig. 2 (download ZIP )
+Statistical source data for Extended Data Fig. 2a–h.
+Source Data Extended Data Fig. 4 (download ZIP )
+Statistical source data for Extended Data Fig. 4a–c.
+Rights and permissions
+Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+Reprints and permissions
+About this article
+Cite this article
+Xu, F., Guo, W., Wang, F. et al. Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts.
+Nat Comput Sci 5 , 292–300 (2025). https://doi.org/10.1038/s43588-025-00783-z
+Download citation
+Received : 14 August 2024
+Accepted : 26 February 2025
+Published : 28 March 2025
+Version of record : 28 March 2025
+Issue date : April 2025
+DOI : https://doi.org/10.1038/s43588-025-00783-z
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable link Sorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+Provided by the Springer Nature SharedIt content-sharing initiative
+Access through your institution
+Buy or subscribe
+Advertisement
+Explore content
+Research articles
+Reviews &amp; Analysis
+News &amp; Comment
+Current issue
+Collections
+Follow us on X
+Subscribe
+Sign up for alerts
+RSS feed
+About the journal
+Aims &amp; Scope
+Journal Information
+Editors
+Journal Metrics
+Research Cross-Journal Editorial Team
+Reviews Cross-Journal Editorial Team
+Our publishing models
+Editorial Values Statement
+Editorial Policies
+Content Types
+Contact
+Publish with us
+Submission Guidelines
+For Reviewers
+Language editing services
+Open access funding
+Submit manuscript
+Search
+Search articles by subject, keyword or author
+Show results from
+All journals
+This journal
+Search
+Advanced search
+Quick links
+Explore articles by subject
+Find a job
+Guide to authors
+Editorial policies
+Nature Computational Science
+( Nat Comput Sci )
+ISSN 2662-8457 (online)
+nature.com footer links
+About Nature Portfolio
+About us
+Press releases
+Press office
+Contact us
+Discover content
+Journals A-Z
+Articles by subject
+protocols.io
+Nature Index
+Publishing policies
+Nature portfolio policies
+Open access
+Author &amp; Researcher services
+Reprints &amp; permissions
+Research data
+Language editing
+Scientific editing
+Nature Masterclasses
+Research Solutions
+Libraries &amp; institutions
+Librarian service &amp; tools
+Librarian portal
+Open research
+Recommend to library
+Advertising &amp; partnerships
+Advertising
+Partnerships &amp; Services
+Media kits
+Branded
+content
+Professional development
+Nature Awards
+Nature Careers
+Nature
+Conferences
+Regional websites
+Nature Africa
+Nature China
+Nature India
+Nature Japan
+Nature Middle East
+Policy
+Use
+of cookies
+Your privacy choices/Manage cookies
+Legal
+notice
+Accessibility
+statement
+Terms &amp; Conditions
+Your US state privacy rights
+&copy; 2026 Springer Nature Limited
+Close
+Sign up for the Nature Briefing: AI and Robotics newsletter — what matters in AI and robotics research, free to your inbox weekly.
+Email address
+Sign up
+I agree my information will be processed in accordance with the Nature and Springer Nature Limited Privacy Policy .
+Close
+Get the most important science stories of the day, free in your inbox.
+Sign up for Nature Briefing: AI and Robotics

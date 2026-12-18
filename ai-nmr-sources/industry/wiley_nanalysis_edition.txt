@@ -1,0 +1,74 @@
+News: Wiley Announces Nanalysis Edition of KnowItAll Software - Wiley Science Solutions
+
+News: Wiley Announces Nanalysis Edition of KnowItAll Software - Wiley Science Solutions
+Wiley Science Solutions
+Menu
+Skip to content
+About Us
+About Wiley Science Solutions
+Product Updates & News
+Spectral Databases
+Overview
+IR
+GC-MS
+LC-MS
+NMR
+Raman
+UV-Vis
+XRD
+Wiley SmartSpectra
+Screening Database
+Software
+KnowItAll
+KnowItAll Analytical Edition
+IR, Raman, UV-VIS
+LC-MS
+GC-MS
+NMR
+Data Management
+KnowItAll Complete – Multi-User Licensing
+KnowItAll Campus-Wide Solutions
+ChemWindow
+Services
+Wiley Spectral Analysis APIs
+Wiley Analytical Lab
+Machine Learning & Prediction
+Custom Development & Publishing Services
+KnowItAll Software Developer Kits (SDK)
+Resources
+Case Studies & Scientific Resources
+KnowItAll Training Resources
+Webinars
+Support
+Customer Support
+KnowItAll
+Support, Upgrade, & Renewal Policy
+Version History
+System Recommendations
+Installation Guides
+MS Database User Manuals
+Instrument Compatibility
+Citations & Permissions
+Contact Us
+English
+日本語
+简体中文
+Learn More
+Get Quote
+Request Trial
+See Demo
+News: Wiley Announces Nanalysis Edition of KnowItAll Software
+Custom edition integrates Nanalysis NMR database with advanced spectral analysis tools, exclusively available through Nanalysis.
+January 5, 2026 — Wiley, a global leader in authoritative content and research intelligence, today announces the launch of the Nanalysis Edition of KnowItAll, a customized version of its industry-leading spectral analysis software designed exclusively for customers of Nanalysis, a leader in benchtop NMR spectrometers and MRI instrumentation. This strategic collaboration builds on the recent integration of Nanalysis NMR file support in KnowItAll 2026, further strengthening the partnership between the two companies.
+The Nanalysis Edition of KnowItAll will be available exclusively through Nanalysis and includes the Nanalysis NMR database pre-integrated with the software, providing users with immediate access to reference spectra optimized for benchtop NMR instruments operating at 60 MHz and 100 MHz field strengths. This tailored solution streamlines spectral interpretation workflows for Nanalysis customers across pharmaceutical, biotechnology, materials science, and quality control applications.
+“The Nanalysis Edition represents a significant milestone in our collaboration with Nanalysis,” said Graeme Whitley, Senior Director, Data Science Solutions at Wiley. “By combining our proven analytical software platform with Nanalysis' specialized database, we're delivering a turnkey solution that makes advanced NMR spectral analysis more accessible to scientists working with benchtop instruments.”
+Users can further expand their analytical capabilities by adding on Wiley's comprehensive KnowItAll NMR Spectral Library subscription, which contains over 1.28 million 1D spectra for 1 H-NMR, 13 C-NMR, and X-NMR ( 11 B, 15 N, 17 O, 19 F, 29 Si, 31 P), enabling even broader compound identification coverage for the most demanding applications.
+“We are excited to offer our customers this exclusive edition of KnowItAll that seamlessly integrates with our benchtop NMRs and includes our curated NMR database,” said Dr. Susanne Riegel, VP Marketing and Product Management at Nanalysis. “This partnership exemplifies our commitment to democratizing NMR by providing simplified, powerful software solutions that make spectral interpretation accessible to more laboratories worldwide.”
+The Nanalysis Edition of KnowItAll features the complete suite of NMR analysis tools including raw spectral data processing, database building, prediction, and advanced searching capabilities, with native support for Nanalysis NMR file formats.
+Learn more about Wiley’s KnowItAll Software and Spectral Libraries at www.sciencesolutions.wiley.com
+About Wiley
+Wiley (NYSE: WLY) is a global leader in authoritative content and research intelligence for the advancement of scientific discovery, innovation, and learning. With more than 200 years at the center of the scholarly ecosystem, Wiley combines trusted publishing heritage with AI-powered platforms to transform how knowledge is discovered, accessed, and applied. From individual researchers and students to Fortune 500 R&amp;D teams, Wiley enables the transformation of scientific breakthroughs into real-world impact. From knowledge to impact—Wiley is redefining what's possible in science and learning. Visit us at Wiley.com and Investors.Wiley.com . Follow us on Facebook , X , LinkedIn and Instagram .
+About Nanalysis Scientific Corp . (TSXV: NSCI, OTCQX: NSCIF, FRA:1N1)
+Nanalysis Scientific Corp. develops and manufactures portable Nuclear Magnetic Resonance (NMR) spectrometers used worldwide in pharma, biotech, energy, food, materials, and security industries, as well as in academic and government labs. The Company also operates a growing services division that maintains both its own products and third-party imaging equipment, anchored by a $160 million long-term contract with the Canadian Air Transport Security Authority (CATSA) to maintain security scanners at more than 80 Canadian airports.
+Copyright &copy; 2000-2026 John Wiley & Sons, Inc., or related companies. All rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies.
+RIGHTS & PERMISSIONS

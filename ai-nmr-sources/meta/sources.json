@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "nmrnetpp",
+    "kind": "paper",
+    "title": "From Human Labels to Literature: Semi-Supervised Learning of NMR Chemical Shifts at Scale",
+    "authors": "Yongqi Jin; Yecheng Wang; Jun-jie Wang; Rong Zhu; Guolin Ke; Weinan E",
+    "date": "2026-01-26",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2601.18524v2",
+    "file": "papers/nmrnetpp_arxiv2601.18524.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2601.18524v2",
+        "file": "papers/nmrnetpp_arxiv2601.18524.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2601.18524v2",
+        "file": "papers/nmrnetpp_arxiv2601.18524.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrpeak",
+    "kind": "paper",
+    "title": "NMRPeak: a ready-to-use intelligent system for molecular structure elucidation enabled by synergistic cross-modal learning",
+    "authors": "Fanjie Xu; Jinyuan Hu; Jingxiang Zou; Junjie Wang; Boying Huang; Zhifeng Gao; Xiaohong Ji; Weinan E; Zhong-Qun Tian; Fujie Tang; Jun Cheng",
+    "date": "2026-02-09",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2602.08752v3",
+    "file": "papers/nmrpeak_arxiv2602.08752.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2602.08752v3",
+        "file": "papers/nmrpeak_arxiv2602.08752.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2602.08752v3",
+        "file": "papers/nmrpeak_arxiv2602.08752.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "specmol",
+    "kind": "paper",
+    "title": "SpecMol: A Spectroscopy-Grounded Foundation Model for Multi-Task Molecular Learning",
+    "authors": "Shuaike Shen; Jiaqing Xie; Zhuo Yang; Antong Zhang; Shuzhou Sun; Ben Gao; Tianfan Fu; Biqing Qi; Yuqiang Li",
+    "date": "2025-09-26",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2509.21861v3",
+    "file": "papers/specmol_arxiv2509.21861.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2509.21861v3",
+        "file": "papers/specmol_arxiv2509.21861.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2509.21861v3",
+        "file": "papers/specmol_arxiv2509.21861.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrgym",
+    "kind": "paper",
+    "title": "NMRGym: A Comprehensive Benchmark for Nuclear Magnetic Resonance Based Molecular Structure Elucidation",
+    "authors": "Zheng Fang; Chen Yang; Hai-tao Yu; Haoming Luo; Haitao He; Jiaqing Xie; Zhuo Yang; Jun Xia",
+    "date": "2026-01-22",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2601.15763v1",
+    "file": "papers/nmrgym_arxiv2601.15763.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2601.15763v1",
+        "file": "papers/nmrgym_arxiv2601.15763.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2601.15763v1",
+        "file": "papers/nmrgym_arxiv2601.15763.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "specxmaster",
+    "kind": "paper",
+    "title": "SpecXMaster Technical Report",
+    "authors": "Yutang Ge; Yaning Cui; Hanzheng Li; Jun-Jie Wang; Fanjie Xu; Jinhan Dong; Yongqi Jin; Dongxu Cui; Peng Jin; Guojiang Zhao; Hengxing Cai; Tianci Yangfeng; Xueqing Chen; Hongshuai Wang; Changhao Nai; Jiarun Liu; Zheng Zhang; Rong Zhu; Linfeng Zhang; Xiaohong Ji; Zhifeng Gao",
+    "date": "2026-03-24",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2603.23101v6",
+    "file": "papers/specxmaster_arxiv2603.23101.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2603.23101v6",
+        "file": "papers/specxmaster_arxiv2603.23101.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2603.23101v6",
+        "file": "papers/specxmaster_arxiv2603.23101.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "chefnmr",
+    "kind": "paper",
+    "title": "Atomic Diffusion Models for Small Molecule Structure Elucidation from NMR Spectra",
+    "authors": "Ziyu Xiong; Yichi Zhang; Foyez Alauddin; Chu Xin Cheng; Joon Soo An; Mohammad R. Seyedsayamdost; Ellen D. Zhong",
+    "date": "2025-12-02",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2512.03127v1",
+    "file": "papers/chefnmr_arxiv2512.03127.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2512.03127v1",
+        "file": "papers/chefnmr_arxiv2512.03127.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2512.03127v1",
+        "file": "papers/chefnmr_arxiv2512.03127.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrtrans",
+    "kind": "paper",
+    "title": "NMRTrans: Structure Elucidation from Experimental NMR Spectra via Set Transformers",
+    "authors": "Liujia Yang; Zhuo Yang; Jiaqing Xie; Yubin Wang; Ben Gao; Tianfan Fu; Xingjian Wei; Jiaxing Sun; Jiang Wu; Conghui He; Yuqiang Li; Qinying Gu",
+    "date": "2026-02-10",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2602.10158v1",
+    "file": "papers/nmrtrans_arxiv2602.10158.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2602.10158v1",
+        "file": "papers/nmrtrans_arxiv2602.10158.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2602.10158v1",
+        "file": "papers/nmrtrans_arxiv2602.10158.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmr1d_limits",
+    "kind": "paper",
+    "title": "Pushing the limits of one-dimensional NMR spectroscopy for automated structure elucidation using artificial intelligence",
+    "authors": "Frank Hu; Jonathan M. Tubb; Dimitris Argyropoulos; Sergey Golotvin; Mikhail Elyashberg; Grant M. Rotskoff; Matthew W. Kanan; Thomas E. Markland",
+    "date": "2025-12-20",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2512.18531v2",
+    "file": "papers/nmr1d_limits_arxiv2512.18531.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2512.18531v2",
+        "file": "papers/nmr1d_limits_arxiv2512.18531.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2512.18531v2",
+        "file": "papers/nmr1d_limits_arxiv2512.18531.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "ultranmr",
+    "kind": "paper",
+    "title": "A large-scale foundation model enables simulation-to-real adaptation for nuclear magnetic resonance-based molecular structure analysis",
+    "authors": "Chen Yang; Zheng Fang; Hanyu Sun; Fanjie Xu; Hongxin Xiang; Hanyu Gao; Xiangxiang Zeng; Yuqiang Li; Xiaojian Wang; Jun Xia",
+    "date": "2026-06-18",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2606.20756v1",
+    "file": "papers/ultranmr_arxiv2606.20756.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2606.20756v1",
+        "file": "papers/ultranmr_arxiv2606.20756.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2606.20756v1",
+        "file": "papers/ultranmr_arxiv2606.20756.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "specx",
+    "kind": "paper",
+    "title": "SpecX: A Large-Scale Benchmark for Multi-Modal Spectroscopy and Cross-Paradigm Evaluation",
+    "authors": "Chengrui Xiang; Tengfei Ma; Yujie Chen; Tong Wang; Haowen Chen; Xiangxiang Zeng",
+    "date": "2026-05-11",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "https://arxiv.org/abs/2605.18791v1",
+    "file": "papers/specx_arxiv2605.18791.pdf",
+    "candidates": [
+      {
+        "url": "https://arxiv.org/pdf/2605.18791v1",
+        "file": "papers/specx_arxiv2605.18791.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2605.18791v1",
+        "file": "papers/specx_arxiv2605.18791.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "prism",
+    "kind": "paper",
+    "title": "PRISM, a Bidirectional NMR Foundation Model: From Peak List to Structure and Back",
+    "authors": "Ajnabiul Hoque; Frank Glorius",
+    "date": "2026-10-21",
+    "venue": "Angewandte Chemie International Edition",
+    "doi": "10.1002/anie.7185622",
+    "url": "https://doi.org/10.1002/anie.7185622",
+    "file": "papers/prism_anie_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/anie.7185622",
+        "file": "papers/prism_anie_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.7185622",
+        "file": "papers/prism_anie_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.7185622",
+        "file": "papers/prism_anie_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1002/anie.7185622",
+        "file": "papers/prism_anie_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "rose",
+    "kind": "paper",
+    "title": "ROSE: a Foundation Model for Reusable One-dimensional Spectrum Embeddings in 1H NMR",
+    "authors": "Mattia Di Iorio; Carmine Mattia; Andrea Zanda; Maurizio Atzori",
+    "date": "2026-9-30",
+    "venue": "ChemRxiv (preprint)",
+    "doi": "10.26434/chemrxiv.15007823/v2",
+    "url": "https://doi.org/10.26434/chemrxiv.15007823/v2",
+    "file": "papers/rose_chemrxiv_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15007823/v2",
+        "file": "papers/rose_chemrxiv_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15007823/v2",
+        "file": "papers/rose_chemrxiv_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.26434/chemrxiv.15007823/v2",
+        "file": "papers/rose_chemrxiv_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrnet",
+    "kind": "paper",
+    "title": "Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts",
+    "authors": "Fanjie Xu; Wentao Guo; Feng Wang; Lin Yao; Hongshuai Wang; Fujie Tang; Zhifeng Gao; Linfeng Zhang; Weinan E; Zhong-Qun Tian; Jun Cheng",
+    "date": "2025-3-28",
+    "venue": "Nature Computational Science",
+    "doi": "10.1038/s43588-025-00783-z",
+    "url": "https://doi.org/10.1038/s43588-025-00783-z",
+    "file": "papers/nmrnet_natcompsci_2025.pdf",
+    "candidates": [
+      {
+        "url": "https://www.nature.com/articles/s43588-025-00783-z.pdf",
+        "file": "papers/nmrnet_natcompsci_2025.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://www.nature.com/articles/s43588-025-00783-z",
+        "file": "papers/nmrnet_natcompsci_2025.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s43588-025-00783-z",
+        "file": "papers/nmrnet_natcompsci_2025.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrsolver",
+    "kind": "paper",
+    "title": "NMR-Solver: automated structure elucidation via large-scale spectral matching and physics-guided fragment optimization",
+    "authors": "Yongqi Jin; Jun-Jie Wang; Fanjie Xu; Xiaohong Ji; Zhifeng Gao; Linfeng Zhang; Guolin Ke; Rong Zhu; Weinan E",
+    "date": "2026-4-2",
+    "venue": "Nature Communications",
+    "doi": "10.1038/s41467-026-71315-0",
+    "url": "https://doi.org/10.1038/s41467-026-71315-0",
+    "file": "papers/nmrsolver_natcommun_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://www.nature.com/articles/s41467-026-71315-0.pdf",
+        "file": "papers/nmrsolver_natcommun_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41467-026-71315-0",
+        "file": "papers/nmrsolver_natcommun_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-026-71315-0",
+        "file": "papers/nmrsolver_natcommun_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "blind",
+    "kind": "paper",
+    "title": "Bimodal Learning from Imperfect NMR Data (BLIND): A chemistry-ignorant model for autonomous structure elucidation from NMR",
+    "authors": "Ivan Zlobin; Ivan Bespalov; Maksim Shandybo; Nikolai Rekut; Yulia Nelyubina; Denis Chusov; Oleg Afanasyev; Valentin Novikov",
+    "date": "2026-7-14",
+    "venue": "ChemRxiv (preprint)",
+    "doi": "10.26434/chemrxiv.15006080/v1",
+    "url": "https://doi.org/10.26434/chemrxiv.15006080/v1",
+    "file": "papers/blind_chemrxiv_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15006080/v1",
+        "file": "papers/blind_chemrxiv_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006080/v1",
+        "file": "papers/blind_chemrxiv_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.26434/chemrxiv.15006080/v1",
+        "file": "papers/blind_chemrxiv_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrmind",
+    "kind": "paper",
+    "title": "NMRMind: A Transformer-Based Model Enabling the Elucidation from Multidimensional NMR to Structures",
+    "authors": "Xi Xue; Hanyu Sun; Jingying Sun; Luc Patiny; Xiangying Liu; Kai Chen; Jingjie Yan; Liangning Li; Xue Liu; Shu Xu; Dongming Zhang; Yafeng Deng; Yingda Zang; Yaling Gong; Jie Ma; Xiaojian Wang",
+    "date": "2025-10-10",
+    "venue": "Analytical Chemistry",
+    "doi": "10.1021/acs.analchem.5c03783",
+    "url": "https://doi.org/10.1021/acs.analchem.5c03783",
+    "file": "papers/nmrmind_analchem_2025.pdf",
+    "candidates": [
+      {
+        "url": "https://pubs.acs.org/doi/pdf/10.1021/acs.analchem.5c03783",
+        "file": "papers/nmrmind_analchem_2025.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://pubs.acs.org/doi/10.1021/acs.analchem.5c03783",
+        "file": "papers/nmrmind_analchem_2025.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1021/acs.analchem.5c03783",
+        "file": "papers/nmrmind_analchem_2025.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "chemstructllm",
+    "kind": "paper",
+    "title": "Enhancing molecular structure elucidation with reasoning-capable LLMs",
+    "authors": "Martin Priessner; Richard J. Lewis; Magnus J. Johansson; Jonathan M. Goodman; Jon Paul Janet; Anna Tomberg",
+    "date": "2026",
+    "venue": "Digital Discovery",
+    "doi": "10.1039/d5dd00359h",
+    "url": "https://doi.org/10.1039/d5dd00359h",
+    "file": "papers/chemstructllm_dd_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://pubs.rsc.org/en/content/articlepdf/2026/dd/d5dd00359h",
+        "file": "papers/chemstructllm_dd_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://pubs.rsc.org/en/content/articlehtml/2026/dd/d5dd00359h",
+        "file": "papers/chemstructllm_dd_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1039/d5dd00359h",
+        "file": "papers/chemstructllm_dd_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrexp",
+    "kind": "paper",
+    "title": "NMRexp: A database of 3.3 million experimental NMR spectra",
+    "authors": "Jun-Jie Wang; Yongqi Jin; Chen-Yu Zhi; Yu-Jie Liu; Xu-Hao Huang; Fanjie Xu; Xiaohong Ji; Xi Fang; Haoyi Tao; Weinan E; Linfeng Zhang; Guolin Ke; Rong Zhu",
+    "date": "2025-12-18",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-025-06245-5",
+    "url": "https://doi.org/10.1038/s41597-025-06245-5",
+    "file": "papers/nmrexp_scidata_2025.pdf",
+    "candidates": [
+      {
+        "url": "https://www.nature.com/articles/s41597-025-06245-5.pdf",
+        "file": "papers/nmrexp_scidata_2025.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41597-025-06245-5",
+        "file": "papers/nmrexp_scidata_2025.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41597-025-06245-5",
+        "file": "papers/nmrexp_scidata_2025.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrchallenge",
+    "kind": "paper",
+    "title": "NMR-Challenge for LLMs: Evaluating Chemical Reasoning in Humans and AI",
+    "authors": "Samiha Sharlin; Fariha Agbere; Kevin Ishimwe; Zuzana Osifová; Ondřej Socha; Martin Dračínský; Tyler R. Josephson",
+    "date": "2026-5-21",
+    "venue": "Journal of Chemical Information and Modeling",
+    "doi": "10.1021/acs.jcim.6c00481",
+    "url": "https://doi.org/10.1021/acs.jcim.6c00481",
+    "file": "papers/nmrchallenge_jcim_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jcim.6c00481",
+        "file": "papers/nmrchallenge_jcim_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c00481",
+        "file": "papers/nmrchallenge_jcim_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1021/acs.jcim.6c00481",
+        "file": "papers/nmrchallenge_jcim_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrarena",
+    "kind": "paper",
+    "title": "Can AI Help Chemists To Solve NMR?",
+    "authors": "Fedor Kliuev; Ivan Smirnov; Mikhail A. Losev; Oleg I. Afanasyev; Denis Chusov",
+    "date": "2026-12-11",
+    "venue": "ChemRxiv (preprint)",
+    "doi": "10.26434/chemrxiv.15006195/v3",
+    "url": "https://doi.org/10.26434/chemrxiv.15006195/v3",
+    "file": "papers/nmrarena_chemrxiv_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15006195/v3",
+        "file": "papers/nmrarena_chemrxiv_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006195/v3",
+        "file": "papers/nmrarena_chemrxiv_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.26434/chemrxiv.15006195/v3",
+        "file": "papers/nmrarena_chemrxiv_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "magnet",
+    "kind": "paper",
+    "title": "Chemical Shift Prediction Beyond the Electronic Structure Limit",
+    "authors": "Keir Adams; Corin C. Wagen; John Wolford; Marcus H. Sak; Josep Saurí; Zhitao Feng; Abhijeet S. Bhadauria; Michael A. Bailey; Jonah S. Downs; Sophia Z. Li; Amelia I. Liu; Tess Smidt; Robert S. Paton; Richard Y. Liu; Connor W. Coley; Eugene E. Kwan",
+    "date": "2026-7-13",
+    "venue": "ChemRxiv (preprint)",
+    "doi": "10.26434/chemrxiv.15005989/v1",
+    "url": "https://doi.org/10.26434/chemrxiv.15005989/v1",
+    "file": "papers/magnet_chemrxiv_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15005989/v1",
+        "file": "papers/magnet_chemrxiv_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15005989/v1",
+        "file": "papers/magnet_chemrxiv_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.26434/chemrxiv.15005989/v1",
+        "file": "papers/magnet_chemrxiv_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "mmst",
+    "kind": "paper",
+    "title": "Advancing Structure Elucidation with a Flexible Multi‐Spectral AI Model",
+    "authors": "Martin Priessner; Richard J. Lewis; Isak Lemurell; Magnus J. Johansson; JonathanM. Goodman; Jon Paul Janet; Anna Tomberg",
+    "date": "2025-11-26",
+    "venue": "Angewandte Chemie International Edition",
+    "doi": "10.1002/anie.202517611",
+    "url": "https://doi.org/10.1002/anie.202517611",
+    "file": "papers/mmst_anie_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/anie.202517611",
+        "file": "papers/mmst_anie_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.202517611",
+        "file": "papers/mmst_anie_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202517611",
+        "file": "papers/mmst_anie_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1002/anie.202517611",
+        "file": "papers/mmst_anie_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nmrpeak_journal",
+    "kind": "paper",
+    "title": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
+    "authors": "Fanjie Xu; Jinyuan Hu; Jingxiang Zou; Junjie Wang; Boying Huang; Zhifeng Gao; Xiaohong Ji; Weinan E; Zhong-Qun Tian; Fujie Tang; Jun Cheng",
+    "date": "2026-12-10",
+    "venue": "Nature Communications",
+    "doi": "10.1038/s41467-026-79806-w",
+    "url": "https://doi.org/10.1038/s41467-026-79806-w",
+    "file": "papers/nmrpeak_natcommun_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://www.nature.com/articles/s41467-026-79806-w.pdf",
+        "file": "papers/nmrpeak_natcommun_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41467-026-79806-w",
+        "file": "papers/nmrpeak_natcommun_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79806-w",
+        "file": "papers/nmrpeak_natcommun_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "jcim_review",
+    "kind": "paper",
+    "title": "Small-Molecule 1H and 13C NMR: From Chemical-Shift Prediction to Automated Structure Elucidation",
+    "authors": "Tingcai Dong; Chuanling Deng; Liqiu Tai; Meng Zhang; Yongfan Zi; Li Zhu; Fengmei Zhang; Le Cai",
+    "date": "2026-10-26",
+    "venue": "Journal of Chemical Information\nand Modeling",
+    "doi": "10.1021/acs.jcim.6c02915",
+    "url": "https://doi.org/10.1021/acs.jcim.6c02915",
+    "file": "papers/review_jcim_small_molecule_nmr_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jcim.6c02915",
+        "file": "papers/review_jcim_small_molecule_nmr_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c02915",
+        "file": "papers/review_jcim_small_molecule_nmr_2026.landing.html",
+        "type": "html"
+      },
+      {
+        "url": "https://doi.org/10.1021/acs.jcim.6c02915",
+        "file": "papers/review_jcim_small_molecule_nmr_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "aip_review",
+    "kind": "paper",
+    "title": "Recent progress in artificial intelligence enabled NMR spectroscopy: Methodologies, implementations, quality assessments, and prospects",
+    "authors": "Haolin Zhan; Yuqing Huang; Zhong Chen",
+    "date": "2026-3-1",
+    "venue": "Applied Physics Reviews",
+    "doi": "10.1063/5.0277355",
+    "url": "https://doi.org/10.1063/5.0277355",
+    "file": "papers/review_aip_ai_nmr_2026.pdf",
+    "candidates": [
+      {
+        "url": "https://pubs.aip.org/aip/apr/article-pdf/doi/10.1063/5.0277355/20933381/011322_1_5.0277355.pdf",
+        "file": "papers/review_aip_ai_nmr_2026.pdf",
+        "type": "pdf"
+      },
+      {
+        "url": "https://doi.org/10.1063/5.0277355",
+        "file": "papers/review_aip_ai_nmr_2026.landing.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "bruker_topchat",
+    "kind": "industry",
+    "title": "TopChat: Bruker Knowledge at Your Fingertips - An AI Assistant Built into TopSpin 5.1.0",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.bruker.com/en/resources/library/application-notes-mr/topchat-bruker-knowledge-at-your-fingertips-an-ai-assistant-built-into-topspin.html",
+    "file": "industry/bruker_topchat.html",
+    "candidates": [
+      {
+        "url": "https://www.bruker.com/en/resources/library/application-notes-mr/topchat-bruker-knowledge-at-your-fingertips-an-ai-assistant-built-into-topspin.html",
+        "file": "industry/bruker_topchat.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "bruker_topchat_whitepaper",
+    "kind": "industry",
+    "title": "Bruker TopChat whitepaper (BS-100183)",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.bruker.com/en/resources/library/application-notes-mr/topchat-bruker-knowledge-at-your-fingertips-an-ai-assistant-built-into-topspin/_jcr_content/root/overviewstage/contentpar/introlinks_copy_copy.download-asset.pdf/introlink_1/BS-100183_TopChat-Bruker-Knowledge-at-Your-Fingertips.pdf",
+    "file": "industry/bruker_topchat_whitepaper.pdf",
+    "candidates": [
+      {
+        "url": "https://www.bruker.com/en/resources/library/application-notes-mr/topchat-bruker-knowledge-at-your-fingertips-an-ai-assistant-built-into-topspin/_jcr_content/root/overviewstage/contentpar/introlinks_copy_copy.download-asset.pdf/introlink_1/BS-100183_TopChat-Bruker-Knowledge-at-Your-Fingertips.pdf",
+        "file": "industry/bruker_topchat_whitepaper.pdf",
+        "type": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "bruker_topspin",
+    "kind": "industry",
+    "title": "Bruker TopSpin NMR software",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/topspin.html",
+    "file": "industry/bruker_topspin.html",
+    "candidates": [
+      {
+        "url": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/topspin.html",
+        "file": "industry/bruker_topspin.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "bruker_cmc_assist",
+    "kind": "industry",
+    "title": "Bruker CMC-assist (end of life)",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/cmc-assist.html",
+    "file": "industry/bruker_cmc_assist.html",
+    "candidates": [
+      {
+        "url": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/cmc-assist.html",
+        "file": "industry/bruker_cmc_assist.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "bruker_nmrtist",
+    "kind": "industry",
+    "title": "Bruker NMRtist",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/nmrtist.html",
+    "file": "industry/bruker_nmrtist.html",
+    "candidates": [
+      {
+        "url": "https://www.bruker.com/en/products-and-solutions/mr/nmr-software/nmrtist.html",
+        "file": "industry/bruker_nmrtist.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "bruker_enc2026_press",
+    "kind": "industry",
+    "title": "Bruker Unveils New NMR Products and Workflow Solutions at ENC 2026",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://ir.bruker.com/press-releases/press-release-details/2026/Bruker-Unveils-New-NMR-Products-and-Workflow-Solutions-at-ENC-2026/default.asp",
+    "file": "industry/bruker_enc2026_press.html",
+    "candidates": [
+      {
+        "url": "https://ir.bruker.com/press-releases/press-release-details/2026/Bruker-Unveils-New-NMR-Products-and-Workflow-Solutions-at-ENC-2026/default.asp",
+        "file": "industry/bruker_enc2026_press.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "jeol_jason_60",
+    "kind": "industry",
+    "title": "Introducing JASON 6.0",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.jeoljason.com/2026/02/02/introducing-jason-6-0/",
+    "file": "industry/jeol_jason_60.html",
+    "candidates": [
+      {
+        "url": "https://www.jeoljason.com/2026/02/02/introducing-jason-6-0/",
+        "file": "industry/jeol_jason_60.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "jeol_jason_63",
+    "kind": "industry",
+    "title": "New version JASON 6.3 (MolAIClue)",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.jeoljason.com/new-version-jason-6-3/",
+    "file": "industry/jeol_jason_63.html",
+    "candidates": [
+      {
+        "url": "https://www.jeoljason.com/new-version-jason-6-3/",
+        "file": "industry/jeol_jason_63.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "sciy_history",
+    "kind": "industry",
+    "title": "SciY history",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://sciy.com/en/about/history.html",
+    "file": "industry/sciy_history.html",
+    "candidates": [
+      {
+        "url": "https://sciy.com/en/about/history.html",
+        "file": "industry/sciy_history.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "wiley_ml",
+    "kind": "industry",
+    "title": "Wiley Machine Learning and Prediction",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://sciencesolutions.wiley.com/machine-learning-and-prediction-at-wiley-science-solutions/",
+    "file": "industry/wiley_ml.html",
+    "candidates": [
+      {
+        "url": "https://sciencesolutions.wiley.com/machine-learning-and-prediction-at-wiley-science-solutions/",
+        "file": "industry/wiley_ml.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "wiley_nanalysis_edition",
+    "kind": "industry",
+    "title": "Wiley Announces Nanalysis Edition of KnowItAll Software",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://sciencesolutions.wiley.com/news-wiley-announces-nanalysis-edition-of-knowitall-software/",
+    "file": "industry/wiley_nanalysis_edition.html",
+    "candidates": [
+      {
+        "url": "https://sciencesolutions.wiley.com/news-wiley-announces-nanalysis-edition-of-knowitall-software/",
+        "file": "industry/wiley_nanalysis_edition.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "nanalysis_wiley_2025",
+    "kind": "industry",
+    "title": "Nanalysis announces support from Wiley for NMR Instruments in KnowItAll 2026",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://nanalysis.com/s/Nanalysis-announces-support-from-Wiley-for-NMR-Instruments-in-KnowItAll-2026.pdf",
+    "file": "industry/nanalysis_wiley_2025.pdf",
+    "candidates": [
+      {
+        "url": "https://nanalysis.com/s/Nanalysis-announces-support-from-Wiley-for-NMR-Instruments-in-KnowItAll-2026.pdf",
+        "file": "industry/nanalysis_wiley_2025.pdf",
+        "type": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "rowan_nmr",
+    "kind": "industry",
+    "title": "Rowan NMR Prediction (MagNET)",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://rowansci.com/tools/nmr",
+    "file": "industry/rowan_nmr.html",
+    "candidates": [
+      {
+        "url": "https://rowansci.com/tools/nmr",
+        "file": "industry/rowan_nmr.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "rowan_blog",
+    "kind": "industry",
+    "title": "Rowan blog: NMR spectroscopy",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://rowansci.substack.com/p/nmr-spectroscopy",
+    "file": "industry/rowan_blog.html",
+    "candidates": [
+      {
+        "url": "https://rowansci.substack.com/p/nmr-spectroscopy",
+        "file": "industry/rowan_blog.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "rombo_home",
+    "kind": "industry",
+    "title": "Rombo AI",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://rombo.ai/",
+    "file": "industry/rombo_home.html",
+    "candidates": [
+      {
+        "url": "https://rombo.ai/",
+        "file": "industry/rombo_home.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "rombo_spectra",
+    "kind": "industry",
+    "title": "Rombo Spectra Agent",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://rombo.ai/spectra",
+    "file": "industry/rombo_spectra.html",
+    "candidates": [
+      {
+        "url": "https://rombo.ai/spectra",
+        "file": "industry/rombo_spectra.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "rombo_changelog",
+    "kind": "industry",
+    "title": "Spectra Agent initial launch changelog",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://spectra.rombo.ai/changelog/initial-launch",
+    "file": "industry/rombo_changelog.html",
+    "candidates": [
+      {
+        "url": "https://spectra.rombo.ai/changelog/initial-launch",
+        "file": "industry/rombo_changelog.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "axio_basf_case",
+    "kind": "industry",
+    "title": "axio concept case study: BASF NMR spectroscopy",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.axioconcept.com/case-study-basf-nmr-spektroskopie.html",
+    "file": "industry/axio_basf_case.html",
+    "candidates": [
+      {
+        "url": "https://www.axioconcept.com/case-study-basf-nmr-spektroskopie.html",
+        "file": "industry/axio_basf_case.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "basf_postdoc",
+    "kind": "industry",
+    "title": "BASF Postdoc NMR Data Science (AMMRL, Sep 2026)",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://ammrl.org/archives/September-2026/0060.html",
+    "file": "industry/basf_postdoc.html",
+    "candidates": [
+      {
+        "url": "https://ammrl.org/archives/September-2026/0060.html",
+        "file": "industry/basf_postdoc.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "pfizer_spectrus",
+    "kind": "industry",
+    "title": "Digitalisation helps streamline analytical lab data at Pfizer",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.scientific-computing.com/article/digitalisation-helps-streamline-analytical-lab-data-pfizer",
+    "file": "industry/pfizer_spectrus.html",
+    "candidates": [
+      {
+        "url": "https://www.scientific-computing.com/article/digitalisation-helps-streamline-analytical-lab-data-pfizer",
+        "file": "industry/pfizer_spectrus.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "acd_milliporesigma",
+    "kind": "industry",
+    "title": "ACD/Labs Announce MilliporeSigma Partnership at SMASH 2023",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://acdlabs.com/resource/acd-labs-announce-milliporesigma-partnership-at-smash-2023",
+    "file": "industry/acd_milliporesigma.html",
+    "candidates": [
+      {
+        "url": "https://acdlabs.com/resource/acd-labs-announce-milliporesigma-partnership-at-smash-2023",
+        "file": "industry/acd_milliporesigma.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "sigma_chemistwin",
+    "kind": "industry",
+    "title": "ChemisTwin Portal and Digital Reference Materials (dRMs)",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.sigmaaldrich.com/US/en/services/software-and-digital-platforms/digital-reference-materials",
+    "file": "industry/sigma_chemistwin.html",
+    "candidates": [
+      {
+        "url": "https://www.sigmaaldrich.com/US/en/services/software-and-digital-platforms/digital-reference-materials",
+        "file": "industry/sigma_chemistwin.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "acd_pfizer_blog",
+    "kind": "industry",
+    "title": "ACD/Labs blog: Shining a Light on Dark Data - How Pfizer Collects Analytical Knowledge",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.acdlabs.com/blog/shining-a-light-on-dark-data-how-pfizer-collects-analytical-knowledge-for-access-and-reuse/",
+    "file": "industry/acd_pfizer_blog.html",
+    "candidates": [
+      {
+        "url": "https://www.acdlabs.com/blog/shining-a-light-on-dark-data-how-pfizer-collects-analytical-knowledge-for-access-and-reuse/",
+        "file": "industry/acd_pfizer_blog.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "acd_syngenta_case",
+    "kind": "industry",
+    "title": "ACD/Labs case study: Automated Structure Verification at Syngenta",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://www.acdlabs.com/wp-content/uploads/download/docs/case_study/case-study-automated-structure-verification-syngenta.pdf",
+    "file": "industry/acd_syngenta_case.pdf",
+    "candidates": [
+      {
+        "url": "https://www.acdlabs.com/wp-content/uploads/download/docs/case_study/case-study-automated-structure-verification-syngenta.pdf",
+        "file": "industry/acd_syngenta_case.pdf",
+        "type": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "etconsortium_portfolio",
+    "kind": "industry",
+    "title": "Enabling Technologies Consortium project portfolio",
+    "authors": "",
+    "date": "",
+    "venue": "industry page",
+    "doi": "",
+    "url": "https://etconsortium.org/project-portfolio/",
+    "file": "industry/etconsortium_portfolio.html",
+    "candidates": [
+      {
+        "url": "https://etconsortium.org/project-portfolio/",
+        "file": "industry/etconsortium_portfolio.html",
+        "type": "html"
+      }
+    ]
+  },
+  {
+    "id": "az_hsqc",
+    "kind": "code",
+    "title": "GitHub repository: AstraZeneca/hsqc_structure_elucidation",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/AstraZeneca/hsqc_structure_elucidation",
+    "file": "code/az_hsqc.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/AstraZeneca/hsqc_structure_elucidation/zip/refs/heads/main",
+        "file": "code/az_hsqc.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/AstraZeneca/hsqc_structure_elucidation/zip/refs/heads/master",
+        "file": "code/az_hsqc.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "chemstructllm",
+    "kind": "code",
+    "title": "GitHub repository: mpriessner/ChemStructLLM_",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/mpriessner/ChemStructLLM_",
+    "file": "code/chemstructllm.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/mpriessner/ChemStructLLM_/zip/refs/heads/main",
+        "file": "code/chemstructllm.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/mpriessner/ChemStructLLM_/zip/refs/heads/master",
+        "file": "code/chemstructllm.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "rose_code",
+    "kind": "code",
+    "title": "GitHub repository: romboai/rose-1h-nmr",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/romboai/rose-1h-nmr",
+    "file": "code/rose_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/romboai/rose-1h-nmr/zip/refs/heads/main",
+        "file": "code/rose_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/romboai/rose-1h-nmr/zip/refs/heads/master",
+        "file": "code/rose_code.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "nmrsolver_code",
+    "kind": "code",
+    "title": "GitHub repository: YongqiJin/NMR-Solver",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/YongqiJin/NMR-Solver",
+    "file": "code/nmrsolver_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/YongqiJin/NMR-Solver/zip/refs/heads/main",
+        "file": "code/nmrsolver_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/YongqiJin/NMR-Solver/zip/refs/heads/master",
+        "file": "code/nmrsolver_code.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "chefnmr_code",
+    "kind": "code",
+    "title": "GitHub repository: ml-struct-bio/chefnmr",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/ml-struct-bio/chefnmr",
+    "file": "code/chefnmr_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/ml-struct-bio/chefnmr/zip/refs/heads/main",
+        "file": "code/chefnmr_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/ml-struct-bio/chefnmr/zip/refs/heads/master",
+        "file": "code/chefnmr_code.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "nmrtrans_code",
+    "kind": "code",
+    "title": "GitHub repository: little1d/NMRTrans",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/little1d/NMRTrans",
+    "file": "code/nmrtrans_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/little1d/NMRTrans/zip/refs/heads/main",
+        "file": "code/nmrtrans_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/little1d/NMRTrans/zip/refs/heads/master",
+        "file": "code/nmrtrans_code.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "nmrnetpp_code",
+    "kind": "code",
+    "title": "GitHub repository: YongqiJin/NMRNetplusplus",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/YongqiJin/NMRNetplusplus",
+    "file": "code/nmrnetpp_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/YongqiJin/NMRNetplusplus/zip/refs/heads/main",
+        "file": "code/nmrnetpp_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/YongqiJin/NMRNetplusplus/zip/refs/heads/master",
+        "file": "code/nmrnetpp_code.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "prism_code",
+    "kind": "code",
+    "title": "GitHub repository: alhqlearn/PRISM",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/alhqlearn/PRISM",
+    "file": "code/prism_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/alhqlearn/PRISM/zip/refs/heads/main",
+        "file": "code/prism_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/alhqlearn/PRISM/zip/refs/heads/master",
+        "file": "code/prism_code.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "specmol_code",
+    "kind": "code",
+    "title": "GitHub repository: Eurekashen/SpecMol",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/Eurekashen/SpecMol",
+    "file": "code/specmol_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/Eurekashen/SpecMol/zip/refs/heads/main",
+        "file": "code/specmol_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/Eurekashen/SpecMol/zip/refs/heads/master",
+        "file": "code/specmol_code.zip",
+        "type": "zip"
+      }
+    ]
+  },
+  {
+    "id": "secs_code",
+    "kind": "code",
+    "title": "GitHub repository: lamalab-org/secs",
+    "authors": "",
+    "date": "",
+    "venue": "GitHub",
+    "doi": "",
+    "url": "https://github.com/lamalab-org/secs",
+    "file": "code/secs_code.zip",
+    "candidates": [
+      {
+        "url": "https://codeload.github.com/lamalab-org/secs/zip/refs/heads/main",
+        "file": "code/secs_code.zip",
+        "type": "zip"
+      },
+      {
+        "url": "https://codeload.github.com/lamalab-org/secs/zip/refs/heads/master",
+        "file": "code/secs_code.zip",
+        "type": "zip"
+      }
+    ]
+  }
+]

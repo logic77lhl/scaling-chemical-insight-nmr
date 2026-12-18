@@ -1,0 +1,9 @@
+# Reports (viewable HTML + source markdown)
+!/nmr-*.md
+!/nmr-*.html
+/README.md
+/.gitattributes
+
+# Full local source library
+!/ai-nmr-sources/
+!/ai-nmr-sources/**

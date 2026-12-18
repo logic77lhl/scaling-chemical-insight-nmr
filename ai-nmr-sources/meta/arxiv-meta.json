@@ -1,0 +1,72 @@
+[
+  {
+    "id": "2601.18524v2",
+    "title": "From Human Labels to Literature: Semi-Supervised Learning of NMR Chemical Shifts at Scale",
+    "published": "2026-01-26T14:35:25Z",
+    "updated": "2026-09-06T19:28:05Z",
+    "authors": "Yongqi Jin; Yecheng Wang; Jun-jie Wang; Rong Zhu; Guolin Ke; Weinan E"
+  },
+  {
+    "id": "2602.08752v3",
+    "title": "NMRPeak: a ready-to-use intelligent system for molecular structure elucidation enabled by synergistic cross-modal learning",
+    "published": "2026-02-09T14:55:09Z",
+    "updated": "2026-03-29T13:00:45Z",
+    "authors": "Fanjie Xu; Jinyuan Hu; Jingxiang Zou; Junjie Wang; Boying Huang; Zhifeng Gao; Xiaohong Ji; Weinan E; Zhong-Qun Tian; Fujie Tang; Jun Cheng"
+  },
+  {
+    "id": "2509.21861v3",
+    "title": "SpecMol: A Spectroscopy-Grounded Foundation Model for Multi-Task Molecular Learning",
+    "published": "2025-09-26T04:37:44Z",
+    "updated": "2026-03-20T20:58:21Z",
+    "authors": "Shuaike Shen; Jiaqing Xie; Zhuo Yang; Antong Zhang; Shuzhou Sun; Ben Gao; Tianfan Fu; Biqing Qi; Yuqiang Li"
+  },
+  {
+    "id": "2601.15763v1",
+    "title": "NMRGym: A Comprehensive Benchmark for Nuclear Magnetic Resonance Based Molecular Structure Elucidation",
+    "published": "2026-01-22T08:56:05Z",
+    "updated": "2026-01-22T08:56:05Z",
+    "authors": "Zheng Fang; Chen Yang; Hai-tao Yu; Haoming Luo; Haitao He; Jiaqing Xie; Zhuo Yang; Jun Xia"
+  },
+  {
+    "id": "2603.23101v6",
+    "title": "SpecXMaster Technical Report",
+    "published": "2026-03-24T11:49:41Z",
+    "updated": "2026-11-09T05:45:54Z",
+    "authors": "Yutang Ge; Yaning Cui; Hanzheng Li; Jun-Jie Wang; Fanjie Xu; Jinhan Dong; Yongqi Jin; Dongxu Cui; Peng Jin; Guojiang Zhao; Hengxing Cai; Tianci Yangfeng; Xueqing Chen; Hongshuai Wang; Changhao Nai; Jiarun Liu; Zheng Zhang; Rong Zhu; Linfeng Zhang; Xiaohong Ji; Zhifeng Gao"
+  },
+  {
+    "id": "2512.03127v1",
+    "title": "Atomic Diffusion Models for Small Molecule Structure Elucidation from NMR Spectra",
+    "published": "2025-12-02T18:59:13Z",
+    "updated": "2025-12-02T18:59:13Z",
+    "authors": "Ziyu Xiong; Yichi Zhang; Foyez Alauddin; Chu Xin Cheng; Joon Soo An; Mohammad R. Seyedsayamdost; Ellen D. Zhong"
+  },
+  {
+    "id": "2602.10158v1",
+    "title": "NMRTrans: Structure Elucidation from Experimental NMR Spectra via Set Transformers",
+    "published": "2026-02-10T03:37:41Z",
+    "updated": "2026-02-10T03:37:41Z",
+    "authors": "Liujia Yang; Zhuo Yang; Jiaqing Xie; Yubin Wang; Ben Gao; Tianfan Fu; Xingjian Wei; Jiaxing Sun; Jiang Wu; Conghui He; Yuqiang Li; Qinying Gu"
+  },
+  {
+    "id": "2512.18531v2",
+    "title": "Pushing the limits of one-dimensional NMR spectroscopy for automated structure elucidation using artificial intelligence",
+    "published": "2025-12-20T22:56:49Z",
+    "updated": "2026-06-09T17:07:47Z",
+    "authors": "Frank Hu; Jonathan M. Tubb; Dimitris Argyropoulos; Sergey Golotvin; Mikhail Elyashberg; Grant M. Rotskoff; Matthew W. Kanan; Thomas E. Markland"
+  },
+  {
+    "id": "2606.20756v1",
+    "title": "A large-scale foundation model enables simulation-to-real adaptation for nuclear magnetic resonance-based molecular structure analysis",
+    "published": "2026-06-18T07:58:33Z",
+    "updated": "2026-06-18T07:58:33Z",
+    "authors": "Chen Yang; Zheng Fang; Hanyu Sun; Fanjie Xu; Hongxin Xiang; Hanyu Gao; Xiangxiang Zeng; Yuqiang Li; Xiaojian Wang; Jun Xia"
+  },
+  {
+    "id": "2605.18791v1",
+    "title": "SpecX: A Large-Scale Benchmark for Multi-Modal Spectroscopy and Cross-Paradigm Evaluation",
+    "published": "2026-05-11T04:12:58Z",
+    "updated": "2026-05-11T04:12:58Z",
+    "authors": "Chengrui Xiang; Tengfei Ma; Yujie Chen; Tong Wang; Haowen Chen; Xiangxiang Zeng"
+  }
+]

@@ -1,0 +1,157 @@
+03:22:39 nmrnetpp [pdf] try 1 http=200 curl=0 dl=1399026 file=1399026 82.3s OK
+03:23:03 specxmaster [pdf] try 1 http=200 curl=0 dl=3077521 file=3077521 106.5s OK
+03:23:45 nmrgym [pdf] try 1 http=200 curl=0 dl=3175755 file=3175755 148.5s OK
+03:23:56 specmol [pdf] try 1 http=200 curl=0 dl=2558227 file=2558227 159.9s OK
+03:24:40 nmrpeak [pdf] try 1 http=200 curl=0 dl=5307034 file=5307034 203.5s OK
+03:24:41 prism [pdf] try 1 http=403 curl=0 dl=5459 file=5459 1.2s 
+03:24:43 prism [pdf] try 1 http=403 curl=0 dl=5486 file=5486 1.8s 
+03:24:43 prism [html] try 1 http=403 curl=0 dl=5464 file=5464 0.7s 
+03:24:48 prism [html] try 1 http=403 curl=33 dl=0 file=5464 4.7s 
+03:24:49 rose [pdf] try 1 http=403 curl=0 dl=5453 file=5453 1.1s 
+03:24:51 rose [html] try 1 http=403 curl=0 dl=5458 file=5458 1.2s 
+03:24:53 rose [html] try 1 http=403 curl=0 dl=0 file=5458 2.1s 
+03:25:04 nmrnet [pdf] try 1 http=200 curl=0 dl=353503 file=353503 10.8s 
+03:25:12 nmrnet [pdf] try 2 http=200 curl=33 dl=0 file=353503 6.5s 
+03:25:22 specx [pdf] try 1 http=200 curl=0 dl=2159487 file=2159487 85.4s OK
+03:25:23 nmrnet [pdf] try 3 http=200 curl=33 dl=0 file=353503 10.4s 
+03:25:28 nmrsolver [pdf] try 1 http=200 curl=0 dl=1318808 file=1318808 6.7s OK
+03:25:30 blind [pdf] try 1 http=403 curl=0 dl=5453 file=5453 1.5s 
+03:25:32 blind [html] try 1 http=403 curl=0 dl=5346 file=5346 1.6s 
+03:25:33 nmrnet [pdf] try 4 http=200 curl=33 dl=0 file=353503 7.8s 
+03:25:37 blind [html] try 1 http=403 curl=33 dl=0 file=5346 5.3s 
+03:25:41 nmrmind [pdf] try 1 http=403 curl=0 dl=5293 file=5293 4.5s 
+03:25:43 nmrnet [pdf] try 5 http=200 curl=33 dl=0 file=353503 8.6s 
+03:25:46 nmrmind [html] try 1 http=403 curl=0 dl=5274 file=5274 4.3s 
+03:25:52 nmrnet [pdf] try 6 http=200 curl=33 dl=0 file=353503 7.3s 
+03:25:52 nmrmind [html] try 1 http=403 curl=33 dl=0 file=5274 5.9s 
+03:25:56 chemstructllm [pdf] try 1 http=403 curl=0 dl=5308 file=5308 3.9s 
+03:25:59 chemstructllm [html] try 1 http=403 curl=0 dl=5312 file=5312 3.5s 
+03:26:04 chemstructllm [html] try 1 http=403 curl=33 dl=0 file=5312 4.7s 
+03:26:08 nmrnet [pdf] try 7 http=200 curl=33 dl=0 file=353503 15.3s 
+03:26:15 ultranmr [pdf] try 1 http=200 curl=0 dl=3555837 file=3555837 150.2s OK
+03:26:16 nmrchallenge [pdf] try 1 http=403 curl=0 dl=5277 file=5277 1.3s 
+03:26:18 nmrchallenge [html] try 1 http=403 curl=0 dl=5257 file=5257 1.5s 
+03:26:20 nmrchallenge [html] try 1 http=403 curl=0 dl=0 file=5257 1.7s 
+03:26:22 nmrarena [pdf] try 1 http=403 curl=0 dl=5459 file=5459 2.1s 
+03:26:24 nmrarena [html] try 1 http=403 curl=0 dl=5343 file=5343 1.8s 
+03:26:24 nmrnet [pdf] try 8 http=200 curl=33 dl=0 file=353503 14.1s 
+03:26:26 nmrarena [html] try 1 http=403 curl=33 dl=0 file=5343 2.0s 
+03:26:29 magnet [pdf] try 1 http=403 curl=0 dl=5456 file=5456 3.1s 
+03:26:30 magnet [html] try 1 http=403 curl=0 dl=5459 file=5459 0.8s 
+03:26:31 nmrnet [html] try 1 http=200 curl=0 dl=353509 file=353509 5.3s OK
+03:26:32 magnet [html] try 1 http=403 curl=0 dl=0 file=5459 2.0s 
+03:26:32 mmst [pdf] try 1 http=403 curl=0 dl=5353 file=5353 1.3s 
+03:26:33 mmst [pdf] try 1 http=403 curl=0 dl=5496 file=5496 0.7s 
+03:26:34 mmst [html] try 1 http=403 curl=0 dl=5474 file=5474 0.8s 
+03:26:36 mmst [html] try 1 http=403 curl=33 dl=0 file=5474 1.9s 
+03:26:37 jcim_review [pdf] try 1 http=403 curl=0 dl=5278 file=5278 1.0s 
+03:26:39 jcim_review [html] try 1 http=403 curl=0 dl=5258 file=5258 2.4s 
+03:26:41 jcim_review [html] try 1 http=403 curl=33 dl=0 file=5258 1.7s 
+03:26:43 aip_review [pdf] try 1 http=403 curl=0 dl=5443 file=5443 1.9s 
+03:26:45 aip_review [html] try 1 http=403 curl=0 dl=5486 file=5486 2.0s 
+03:26:51 bruker_topchat [html] try 1 http=200 curl=0 dl=269087 file=269087 6.6s OK
+03:26:59 nmrpeak_journal [pdf] try 1 http=200 curl=0 dl=5176958 file=5176958 27.4s OK
+03:27:10 bruker_topspin [html] try 1 http=200 curl=0 dl=327202 file=327202 11.4s OK
+03:27:13 nmrexp [pdf] try 1 http=200 curl=0 dl=3146761 file=3146761 69.2s OK
+03:27:18 bruker_cmc_assist [html] try 1 http=200 curl=0 dl=234373 file=234373 7.9s OK
+03:27:21 bruker_nmrtist [html] try 1 http=200 curl=0 dl=299560 file=299560 7.7s OK
+03:27:22 bruker_enc2026_press [html] try 1 http=404 curl=0 dl=66458 file=66458 3.2s 
+03:27:22 bruker_topchat_whitepaper [pdf] try 1 http=200 curl=0 dl=863159 file=863159 30.4s OK
+03:27:28 sciy_history [html] try 1 http=200 curl=0 dl=5996 file=5996 5.9s OK
+03:27:30 jeol_jason_60 [html] try 1 http=200 curl=0 dl=182977 file=182977 8.9s OK
+03:27:30 wiley_ml [html] try 1 http=200 curl=0 dl=77842 file=77842 2.2s OK
+03:27:32 wiley_nanalysis_edition [html] try 1 http=200 curl=0 dl=73816 file=73816 1.6s OK
+03:27:33 jeol_jason_63 [html] try 1 http=200 curl=0 dl=201535 file=201535 11.3s OK
+03:27:44 nanalysis_wiley_2025 [pdf] try 1 http=200 curl=0 dl=70373 file=70373 14.3s OK
+03:27:48 rombo_home [html] try 1 http=200 curl=0 dl=52500 file=52500 3.8s OK
+03:27:50 rombo_spectra [html] try 1 http=200 curl=0 dl=32782 file=32782 1.7s OK
+03:27:54 rombo_changelog [html] try 1 http=200 curl=0 dl=11040 file=11040 4.4s OK
+03:27:57 axio_basf_case [html] try 1 http=200 curl=0 dl=14967 file=14967 2.3s OK
+03:27:59 basf_postdoc [html] try 1 http=200 curl=0 dl=7893 file=7893 2.3s OK
+03:28:02 rowan_nmr [html] try 1 http=200 curl=0 dl=410894 file=410894 29.9s OK
+03:28:02 pfizer_spectrus [html] try 1 http=200 curl=0 dl=66183 file=66183 2.8s OK
+03:28:04 acd_milliporesigma [html] try 1 http=403 curl=0 dl=5457 file=5457 1.7s 
+03:28:04 nmrtrans [pdf] try 1 http=200 curl=0 dl=4118786 file=4118786 301.0s OK
+03:28:05 acd_syngenta_case [pdf] try 1 http=403 curl=0 dl=5602 file=5602 1.1s 
+03:28:05 acd_pfizer_blog [html] try 1 http=403 curl=0 dl=5598 file=5598 1.4s 
+03:28:06 etconsortium_portfolio [html] try 1 http=403 curl=0 dl=5280 file=5280 1.1s 
+03:28:41 rowan_blog [html] try 1 http=0 curl=28 dl=0 file=0 67.8s 
+03:32:43 chemstructllm [zip] try 1 http=200 curl=0 dl=11969716 file=11969716 277.0s OK
+03:34:17 nmrsolver_code [zip] try 1 http=200 curl=0 dl=4684967 file=4684967 93.9s OK
+03:34:30 chefnmr_code [zip] try 1 http=200 curl=0 dl=337495 file=337495 13.2s OK
+03:34:47 nmrtrans_code [zip] try 1 http=200 curl=0 dl=584408 file=584408 16.3s OK
+03:34:56 nmrnetpp_code [zip] try 1 http=200 curl=0 dl=353454 file=353454 9.3s OK
+03:34:58 prism_code [zip] try 1 http=200 curl=0 dl=107191 file=107191 1.8s OK
+03:35:10 specmol_code [zip] try 1 http=200 curl=0 dl=521324 file=521324 12.8s OK
+03:38:51 secs_code [zip] try 1 http=200 curl=0 dl=6796905 file=6796905 220.2s OK
+03:46:43 chefnmr [pdf] try 1 http=200 curl=28 dl=10743577 file=10743577 1444.1s 
+03:51:54 rose_code [zip] try 1 http=200 curl=0 dl=17698827 file=17698827 1392.4s OK
+03:52:06 sigma_chemistwin [html] try 1 http=0 curl=28 dl=0 file=0 1444.1s 
+03:52:09 az_hsqc [zip] try 1 http=200 curl=28 dl=24180216 file=24180216 1444.1s OK
+03:54:19 chefnmr [pdf] try 2 http=206 curl=0 dl=10430454 file=21174031 454.7s OK
+
+DONE 42/60 ok in 1983s
+FAIL industry acd_milliporesigma       
+FAIL industry acd_pfizer_blog          
+FAIL industry acd_syngenta_case        
+FAIL paper    aip_review               
+OK   industry axio_basf_case           industry/axio_basf_case.html
+OK   code     az_hsqc                  code/az_hsqc.zip
+OK   industry basf_postdoc             industry/basf_postdoc.html
+FAIL paper    blind                    
+OK   industry bruker_cmc_assist        industry/bruker_cmc_assist.html
+FAIL industry bruker_enc2026_press     
+OK   industry bruker_nmrtist           industry/bruker_nmrtist.html
+OK   industry bruker_topchat           industry/bruker_topchat.html
+OK   industry bruker_topchat_whitepaper industry/bruker_topchat_whitepaper.pdf
+OK   industry bruker_topspin           industry/bruker_topspin.html
+OK   paper    chefnmr                  papers/chefnmr_arxiv2512.03127.pdf
+OK   code     chefnmr_code             code/chefnmr_code.zip
+FAIL paper    chemstructllm            
+OK   code     chemstructllm            code/chemstructllm.zip
+FAIL industry etconsortium_portfolio   
+FAIL paper    jcim_review              
+OK   industry jeol_jason_60            industry/jeol_jason_60.html
+OK   industry jeol_jason_63            industry/jeol_jason_63.html
+FAIL paper    magnet                   
+FAIL paper    mmst                     
+OK   industry nanalysis_wiley_2025     industry/nanalysis_wiley_2025.pdf
+OK   paper    nmr1d_limits             papers/nmr1d_limits_arxiv2512.18531.pdf
+FAIL paper    nmrarena                 
+FAIL paper    nmrchallenge             
+OK   paper    nmrexp                   papers/nmrexp_scidata_2025.pdf
+OK   paper    nmrgym                   papers/nmrgym_arxiv2601.15763.pdf
+FAIL paper    nmrmind                  
+OK   paper    nmrnet                   papers/nmrnet_natcompsci_2025.landing.html
+OK   paper    nmrnetpp                 papers/nmrnetpp_arxiv2601.18524.pdf
+OK   code     nmrnetpp_code            code/nmrnetpp_code.zip
+OK   paper    nmrpeak                  papers/nmrpeak_arxiv2602.08752.pdf
+OK   paper    nmrpeak_journal          papers/nmrpeak_natcommun_2026.pdf
+OK   paper    nmrsolver                papers/nmrsolver_natcommun_2026.pdf
+OK   code     nmrsolver_code           code/nmrsolver_code.zip
+OK   paper    nmrtrans                 papers/nmrtrans_arxiv2602.10158.pdf
+OK   code     nmrtrans_code            code/nmrtrans_code.zip
+OK   industry pfizer_spectrus          industry/pfizer_spectrus.html
+FAIL paper    prism                    
+OK   code     prism_code               code/prism_code.zip
+OK   industry rombo_changelog          industry/rombo_changelog.html
+OK   industry rombo_home               industry/rombo_home.html
+OK   industry rombo_spectra            industry/rombo_spectra.html
+FAIL paper    rose                     
+OK   code     rose_code                code/rose_code.zip
+FAIL industry rowan_blog               
+OK   industry rowan_nmr                industry/rowan_nmr.html
+OK   industry sciy_history             industry/sciy_history.html
+OK   code     secs_code                code/secs_code.zip
+FAIL industry sigma_chemistwin         
+OK   paper    specmol                  papers/specmol_arxiv2509.21861.pdf
+OK   code     specmol_code             code/specmol_code.zip
+OK   paper    specx                    papers/specx_arxiv2605.18791.pdf
+OK   paper    specxmaster              papers/specxmaster_arxiv2603.23101.pdf
+OK   paper    ultranmr                 papers/ultranmr_arxiv2606.20756.pdf
+OK   industry wiley_ml                 industry/wiley_ml.html
+OK   industry wiley_nanalysis_edition  industry/wiley_nanalysis_edition.html
+04:40:12 az_hsqc [zip] try 1 http=200 curl=28 dl=20431652 file=20431652 2704.1s OK
+
+DONE 1/1 ok in 2704s
+OK   code     az_hsqc                  code/az_hsqc.zip

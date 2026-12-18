@@ -1,0 +1,96 @@
+Digitalisation helps streamline analytical lab data at Pfizer | Scientific Computing World
+
+Digitalisation helps streamline analytical lab data at Pfizer | Scientific Computing World
+Skip to main content
+Social media links SCW
+LinkedIn
+Twitter
+Log in
+Register
+Applications
+Data &amp; Visualisation
+Digital laboratory
+Modelling and simulation
+Industries
+Chemistry and pharma
+Energy and environment
+Engineering and physics
+Life sciences and biotech
+Technologies
+AI
+Cloud computing
+Edge
+HPC
+Quantum
+SCW75
+Lab Informatics Guide
+Breakthroughs
+Resources
+Events
+Suppliers
+Webcasts
+White papers
+Search
+Sponsored
+Digitalisation helps streamline analytical lab data at Pfizer
+Navigating the complexities of laboratories can be a common challenge in R&amp;D organisations (Credit: Gorodenkoff/Shutterstock.com)
+Baljit Bains, Marketing Communications Specialist at ACD/Labs reveals how Pfizer’s PSSM team tackled inefficient data processing by adopting Spectrus software, standardising data management, enhancing collaboration, and enabling AI integration.
+Inefficient and non-standardised data processing, analysis, and reporting&nbsp;
+Navigating the complexities of laboratories equipped with various instruments and diverse software packages is a common challenge in R&amp;D organisations. Like many others, the team of process chemists in Pfizer’s Pharmaceutical Sciences Small Molecule (PSSM) team faced this problem. They had a variety of instruments and processed their LC/UV/MS data using multiple software packages. This resulted in scientists having to learn multiple applications with different interfaces. Equally problematic was data inconsistency, access, and lack of context (metadata, structures, etc.), the data was not findable, accessible, interoperable, and reusable (FAIR). &nbsp;
+Implementing digitalisation for more efficient data integration and management&nbsp;
+Most pharmaceutical organisations, including Pfizer, have already taken steps to optimise their workflows by adopting computerised tools to convert their manual processes and operations into digital formats (including digitisation of documents, automation of workflows, etc.). This not only minimises laborious, error-prone manual completion of tasks but also enhances data accessibility and sharing.
+The PSSM team at Pfizer required consistent and standardised data that was easily accessible and shareable. To effectively meet these requirements, as well as the data management and efficiency goals of the team, a workflow using ACD/Labs Spectrus platform software was introduced. The Spectrus Platform allows for scattered data to be collected and integrated from all major LC/MS instrument sources into a single normalised format and enables the creation of workflows for semi- or fully- &nbsp;automated processing, analysis and customised data reporting. Knowledge management capabilities ensure that this normalised data is stored with its chemical context for use by scientists and data science projects.&nbsp;
+Leveraging Spectrus software empowers users to harmonise and manage data more effectively, enables accessibility to data, and allows informed data-driven decisions to be made faster.
+Harmonise data for easier retrieval
+Spectrus provides a vendor-neutral and standardised solution to capture, unify, store, and access FAIR analytical data. It allows multiple file formats and data types to be harmonised into a single standardised data format and all analytical analysis and processing, no matter the technique the PSSM team use (NMR, LC/MS, and PXRD), can be done in a single interface, eliminating data silos and allowing data continuity.&nbsp;
+Make informed data-driven decisions faster with better data management&nbsp;
+With the new workflow, the PSSM scientists can store their homogenised data in centralised, easily accessible, chemically intelligent databases. These strategically curated databases of live analytical and chemical information can be easily searched by various parameters (structure, spectra, text-based queries) and ensure that scientists have access to the right data at the right time—empowering them to make insightful, confident, and informed decisions.&nbsp;
+Easier collaboration &nbsp;
+Good communication and collaboration across teams, facilities, and partners is essential for an efficient and effective workflow. Spectrus software digitalises analytical and chemical data—ensuring it is consistent, reproducible, and readily accessible in real time. With it, the PSSM team can create customised reports and add data to their ELN, enabling them to quickly share their data with the Analytical Research and Development (ARD) department, with whom they work closely. &nbsp;
+Automation for improved efficiency&nbsp;
+Workflow automation reduces repetitive work, significantly reducing the scientist’s relative time burden, freeing up valuable chemist time, and increasing the team's productivity and efficiency. &nbsp;Previously, they manually processed each sample, which would take an expert analyst about 5–10 minutes per sample. Using the tools available in the Spectrus-enabled workflow, this processing could be done in 1–2 minutes, reducing data processing time by more than 50% and saving scientists hours per week.&nbsp;
+Enabling integration into artificial intelligence (AI) and machine learning (ML) initiatives&nbsp;
+Spectrus prepares data for machine use by homogenising and storing it with its chemical context in curated databases. Export of this data in machine-readable format (i.e., JSON, XML) helps further prepare it for AI and ML applications. AI can very quickly analyse masses of data to identify anomalies and create simulation programs to accelerate the prediction of experiments.&nbsp;
+Returns from FAIR, digitalised data
+Expert data analysis and management tools like Spectrus, help support the digital transformation journey by delivering FAIR data to R&amp;D organisations. Implementation of the Spectrus-enabled workflow provided transformative results for the PSSM team at Pfizer, boosting efficiency and accuracy of data collection, making collaboration easier, and allowing scientists to preserve and leverage their knowledge. Automated normalisation and assembly of data also means it will be available to machine learning and AI projects in the future.&nbsp;
+For more information visit: www.acdlabs.com&nbsp;
+&nbsp;
+Topics
+Read more about:
+Laboratory informatics , Laboratory Information Management Systems (LIMS) , Breakthroughs , Case study , Artificial intelligence (AI) , Machine learning , Life sciences , Pharmaceuticals
+Editor's picks
+TOP500: Supercomputer rankings stand still at the top as new entries fall to record low
+China's LineShine keeps the top spot in the 68th TOP500 list, naming the same top 10 as in June, with just 27 newcomers.
+Related
+How to navigate the challenges of ML and AI in pharmaceutical R&amp;D
+Standardization of Analytical Data: Best Practices
+How to strike a balance between digitalised data for machine learning and human use
+Popular
+The connected lab: getting traceable LIMS and ELN data AI-ready
+NSF invests $45m in research to advance next-generation computing
+UK ProQure programme commits more than £140m to 11 quantum computing companies
+Latest webcasts
+The connected lab: getting traceable LIMS and ELN data AI-ready
+ON DEMAND | Connected science: solve disconnected lab data with integrated workflows
+On-Demand | AI-HPC Convergence: fixing the data, power and compute gaps
+Latest White Papers
+R&amp;D digitalisation benchmark 2026
+Enabling self-driving labs for synthetic molecule process development
+The path to AI federated learning for drug discovery
+Media Partners
+Company
+About us
+Advertise
+Contact
+Terms &amp; Conditions
+Magazines
+Electro Optics
+Fibre Systems
+Imaging and Machine Vision Europe
+Scientific Computing World
+Registration
+Login
+Logout
+Subscribe
+Edit Subscription
+©2026 Europa Science Ltd

@@ -1,0 +1,85 @@
+KI beschleunigt chemische Strukturaufklärung | axio concept GmbH
+
+KI beschleunigt chemische Strukturaufklärung | axio concept GmbH
+Zum Inhalt
+Lösungen
+Regulatory
+Compliance Von der Normrecherche bis zur Konformitätserklärung: Nachweise schneller erstellen. Produktion &amp; Fertigung Dokumentenarbeit automatisieren und Prozesswissen jederzeit verfügbar machen. Verlage Redaktionelle Abläufe beschleunigen und Inhalte neu nutzbar machen. Kanzleien Mandantendaten mit KI verarbeiten, ohne dass sie das Haus verlassen.
+Referenzen Ressourcen Über uns Sprechen wir ↗
+← Alle Referenzen / Case Study
+BASF SE · KI in der Forschung
+KI beschleunigt
+chemische Strukturaufklärung
+axio concept entwickelte für die BASF SE ein innovatives KI-Modell, das in der Lage ist, die Ausgabe von NMR-Spektroskopien vorherzusagen.
+Zur Lösung ↓
+Wertschöpfende Nutzung einer internen Datenbank chemischer Strukturen zur Prozessautomatisierung
+Entwicklung eines PoCs, mit dem die automatisierte Analyse chemischer Strukturen auf neue Bereiche angewandt werden kann
+Vereinfachung der firmeninternen Strukturaufklärung und Erhöhung des Durchsatzes
+Auf einen Blick
+Kunde BASF SE
+Bereich Chemische Forschung
+Umfang Proof of Concept
+Unser Beitrag Data Science · Modellentwicklung
+Mission Lösung Highlights Kundenstimme
+Mission
+Die NMR-Spektroskopie (Kernspinresonanzspektroskopie) ist eine Methode zur Untersuchung von Molekülstrukturen. Dabei wird ein Molekül in ein starkes Magnetfeld gebracht, und die Atomkerne bestimmter Elemente (wie Wasserstoff oder Kohlenstoff) reagieren auf dieses Magnetfeld. Diese Reaktionen liefern Informationen über die chemische Umgebung der Atome, aus denen die Struktur des Moleküls abgeleitet werden kann.
+Unser Kunde stellte sich die Frage, ob ein KI-Modell die Ausgabe der NMR-Spektroskopie für bestimmte Strukturen vorhersagen kann, um die Strukturaufklärung durch einen Vergleich zwischen Vorhersage und tatsächlicher Messung zu ermöglichen.
+Chemische Forschung bei BASF · Symbolfoto
+Lösung
+In enger Zusammenarbeit mit den Fachspezialisten bei BASF entwickelten die Data-Science-Experten der axio concept in nur vier Monaten ein KI-Modell, das in der Lage ist, die gewünschte Vorhersage durchzuführen.
+Der im Projekt entstandene PoC wird in der gemeinsamen Partnerschaft künftig weiter verbessert.
+Highlights
+Training eines KI-Modells zur Analyse von Molekülstrukturen in .mol-Dateien
+Training und Auswertung auf Basis von Azure Machine Learning
+Empirischer Vergleich zwischen mehreren Netzarchitekturen
+„Das Team von axio hat uns mit schneller Auffassungsgabe und tiefgehender Expertise in Data Science und Machine Learning überzeugt. Innerhalb kürzester Zeit haben sie komplexe chemische Zusammenhänge erfasst und ein leistungsfähiges KI-Modell für die automatisierte Strukturaufklärung entwickelt. Die professionelle und zielgerichtete Zusammenarbeit war ein wesentlicher Erfolgsfaktor für unser Projekt.“
+Dr. Tassilo Grün Lab Team Leader NMR-Spectroscopy, BASF SE
+Technologien
+Microsoft Azure
+Azure Machine Learning
+Keras
+Python
+rdkit
+Ihr Vorhaben
+Ähnliche Herausforderung?
+Sprechen wir darüber, was sich auf Ihre Anforderungen übertragen lässt.
+Gespräch vereinbaren ↗
+Marco Bürckel Geschäftsführer · axio concept
+← Alle Referenzen
+Nächste Case Study DIN Solutions ↗
+Audit-fähige KI für Regulatorik &amp; Qualität. KI-Strategie, Plattform und Umsetzung. Überall dort, wo Prozesse an Dokumenten, Daten und Compliance hängen.
+axio concept GmbH
+Hauptstraße 118
+76870 Kandel Nach oben ↑
+Lösungen
+KogniLink Plattform
+KI für Regulatory Compliance
+KI für die Produktion
+KI für Verlage
+KI für Kanzleien
+Compliance-Fragebögen &amp; Lastenhefte
+Ergänzende Leistungen
+Referenzen
+Vogel &amp; Partner
+C.C. Buchner Verlag
+DIN · Smart Standards
+BASF · NMR-Spektroskopie
+DIN Solutions · Compliance Assistant
+Internationaler Zertifizierer
+DIN Media · Nautos
+Ressourcen
+Lokale KI (On-Premise)
+Enterprise RAG: Checkliste
+KI für Normen &amp; Compliance
+Whitepaper: KI und Normen in Regulatory Compliance
+Whitepaper: Robuste KI im Mittelstand
+Whitepaper: KI-Strategien für die Industrie
+Whitepaper: KI in der Analytik
+Alle Ressourcen
+Unternehmen
+Schwerpunkte
+Referenzen
+Über uns
+Kontakt
+Impressum
+Datenschutz

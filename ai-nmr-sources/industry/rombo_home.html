@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <!-- Google tag (gtag.js) - GA4 + Google Ads -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNBF12R3GQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'granted',
+        'wait_for_update': 500
+      });
+
+      gtag('js', new Date());
+
+      // ── AI referral detection ────────────────────────────────────────────
+      // Classifies the visit source against known LLM assistants so we can
+      // measure traffic from AI surfaces in GA4 (Reports → Acquisition →
+      // Channel groupings → custom "AI Assistants" group).
+      var __ai_source = (function () {
+        try {
+          var ref = (document.referrer || '').toLowerCase();
+          var qs  = (location.search || '').toLowerCase();
+          var ai_hosts = [
+            'chatgpt.com', 'chat.openai.com', 'openai.com',
+            'perplexity.ai', 'www.perplexity.ai',
+            'gemini.google.com', 'bard.google.com',
+            'copilot.microsoft.com', 'bing.com/chat',
+            'you.com', 'claude.ai', 'anthropic.com',
+            'duckduckgo.com/aichat',
+            'meta.ai', 'mistral.ai'
+          ];
+          for (var i = 0; i < ai_hosts.length; i++) {
+            if (ref.indexOf(ai_hosts[i]) !== -1) return ai_hosts[i];
+          }
+          if (qs.indexOf('utm_source=chatgpt') !== -1)   return 'chatgpt.com';
+          if (qs.indexOf('utm_source=perplexity') !== -1) return 'perplexity.ai';
+          if (qs.indexOf('utm_source=copilot') !== -1)   return 'copilot.microsoft.com';
+          if (qs.indexOf('utm_source=gemini') !== -1)    return 'gemini.google.com';
+          if (qs.indexOf('utm_source=claude') !== -1)    return 'claude.ai';
+          return null;
+        } catch (e) { return null; }
+      })();
+
+      // Google Analytics 4
+      gtag('config', 'G-HNBF12R3GQ', {
+        'anonymize_ip': true,
+        'cookie_flags': 'SameSite=None;Secure'
+      });
+
+      // Custom event + user properties for AI referrals (visible in GA4
+      // explorations and used to build a custom channel grouping).
+      if (__ai_source) {
+        gtag('set', 'user_properties', { ai_referrer: __ai_source });
+        gtag('event', 'ai_assistant_referral', {
+          ai_source: __ai_source,
+          page_location: location.href,
+          page_referrer: document.referrer || ''
+        });
+      }
+
+      // Google Ads conversion tracking
+      // Note: Browser cross-origin frame warnings may appear but are harmless - Google uses
+      // cross-origin iframes for tracking which triggers browser security checks.
+      gtag('config', 'AW-17223867024', {
+        'anonymize_ip': true,
+        'cookie_flags': 'SameSite=None;Secure'
+      });
+    </script>
+    
+
+    
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () {
+          (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "s41g100uv8");
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      window.__romboEvents = window.__romboEvents || [];
+      window.romboTrack = function (eventName, params) {
+        var payload = Object.assign({
+          page_location: location.href,
+          page_path: location.pathname
+        }, params || {});
+        window.__romboEvents.push({ event: eventName, params: payload });
+        if (typeof gtag === "function") {
+          gtag("event", eventName, payload);
+        } else {
+          window.dataLayer.push(Object.assign({ event: eventName }, payload));
+        }
+      };
+    </script>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#090C23">
+    <meta name="rombo-page-type" content="home">
+
+    <!-- Preconnect: only the 2 most critical origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+    
+    <link rel="dns-prefetch" href="//www.googletagmanager.com">
+    <link rel="dns-prefetch" href="//www.clarity.ms">
+    
+
+    <!-- Fonts: load only needed weights, swap for fast render -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&display=swap">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/custom/style.css">
+    <link rel="stylesheet" href="/css/custom/responsive.css">
+    <link rel="stylesheet" href="/css/custom/scrollbar.css">
+    <link rel="stylesheet" href="/css/custom/newsletter.css"><script>
+      (function () {
+        if (location.hostname === "www.rombo.ai") {
+          location.replace("https://rombo.ai" + location.pathname + location.search + location.hash);
+        }
+      })();
+    </script>
+    <title>Rombo AI | AI Platform for Industrial NMR Analysis</title>
+    <meta name="description" content="Rombo AI Platform turns benchtop NMR into validated physico-chemical data and decision-ready insight, traceable across instruments and sites.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://rombo.ai/">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Rombo AI">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rombo AI | AI Platform for Industrial NMR Analysis">
+    <meta property="og:description" content="Rombo AI Platform turns benchtop NMR into validated physico-chemical data and decision-ready insight, traceable across instruments and sites.">
+    <meta property="og:url" content="https://rombo.ai/">
+    <meta property="og:image" content="https://rombo.ai/img/og/rombo-ai.jpg">
+    <meta property="og:image:alt" content="Rombo AI | AI Platform for Industrial NMR Analysis">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rombo AI | AI Platform for Industrial NMR Analysis">
+    <meta name="twitter:description" content="Rombo AI Platform turns benchtop NMR into validated physico-chemical data and decision-ready insight, traceable across instruments and sites.">
+    <meta name="twitter:image" content="https://rombo.ai/img/og/rombo-ai.jpg">
+    <meta name="twitter:image:alt" content="Rombo AI | AI Platform for Industrial NMR Analysis">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="manifest" href="/img/site.webmanifest">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.css"
+          integrity="sha384-nA7usz4cMKo7RylsCZnpe0V9qx5X7sa011o0OrDzrKUE7Ero1gB48Fjaw6SFxVZe" crossorigin="anonymous"
+          media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.css"
+          integrity="sha384-nA7usz4cMKo7RylsCZnpe0V9qx5X7sa011o0OrDzrKUE7Ero1gB48Fjaw6SFxVZe" crossorigin="anonymous"></noscript>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://rombo.ai/#organization",
+      "name": "Rombo AI",
+      "legalName": "Rombo AI S.r.l.",
+      "url": "https://rombo.ai/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://rombo.ai/img/romboai-04-1-2.png",
+        "width": 200,
+        "height": 79
+      },
+      "image": "https://rombo.ai/img/romboai-04-1-2.png",
+      "description": "AI-driven spectral and chemical analysis with Low Field NMR and machine learning.",
+      "foundingDate": "2023",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Cagliari, Italy"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Open Campus, Strada Statale 195 Km 2.300",
+        "addressLocality": "Cagliari",
+        "addressRegion": "Sardinia",
+        "postalCode": "09123",
+        "addressCountry": "IT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.2293491,
+        "longitude": 9.073249
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+39 352 064 8081",
+          "availableLanguage": ["English", "Italian"],
+          "areaServed": ["EU","Worldwide"]
+        }
+      ],
+      "areaServed": ["EU","Worldwide"],
+      "knowsAbout": ["Low-field NMR","Quantitative NMR","Benchtop NMR","Spectral analysis","Machine learning","Deep learning","Foundation models","Crude oil analysis","Transformer mineral oil analysis","Materials chemistry","AutoML"],
+      "industry": ["Artificial Intelligence","Spectroscopy","Industrial Analytics"],
+      "founder": [{
+          "@type": "Person",
+          "@id": "https://rombo.ai/author/andrea-zanda/#person",
+          "name": "Andrea Zanda",
+          "jobTitle": "CEO & Co-founder",
+          "url": "https://rombo.ai/author/andrea-zanda/","sameAs": ["https://www.linkedin.com/in/andreazanda/"]},{
+          "@type": "Person",
+          "@id": "https://rombo.ai/author/carmine-mattia/#person",
+          "name": "Carmine Mattia",
+          "jobTitle": "CTO & Co-founder",
+          "url": "https://rombo.ai/author/carmine-mattia/"}
+      ],
+      "sameAs": ["https://www.linkedin.com/company/rombo-ai/","https://github.com/romboai/rose-1h-nmr","https://huggingface.co/romboai/rose-1h-nmr"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rombo.ai/#website",
+      "name": "Rombo AI",
+      "url": "https://rombo.ai/",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://rombo.ai/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rombo.ai/#webpage",
+      "url": "https://rombo.ai/",
+      "name": "Rombo AI | AI Platform for Industrial NMR Analysis",
+      "isPartOf": { "@id": "https://rombo.ai/#website" },
+      "inLanguage": "en",
+      "description": "Rombo AI Platform turns benchtop NMR into validated physico-chemical data and decision-ready insight, traceable across instruments and sites.",
+      "dateModified": "2026-09-15T00:00:00+02:00",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://rombo.ai/img/og/rombo-ai.jpg"
+      },
+      "breadcrumb": { "@id": "https://rombo.ai/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://rombo.ai/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://rombo.ai/"
+        }
+      ]
+    }]
+}
+</script>
+
+</head>
+
+<body>
+
+<button id="UpBtn" class="up-btn d-none" aria-label="Back to top"><span>
+		<svg xmlns="http://www.w3.org/2000/svg" width="23.721" height="28.513" viewBox="0 0 28.513 23.721" aria-hidden="true" focusable="false">
+			<g id="right-arrow" transform="translate(0 0)">
+			<g id="Group_22" data-name="Group 22" transform="translate(0 0) rotate(-90)">
+				<path id="Path_1869" data-name="Path 1869"
+                      d="M28.057,52.1,17.76,41.8a1.565,1.565,0,0,0-2.207,0l-.935.935a1.549,1.549,0,0,0-.456,1.1,1.58,1.58,0,0,0,.456,1.116l6.007,6.02H1.54A1.523,1.523,0,0,0,0,52.511v1.322a1.581,1.581,0,0,0,1.54,1.6H20.694l-6.075,6.054a1.545,1.545,0,0,0,0,2.191l.935.932a1.565,1.565,0,0,0,2.207,0l10.3-10.3a1.574,1.574,0,0,0,0-2.215Z"
+                      transform="translate(-29 -40.346)" fill="#fff"/>
+			</g>
+			</g>
+		</svg>
+		</span>
+</button>
+
+<!-- Menu --><a class="skip-link" href="#main-content">Skip to content</a>
+
+<nav class="container-fluid navbar fixed-top navbar-expand-md navbar-light custom-shadow" style="max-height: 58px; background:#090C2333;">
+    <div class="container custom-container">
+        <!-- Logo -->
+        <a class="navbar-brand" style="padding-left: 10px; padding-bottom: 5px" href="/" aria-current="page">
+            <img src="/img/logo-1.svg" alt="Rombo AI Logo" class="img-fluid" >
+        </a>
+        <!-- Toggler/collapsible Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Navbar links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto nev-mobile">
+                <li class="nav-item">
+                    <a class="nav-link menu-item text-white" href="/about/">About Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link menu-item text-white dropdown-toggle"
+                       href="#"
+                       id="productsDropdown"
+                       role="button"
+                       data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="productsDropdown">
+                        <li>
+                            <a class="dropdown-item" href="/product/">
+                                Rombo AI Platform
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/spectra/">
+                                Spectra
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link menu-item text-white dropdown-toggle"
+                       href="#"
+                       id="useCasesDropdown"
+                       role="button"
+                       data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Use Cases
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="useCasesDropdown">
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/">
+                                All use cases
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/crude-oil-monitoring/">
+                                Crude Oil Monitoring
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/transformer-oil-monitoring/">
+                                Transformer Oil Monitoring
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/use-cases/nmr-compound-identification/">
+                                NMR Compound Identification
+                            </a>
+                        </li>
+                    </ul>
+                </li><li class="nav-item d-flex align-items-center">
+                    <a class="nav-link nav-cta" href="/contact/" data-cta-location="home_header">Contact us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Menu -->
+
+
+<main id="main-content" tabindex="-1" class="page-home">
+
+
+
+<div class="container-fluid hero-section">
+  <video class="hero-video" autoplay muted loop playsinline controlslist="nodownload" data-desktop-only="true" preload="none" aria-hidden="true">
+    <source data-src="/img/hero_back_play.mp4" type="video/mp4"/>
+    <track kind="captions" label="No dialogue" default>
+    Your browser does not support the video tag.
+  </video>
+  <div class="mask"></div>
+  <div class="container custom-container w-100 h-100">
+    <div class="row m-0 w-100 h-100">
+      <div class="z-1 col-12 col-lg-7 hero-copy">
+        
+        <p class="hero-eyebrow fw-bold text-uppercase mb-2">THE AI PLATFORM FOR INDUSTRIAL NMR</p>
+        
+        <h1 class="text-white m-0"><span class="text-highlight">From one NMR scan to validated insight in minutes.</span></h1>
+        
+        <p class="hero-sub text-white mb-0">Patented NMR AI models (3 patents), a foundation model pre-trained on millions of spectra and 500+ full crude oil assays turn a 60 MHz benchtop NMR scan into physicochemical properties, distillation curves and operational insight — running 100% on-premise.</p>
+        
+        <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+          <a href="/contact/" class="btn rounded-pill"
+             style="background:#FE900F; color:#fff; padding:15px 25px;"
+             data-cta-location="home_header"
+             data-experiment-id="home_hero_cta_copy_v1"
+             data-experiment-a="Book a demo"
+             data-experiment-b="Discuss your use case"
+             data-experiment-c="Talk to an NMR expert">Book a demo</a>
+          <a href="#how-it-works" class="btn rounded-pill sliding-link"
+             style="background:transparent; color:#fff; border:1px solid #fff; padding:15px 25px;"
+             data-cta-location="hero_secondary">See how it works</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  (function () {
+    var isDesktop = window.matchMedia && window.matchMedia("(min-width: 992px)").matches;
+    var video = document.querySelector(".hero-section .hero-video[data-desktop-only='true']");
+    if (!video) return;
+    if (!isDesktop) {
+      video.remove();
+      return;
+    }
+    var source = video.querySelector("source[data-src]");
+    if (!source) return;
+    source.src = source.getAttribute("data-src");
+    video.load();
+    var p = video.play();
+    if (p && typeof p.catch === "function") p.catch(function () {});
+  })();
+</script>
+
+<div class="container-fluid align-self-end mx-0" style="position: relative;">
+  <img class="img-fluid w-100 hero-divider-container" style="bottom:-10px; object-fit: cover; z-index: 1;" src="/img/Separator_Hero.svg" alt="Decorative section divider" aria-hidden="true"/>
+</div>
+
+<!--Intro Section-->
+<section class="container-fluid py-4" aria-labelledby="intro-heading">
+  <div class="row justify-content-center intro-header">
+      <div class="col-12">
+          <div class="top text-center">
+              <p class="text-wrapper5 text-uppercase mb-2">THE PROBLEM</p>
+              <h2 id="intro-heading" class="text-wrapper6 m-0">Quality decisions shouldn't wait for the lab.</h2>
+          </div>
+      </div>
+  </div>
+  <div class="row align-items-center">
+      <!-- Left Image (Hidden on Mobile) -->
+      <div class="col-md-1 d-none d-md-block text-start px-0">
+          <img class="img-fluid intro-left" style="padding-right: 21px;" src="/img/livello-1-7.svg"
+               alt="Decorative graphic" aria-hidden="true">
+      </div>
+
+      <!-- Main Content with Background Image -->
+      <div class="col-md-10 px-0 intro-body">
+          <div class="row text-center w-100 justify-content-center">
+              
+              <div class="col-lg-4 col-sm-6 px-4 py-4 py-md-3">
+                  <img src="/img/modalit-isolamento-8.svg" alt="Variable inputs" aria-hidden="true">
+                  <p style=" padding-top: 20px">
+                      <span class="text-wrapper28">Variable inputs</span><br>
+                      <span class="text-wrapper29">Every crude cargo, oil sample or spent solvent stream is different, and yesterday's analysis doesn't describe today's material.</span>
+                  </p>
+              </div>
+              
+              <div class="col-lg-4 col-sm-6 px-4 py-4 py-md-3">
+                  <img src="/img/modalit-isolamento-9.svg" alt="One sample, many methods" aria-hidden="true">
+                  <p style=" padding-top: 20px">
+                      <span class="text-wrapper28">One sample, many methods</span><br>
+                      <span class="text-wrapper29">A full quality profile can mean GC, distillation, Karl Fischer and more — each with its own instrument, operator and queue.</span>
+                  </p>
+              </div>
+              
+              <div class="col-lg-4 col-sm-6 px-4 py-4 py-md-3">
+                  <img src="/img/modalit-isolamento-10.svg" alt="Calibrations that don't travel" aria-hidden="true">
+                  <p style=" padding-top: 20px">
+                      <span class="text-wrapper28">Calibrations that don't travel</span><br>
+                      <span class="text-wrapper29">Classic chemometric models often have to be rebuilt for every matrix, instrument and site.</span>
+                  </p>
+              </div>
+              
+          </div>
+      </div>
+
+      <!-- Right Image (Hidden on Mobile) -->
+      <div class="col-md-1 d-none d-md-block text-end px-0">
+          <img class="img-fluid intro-right" style="padding-left: 21px;" src="/img/livello-1-6.svg"
+               alt="Decorative graphic" aria-hidden="true">
+      </div>
+  </div>
+</section>
+
+<!--Intro Section-->
+
+<section id="how-it-works" class="container-fluid justify-content-center text-center text-white py-5" style="background:#303767;" aria-labelledby="how-it-works-heading">
+  <div class="container custom_container d-flex flex-column justify-content-center align-items-center text-center">
+    <p class="fw-bold pt-2 text-uppercase" style="font-size: 14px; color:#FE900F; letter-spacing:.06em;">HOW IT WORKS</p>
+    <h2 id="how-it-works-heading" class="fw-bold py-3 text-white secondary-headline">From one scan to a decision</h2>
+    <div class="how-it-works-flow w-100 mt-2">
+      
+      <article class="how-it-works-step p-4 rounded-4 h-100">
+        <div class="how-it-works-step__visual mb-3" aria-hidden="true">
+          <span class="how-it-works-step__num">1</span>
+          <svg class="how-it-works-step__icon" viewBox="0 0 64 64" width="72" height="72" fill="none" aria-hidden="true" focusable="false">
+  <rect x="27" y="6" width="10" height="34" rx="5" stroke="#FE900F" stroke-width="2.2"/>
+  <path d="M27 16h10M27 22h10" stroke="#FE900F" stroke-width="1.7" stroke-linecap="round"/>
+  <ellipse cx="32" cy="26" rx="15" ry="7" stroke="#FE900F" stroke-width="2"/>
+  <path d="M18 48h28M24 54h16" stroke="#FE900F" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
+        </div>
+        <p class="fw-bold mb-1 how-it-works-step__title">Measure</p>
+        <p class="text-white-50 mb-0 how-it-works-step__text">Run a benchtop NMR scan of your sample, with minimal preparation.</p>
+      </article>
+      
+      <div class="how-it-works-arrow" aria-hidden="true">
+        <svg viewBox="0 0 48 24" width="40" height="20" fill="none" focusable="false">
+          <path d="M2 12h36M30 4l14 8-14 8" stroke="#FE900F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      
+      
+      <article class="how-it-works-step p-4 rounded-4 h-100">
+        <div class="how-it-works-step__visual mb-3" aria-hidden="true">
+          <span class="how-it-works-step__num">2</span>
+          <svg class="how-it-works-step__icon" viewBox="0 0 64 64" width="72" height="72" fill="none" aria-hidden="true" focusable="false">
+  <path d="M8 30 18 18l7 10L36 10l8 12 10-16" stroke="#FE900F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="46" r="7" stroke="#FE900F" stroke-width="2"/>
+  <circle cx="16" cy="50" r="4" stroke="#FE900F" stroke-width="2"/>
+  <circle cx="48" cy="50" r="4" stroke="#FE900F" stroke-width="2"/>
+  <path d="M20 50h5.2M38.8 50H44M32 39v-4" stroke="#FE900F" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+        </div>
+        <p class="fw-bold mb-1 how-it-works-step__title">Predict</p>
+        <p class="text-white-50 mb-0 how-it-works-step__text">Our proprietary models, adapted to your matrix, return multiple physico-chemical properties and insight at once.</p>
+      </article>
+      
+      <div class="how-it-works-arrow" aria-hidden="true">
+        <svg viewBox="0 0 48 24" width="40" height="20" fill="none" focusable="false">
+          <path d="M2 12h36M30 4l14 8-14 8" stroke="#FE900F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      
+      
+      <article class="how-it-works-step p-4 rounded-4 h-100">
+        <div class="how-it-works-step__visual mb-3" aria-hidden="true">
+          <span class="how-it-works-step__num">3</span>
+          <svg class="how-it-works-step__icon" viewBox="0 0 64 64" width="72" height="72" fill="none" aria-hidden="true" focusable="false">
+  <rect x="14" y="8" width="36" height="48" rx="4" stroke="#FE900F" stroke-width="2.2"/>
+  <path d="M22 20h20M22 28h20M22 36h10" stroke="#FE900F" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="44" cy="44" r="11" fill="#303767" stroke="#FE900F" stroke-width="2"/>
+  <path d="m39 44 3.4 3.4 7-7.2" stroke="#FE900F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+        </div>
+        <p class="fw-bold mb-1 how-it-works-step__title">Decide</p>
+        <p class="text-white-50 mb-0 how-it-works-step__text">Get a traceable report, track drift over time and share results with your enterprise systems.</p>
+      </article>
+      
+      
+    </div>
+  </div>
+</section>
+
+<section id="why-rombo" class="container-fluid py-5" aria-labelledby="why-rombo-heading">
+  <div class="row justify-content-center intro-header">
+      <div class="col-12">
+          <div class="top text-center">
+              <p class="text-wrapper5 text-uppercase mb-2">WHY ROMBO AI</p>
+              <h2 id="why-rombo-heading" class="text-wrapper6 m-0 mx-auto px-3" style="max-width: 20em; text-wrap: balance;">Built by NMR scientists and AI researchers.</h2>
+          </div>
+      </div>
+  </div>
+  <div class="container custom_container">
+      <div class="row text-center justify-content-center intro-body g-4">
+          
+          <div class="col-lg-4 col-sm-6">
+              <div class="p-4 border rounded-4 h-100">
+                  
+                  <img src="/img/modalit-isolamento-1.svg" class="why-rombo-icon mb-3" alt="Patented models & 500+ assay library" aria-hidden="true" width="56" height="48">
+                  
+                  <p class="mb-0">
+                      <span class="text-wrapper28">Patented models & 500+ assay library</span><br>
+                      <span class="text-wrapper29">Backed by 3 patents, our models start from the ROSE NMR foundation model and are fine-tuned on 500+ proprietary full crude assays and a 24-crude reference library — so projects need minimal calibration samples to go live.</span>
+                  </p>
+              </div>
+          </div>
+          
+          <div class="col-lg-4 col-sm-6">
+              <div class="p-4 border rounded-4 h-100">
+                  
+                  <img src="/img/modalit-isolamento-2.svg" class="why-rombo-icon mb-3" alt="100% on-premise, offline by design" aria-hidden="true" width="56" height="48">
+                  
+                  <p class="mb-0">
+                      <span class="text-wrapper28">100% on-premise, offline by design</span><br>
+                      <span class="text-wrapper29">Runs on a dedicated local workstation connected to a 60 MHz benchtop NMR spectrometer. No cloud required — your plant data and intellectual property never leave the site.</span>
+                  </p>
+              </div>
+          </div>
+          
+          <div class="col-lg-4 col-sm-6">
+              <div class="p-4 border rounded-4 h-100">
+                  
+                  <img src="/img/modalit-isolamento-6.svg" class="why-rombo-icon mb-3" alt="Validated on your reference methods" aria-hidden="true" width="56" height="48">
+                  
+                  <p class="mb-0">
+                      <span class="text-wrapper28">Validated on your reference methods</span><br>
+                      <span class="text-wrapper29">PhDs in machine learning, physics and spectroscopy benchmark every property and distillation curve against your ASTM, ISO or IEC reference methods, with full LIMS integration.</span>
+                  </p>
+              </div>
+          </div>
+          
+      </div>
+  </div>
+</section>
+
+<!--Technology Section-->
+<section class="container-fluid" style="background: #303767;" aria-labelledby="technology-heading">
+  <div class="row">
+      <div class="col-12 px-0">
+          <img class="w-100 m-0 p-0 technology-divider-container" style="bottom:-10px; object-fit: cover"
+               src="/img/Separator_Technology.svg" alt="Decorative section divider" aria-hidden="true"/>
+      </div>
+  </div>
+  <div class="container custom_container">
+      <div class="row">
+          <div class="col-12 py-4">
+              <h2 id="technology-heading" class="text-wrapper5">FOUNDATION MODEL FOR NMR</h2>
+              <p class="secondary-headline">Pre-trained on Millions of Spectra. Built for Industry.</p>
+          </div>
+      </div>
+      <div class="row py-4">
+          <div class="col-12  technology-body">
+              <div class="col-12 position-absolute text-center" style="top:0; left: 0; right: 0;bottom: 0">
+                  <img class="img-fluid h-100 w-100" src="/img/livello-1-4.svg"
+                       alt="Decorative background graphic" aria-hidden="true">
+                  <img class="img-fluid mx-0 d-none d-md-block position-absolute" style="left: 47%;bottom: 4%;"
+                       src="/img/livello-1-8.svg"
+                       alt="Decorative background graphic" aria-hidden="true">
+              </div>
+              <div class="row d-flex flex-wrap flex-md-nowrap text-left  justify-content-center"
+              >
+                  <div class="z-1 col-md-6 d-flex align-items-center justify-content-center">
+                      <img class="img-fluid mx-0" src="/img/molecule-technology.png"
+                           alt="Molecular structure visualization">
+                  </div>
+                    <div class="z-1 col-md-6">
+                      <div class="paragraf">
+                          <p class="px-2 px-md-5 at-the-core-of-our">
+                              <span class="text-wrapper19">At the heart of our platform is a proprietary transformer model — the first of its kind for quantitative NMR —</span>
+                              <span class="text-wrapper20">
+                                          pre-trained on millions of real-world spectra across materials, conditions, and instruments. Unlike traditional chemometric models that start from scratch on every dataset, our foundation model arrives with deep spectral knowledge built in.&nbsp;<br><br>
+                                      </span>
+                              <span class="text-wrapper19">The result: faster calibration, higher accuracy on small datasets, and generalization across instruments and sample types.</span>
+                              <span class="text-wrapper20">
+                                          Our AI automatically interprets complex spectral data, delivering fast, precise, and scalable analysis — from molecular characterization to quantification.&nbsp;<br><br>
+                                      </span>
+                              <span class="text-wrapper19">Built for industries such as energy, oil & gas, petrochemicals, biotechnology, and advanced materials,</span>
+                              <span class="text-wrapper20">
+                                          our foundation model transforms low-field NMR from a laboratory tool into a continuous source of material intelligence for industrial operations.
+                                      </span>
+                          </p>
+                          <div class="px-2 px-md-5 pb-4">
+                            <a class="github-cta" href="https://github.com/romboai/rose-1h-nmr"
+                               rel="noopener noreferrer" target="_blank"
+                               data-cta-location="technology_github">
+                              <span>View the foundation model on GitHub</span>
+                              <svg class="github-cta-mark" viewBox="0 0 16 16" width="22" height="22" aria-hidden="true" focusable="false">
+                                <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+                              </svg>
+                            </a>
+                          </div>
+                      </div>
+                  </div>
+
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+<!--Technology Section-->
+
+
+<!--Client & Supported By-->
+<div class="container-fluid h-100 py-5 pb-0 my-0 client-section" style="position: relative; overflow: hidden;">
+    <video class="z-n1 position-absolute top-0 start-0 w-100 h-100 client-bg-video"
+           style="object-fit: cover;" autoplay muted loop playsinline controlslist="nodownload" data-desktop-only="true" preload="none" aria-hidden="true">
+        <source data-src="/img/hero_white_play.mp4" type="video/mp4"/>
+        Your browser does not support the video tag.
+    </video>
+    <div class="z-1 position-absolute top-0 start-0 w-100 h-100"
+         style="mix-blend-mode: screen; background: #fcd8b8;"></div>
+    <div class="container custom_container position-relative z-1">
+        <div class="row">
+            <div class="z-1 col-12 text-center">
+                <p class="z-1 fw-bold text-wrapper5" style="font-size: 20px; letter-spacing: 1px; line-height: 20px;">
+                    PROVEN
+                    IMPACT,
+                    TRUSTED BY INDUSTRY LEADERS</p>
+                <h2 class="z-1 fw-bold text-dark" style="font-size: 42px; line-height: 46.2px;">Clients and Partners</h2>
+            </div>
+        </div>
+    </div><div class="client-marquee position-relative z-1 py-5" aria-label="Clients and Partners">
+        <div class="client-marquee__track">
+            <div class="client-marquee__group"><div class="client-marquee__item">
+                    <img src="/img/clients/Nanalysis.png" alt="Nanalysis Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/porto-conte-ricerche.png" alt="Porto Conte Ricerche Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/eni.png" alt="Eni Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/claude-for-startups.png" alt="Claude for Startups Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/nvidia-inception.png" alt="Nvidia Inception Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/cisgroup.png" alt="CIS Group Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/perani-partners.png" alt="Perani & Partners Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/gs.png" alt="GreenShare Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/abinsula.png" alt="Abinsula Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/oc.webp" alt="Open Campus Logo" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div></div>
+            <div class="client-marquee__group" aria-hidden="true"><div class="client-marquee__item">
+                    <img src="/img/clients/Nanalysis.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/porto-conte-ricerche.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/eni.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/claude-for-startups.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/nvidia-inception.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/cisgroup.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/perani-partners.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/gs.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/abinsula.png" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div><div class="client-marquee__item">
+                    <img src="/img/clients/oc.webp" alt="" class="client-marquee__logo" width="160" height="52" loading="lazy" decoding="async">
+                </div></div>
+        </div>
+    </div>
+
+    
+    <!-- Supported By Section -->
+<div
+        class="container-fluid position-relative z-1 w-100 justify-content-around align-items-center text-center bg-transparent">
+
+    <div class="container custom-container">
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 gap-lg-5 px-2 py-4">
+            <div class="text-dark fw-bold" style="font-size: clamp(28px, 3vw, 42px); letter-spacing: 0; white-space: nowrap;">
+                <a href="/voucher/">Supported by</a>
+            </div>
+            <div class="z-1 d-flex flex-wrap flex-md-nowrap justify-content-center align-items-center gap-3 gap-lg-4">
+                <a href="/voucher/">
+                    <img src="/img/coesione.png" alt="Coesione Italia 2021–2027 Sardegna" width="160" height="48" loading="lazy" decoding="async"
+                         style="height: clamp(36px, 3.6vw, 52px); width: auto; max-width: 100%; object-fit: contain;">
+                </a>
+                <a href="/voucher/">
+                    <img src="/img/repubblica.png" alt="Repubblica Italiana" width="140" height="48" loading="lazy" decoding="async"
+                         style="height: clamp(36px, 3.6vw, 52px); width: auto; max-width: 100%; object-fit: contain;">
+                </a>
+                <a href="/voucher/">
+                    <img src="/img/regione.png" alt="Regione Autonoma della Sardegna" width="140" height="48" loading="lazy" decoding="async"
+                         style="height: clamp(36px, 3.6vw, 52px); width: auto; max-width: 100%; object-fit: contain;">
+                </a>
+                <a href="/blog/sardegna-ricerche-partnership/">
+                    <img src="/img/logo-sr-quadrato.png" alt="Sardegna Ricerche logo" width="60" height="48" loading="lazy" decoding="async"
+                         style="height: clamp(36px, 3.6vw, 52px); width: auto; max-width: 100%; object-fit: contain;">
+                </a>
+                <a href="/smart-start/">
+                    <img src="/img/coesione-italia-pn-ric.svg"
+                         alt="Coesione Italia e Programma Nazionale Ricerca, Innovazione e Competitività"
+                         width="200" height="48" loading="lazy" decoding="async"
+                         style="height: clamp(36px, 3.6vw, 52px); width: auto; max-width: 100%; object-fit: contain;">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="row py-4 w-100"></div>
+</div>
+<!-- Supported By Section -->
+
+    
+</div>
+<script>
+  (function () {
+    var isDesktop = window.matchMedia && window.matchMedia("(min-width: 992px)").matches;
+    var video = document.querySelector(".client-section .client-bg-video[data-desktop-only='true']");
+    if (!video) return;
+    if (!isDesktop) {
+      video.remove();
+      return;
+    }
+    var source = video.querySelector("source[data-src]");
+    if (!source) return;
+    source.src = source.getAttribute("data-src");
+    video.load();
+    var p = video.play();
+    if (p && typeof p.catch === "function") p.catch(function () {});
+  })();
+</script>
+
+<style>
+  .client-marquee {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  }
+
+  .client-marquee__track {
+    display: flex;
+    width: max-content;
+    animation: client-marquee-scroll 30s linear infinite;
+  }
+
+  .client-marquee:hover .client-marquee__track,
+  .client-marquee:focus-within .client-marquee__track {
+    animation-play-state: paused;
+  }
+
+  .client-marquee__group {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: clamp(2.25rem, 4.5vw, 4.5rem);
+    padding-right: clamp(2.25rem, 4.5vw, 4.5rem);
+    flex-shrink: 0;
+  }
+
+  .client-marquee__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .client-marquee__logo {
+    height: clamp(42px, 4.5vw, 58px);
+    width: auto;
+    max-width: 190px;
+    object-fit: contain;
+    display: block;
+  }
+
+  @keyframes client-marquee-scroll {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .client-marquee__track {
+      animation: none;
+      width: 100%;
+      justify-content: center;
+    }
+    .client-marquee__group {
+      flex-wrap: wrap;
+      justify-content: center;
+      padding-right: 0;
+    }
+    .client-marquee__group[aria-hidden="true"] {
+      display: none;
+    }
+  }
+</style>
+<!--Engage-->
+<section id="how-we-work" class="container-fluid justify-content-center text-center text-white py-5" style="background:#303767;" data-cta-section="engage" aria-labelledby="engage-heading">
+    <div class="container custom-container d-flex flex-column justify-content-center align-items-center text-center">
+        <p class="fw-bold pt-2 text-uppercase" style="font-size: 14px; color:#FE900F; letter-spacing:.06em;">How we work</p>
+        <h2 id="engage-heading" class="fw-bold py-3 text-white secondary-headline">Talk through your analytical challenge.</h2>
+        <p class="px-3 text-white" style="font-size: 16px; max-width: 900px;">
+            We first assess the analytical problem, available data or samples, and target decision. If there is a strong fit, we define a focused pilot with clear objectives, success metrics, and a roadmap to scale.
+        </p>
+
+        <div class="row g-3 w-100 mt-4" style="max-width: 1000px;">
+            
+            <div class="col-12 col-md-6">
+                <div class="how-it-works-step p-4 rounded-4 h-100" style="text-align:left; align-items:flex-start;">
+                    <p class="fw-bold mb-1 how-it-works-step__title">1. Share the challenge</p>
+                    <p class="text-white-50 mb-0 how-it-works-step__text">What sample type, workflow, and decision do you need to improve?</p>
+                </div>
+            </div>
+            
+            <div class="col-12 col-md-6">
+                <div class="how-it-works-step p-4 rounded-4 h-100" style="text-align:left; align-items:flex-start;">
+                    <p class="fw-bold mb-1 how-it-works-step__title">2. Review the fit</p>
+                    <p class="text-white-50 mb-0 how-it-works-step__text">We review technical fit, data quality, sample requirements, and validation constraints.</p>
+                </div>
+            </div>
+            
+            <div class="col-12 col-md-6">
+                <div class="how-it-works-step p-4 rounded-4 h-100" style="text-align:left; align-items:flex-start;">
+                    <p class="fw-bold mb-1 how-it-works-step__title">3. Define the pilot</p>
+                    <p class="text-white-50 mb-0 how-it-works-step__text">If the fit is strong, we propose objectives, metrics, timeline, and expected outputs.</p>
+                </div>
+            </div>
+            
+            <div class="col-12 col-md-6">
+                <div class="how-it-works-step p-4 rounded-4 h-100" style="text-align:left; align-items:flex-start;">
+                    <p class="fw-bold mb-1 how-it-works-step__title">4. Plan scale-up</p>
+                    <p class="text-white-50 mb-0 how-it-works-step__text">After validation, we support integration and production-readiness.</p>
+                </div>
+            </div>
+            
+        </div>
+
+        <p class="text-white-50 mt-4 mb-0 px-3" style="font-size: 14px; max-width: 1000px;">
+            <strong class="text-white">What you get first:</strong> a clear view of fit, sample needs, validation criteria, and a recommendation for the next step.
+        </p>
+
+        <div class="pt-4"><a class="button text-decoration-none button-lg" href="/contact/" style="width:auto; display:inline-flex;" data-cta-location="engage">
+  <span class="text-container"><span class="button-text">Book a demo</span></span>
+</a>
+
+
+
+        </div>
+    </div>
+</section>
+
+
+<!--Footer-->
+<!-- Footer -->
+<footer><section class="newsletter-section" data-newsletter-section aria-labelledby="newsletter-heading-home">
+  <div class="container newsletter-container">
+    <div class="newsletter-panel">
+      <div class="newsletter-copy">
+        <h2 id="newsletter-heading-home" class="newsletter-heading">Rombo AI newsletter</h2>
+        <p class="newsletter-description">NMR, AI and product updates.</p>
+      </div>
+      <form class="newsletter-form" data-newsletter-form data-newsletter-location="home" data-consent-version="newsletter-signup-v2" data-consent-text="By subscribing, you agree to Rombo AI emails. Unsubscribe at any time." action="https://hook.eu2.make.com/gd23cysjnvg1zok3chyq6qx3nwl3co01" method="POST" aria-describedby="newsletter-privacy-home">
+
+        <label class="newsletter-email-label" for="newsletter-email-home">Email address</label>
+        <div class="newsletter-fields">
+          <input class="newsletter-email" name="email" type="email" id="newsletter-email-home" required autocomplete="email" placeholder="Your email address" aria-describedby="newsletter-privacy-home">
+          <button class="newsletter-submit" type="submit" disabled>Subscribe</button>
+        </div>
+
+        <div class="newsletter-honeypot" aria-hidden="true">
+          <label for="newsletter-website-home">Leave this field empty</label>
+          <input type="text" name="website" id="newsletter-website-home" tabindex="-1" autocomplete="off">
+        </div>
+        <p class="newsletter-status" data-newsletter-status role="status" aria-live="polite" aria-atomic="true"></p>
+        <p class="newsletter-privacy" id="newsletter-privacy-home"><span>By subscribing, you agree to Rombo AI emails. Unsubscribe at any time.</span></p>
+        <noscript><p class="newsletter-noscript">JavaScript is required to sign up and see confirmation. Please enable it and try again.</p></noscript>
+      </form>
+    </div>
+  </div>
+</section>
+
+    <div class="container-fluid border-bottom">
+        <div class="container custom-container footer-bar">
+            <div class="footer-logo">
+                <img
+                        alt="Rombo AI"
+                        class="img-fluid"
+                        src="/img/romboai-04-1-2.png"
+                        width="200" height="79"
+                        loading="lazy"
+                />
+            </div>
+            <p class="footer-text m-0">
+                ROMBO AI © 2026 |
+                <a href="/blog/">Blog</a>
+                |
+                <a href="https://rombo-ai.breezy.hr/" target="_blank" rel="noopener noreferrer">Careers</a>
+                |
+                <a href="/privacy/">Privacy Policy</a>
+            </p>
+            <a class="footer-linkedin" href="https://www.linkedin.com/company/rombo-ai/"
+               rel="noopener noreferrer" target="_blank" aria-label="Rombo AI on LinkedIn">
+                <img alt="LinkedIn" class="img-fluid"
+                     src="/img/icon-jam-icons-outline-logos-linkedin-1.svg"
+                     width="24" height="24" loading="lazy">
+            </a>
+        </div>
+    </div>
+</footer>
+<script defer src="/js/analytics.js"></script>
+<script defer src="/js/newsletter.js"></script>
+<!-- Footer -->
+
+ </main>
+
+
+<!-- CSS here -->
+<!--<link rel="stylesheet" href="/css/main.css">-->
+<!-- JS here -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous" defer></script>
+<script defer src="https://cdn.jsdelivr.net/npm/cookieconsent@3.1.1/build/cookieconsent.min.js"
+        integrity="sha384-xLPjH6nqG4p/2mu1KJ1t+4KqcvkyXVwBucQtyGK65lDNfKzECxGY/QEYWR+Wompr"
+        crossorigin="anonymous" data-cfasync="false"></script>
+<script defer src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#F8F7F7">
+<meta name="theme-color" content="#131010" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/main.css">
+<!-- Begin Jekyll SEO tag v2.9.0 -->
+<title>Public alpha | Spectra by ROMBO AI</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Public alpha" />
+<meta name="author" content="ROMBO AI S.r.l." />
+<meta property="og:locale" content="en" />
+<meta name="description" content="Spectra is publicly reachable as version 0.6.0-alpha, with self-service login and a four-step NMR identification workflow." />
+<meta name="twitter:description" property="og:description" content="Spectra is publicly reachable as version 0.6.0-alpha, with self-service login and a four-step NMR identification workflow." />
+<link rel="canonical" href="https://spectra.rombo.ai/changelog/initial-launch/" />
+<meta property="og:url" content="https://spectra.rombo.ai/changelog/initial-launch/" />
+<meta property="og:site_name" content="Spectra by ROMBO AI" />
+<meta property="og:image" content="https://spectra.rombo.ai/assets/images/og-default.png" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-09-14T00:00:00+02:00" />
+<meta property="article:modified_time" content="2026-09-16T15:27:03+02:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://spectra.rombo.ai/assets/images/og-default.png" />
+<meta name="twitter:title" content="Public alpha" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"article","author":{"@type":"Person","name":"ROMBO AI S.r.l.","url":"https://rombo.ai"},"dateModified":"2026-09-16T15:27:03+02:00","datePublished":"2026-09-14T00:00:00+02:00","description":"Spectra is publicly reachable as version 0.6.0-alpha, with self-service login and a four-step NMR identification workflow.","headline":"Public alpha","image":"https://spectra.rombo.ai/assets/images/og-default.png","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://spectra.rombo.ai/assets/images/logo.png"},"name":"ROMBO AI S.r.l."},"url":"https://spectra.rombo.ai/changelog/initial-launch/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://spectra.rombo.ai/#organization",
+  "name": "ROMBO AI S.r.l.",
+  "url": "https://spectra.rombo.ai",
+  "email": "contact@rombo.ai",
+  "logo": "https://spectra.rombo.ai/assets/images/logo.png",
+  "sameAs": [
+    "https://github.com/romboai",
+    "https://huggingface.co/romboai"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Open Campus, SS 195 KM 2,300",
+    "postalCode": "09123",
+    "addressLocality": "Cagliari",
+    "addressCountry": "IT"
+  }
+}
+</script>
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Public alpha",
+  "description": "Spectra is publicly reachable as version 0.6.0-alpha, with self-service login and a four-step NMR identification workflow.",
+  "url": "https://spectra.rombo.ai/changelog/initial-launch/",
+  "datePublished": "2026-09-14",
+  "dateModified": "2026-09-16",
+  "author": {
+    "@type": "Organization",
+    "name": "ROMBO AI S.r.l."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ROMBO AI S.r.l.",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://spectra.rombo.ai/assets/images/logo.png"
+    }
+  }
+}
+</script>
+
+
+
+<div class="cookie-banner" id="cookie-banner" hidden role="dialog" aria-label="Cookie preferences">
+  <p>Optional analytics cookies. We do not send form fields or sample data. <a href="/cookies/">Cookie notice</a></p>
+  <div class="cookie-banner-actions">
+    <button type="button" data-consent="reject">Reject</button>
+    <button type="button" data-consent="accept">Accept</button>
+  </div>
+</div>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18572876744"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500
+  });
+  try {
+    if (localStorage.getItem('spectra-consent') === 'accepted') {
+      gtag('consent', 'update', {
+        'ad_storage': 'granted',
+        'ad_user_data': 'granted',
+        'ad_personalization': 'granted',
+        'analytics_storage': 'granted'
+      });
+    }
+  } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'AW-18572876744');
+  
+  window.spectraReportSignupConversion = function () {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18572876744/P72FCPjp2bcdEMi3nphF',
+      'value': 1.0,
+      'currency': 'EUR',
+      'transport_type': 'beacon'
+    });
+  };
+  
+</script>
+
+
+
+<script src="/assets/js/consent.js" defer></script>
+<script src="/assets/js/analytics.js" defer></script>
+
+
+
+</head>
+<body data-page="/changelog/initial-launch/" data-app-url="https://app.spectra.rombo.ai">
+  <a class="skip-link" href="#content">Skip to content</a>
+  
+
+
+
+
+
+
+
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img src="/assets/images/logo.png" width="28" height="28" alt="">
+      <span class="brand-name">Spectra</span>
+      <span class="brand-by">by ROMBO AI</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      
+        <a href="/use-cases/">Use cases</a>
+      
+        <a href="/security/">Security</a>
+      
+        <a href="/pricing/">Pricing</a>
+      
+        <a href="/docs/">Docs</a>
+      
+    </nav>
+    <a class="btn btn-primary header-cta" href="https://app.spectra.rombo.ai/login" data-cta-src="header" data-analytics="cta_click" aria-label="Try Spectra">Try</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation" data-menu-toggle>Menu</button>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+<nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile">
+  
+    <a href="/use-cases/">Use cases</a>
+  
+    <a href="/security/">Security</a>
+  
+    <a href="/pricing/">Pricing</a>
+  
+    <a href="/docs/">Docs</a>
+  
+  <a class="btn btn-primary" style="margin-top:1rem" href="https://app.spectra.rombo.ai/login" data-cta-src="mobile_nav" data-analytics="cta_click">Try</a>
+</nav>
+
+</header>
+
+  <main id="content" class="site-main">
+    <article class="wrap page-hero">
+  <header class="prose">
+    
+
+
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    
+      <li><a href="/changelog/">Changelog</a></li>
+    
+    <li aria-current="page">Public alpha</li>
+  </ol>
+</nav>
+
+
+    <p class="eyebrow">14 September 2026 · 0.6.0-alpha</p>
+    <h1>Public alpha</h1>
+    <p class="page-lede">Spectra is publicly reachable as version 0.6.0-alpha, with self-service login and a four-step NMR identification workflow.</p>
+  </header>
+  <div class="prose">
+    <h2 id="added">Added</h2>
+
+<ul>
+  <li>Public web application at https://app.spectra.rombo.ai</li>
+  <li>Self-service authentication via email, passkey, or Google</li>
+  <li>Compound identification from 1H and 13C data</li>
+  <li>Named source families: Bruker, JEOL, Varian, and JCAMP-DX</li>
+  <li>Four-step workflow: load, retrieve, validate against physics, review evidence</li>
+</ul>
+
+<h2 id="improved">Improved</h2>
+
+<ul>
+  <li>Product naming is <strong>Spectra by ROMBO AI</strong> (auth screens also use Spectra AI)</li>
+</ul>
+
+<h2 id="known-limitations">Known limitations</h2>
+
+<ul>
+  <li>Public alpha (<code class="language-plaintext highlighter-rouge">0.6.0-alpha</code>)</li>
+  <li>Broader format matrices are not documented</li>
+</ul>
+
+  </div>
+</article>
+
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      
+      
+      <div class="footer-col">
+        <h2>Product</h2>
+        
+          
+            <a href="/pricing/">Pricing</a>
+          
+        
+          
+            <a href="/examples/sample-analysis/">Sample analysis</a>
+          
+        
+          
+            <a href="/changelog/">Changelog</a>
+          
+        
+      </div>
+      
+      <div class="footer-col">
+        <h2>Documentation</h2>
+        
+          
+            <a href="/docs/">Docs home</a>
+          
+        
+          
+            <a href="/docs/supported-data/">Supported data</a>
+          
+        
+          
+            <a href="/docs/data-handling/">Data handling</a>
+          
+        
+          
+            <a href="/docs/limitations/">Limitations</a>
+          
+        
+          
+            <a href="/docs/faq/">FAQ</a>
+          
+        
+      </div>
+      
+      <div class="footer-col">
+        <h2>Research</h2>
+        
+          
+            <a href="/research/">Research and methodology</a>
+          
+        
+          
+            <a href="https://github.com/romboai/rose-1h-nmr" data-analytics="external_github_clicked">ROSE foundation model</a>
+          
+        
+          
+            <a href="https://doi.org/10.26434/chemrxiv.15007823/v1">ChemRxiv preprint</a>
+          
+        
+      </div>
+      
+      <div class="footer-col">
+        <h2>Company</h2>
+        
+          
+            <a href="https://rombo.ai" data-analytics="external_rombo_clicked">ROMBO AI website</a>
+          
+        
+          
+            <a href="https://github.com/romboai" data-analytics="external_github_clicked">GitHub</a>
+          
+        
+      </div>
+      
+      <div class="footer-col">
+        <h2>Legal</h2>
+        
+          
+            <a href="/privacy/">Privacy</a>
+          
+        
+          
+            <a href="/terms/">Terms</a>
+          
+        
+          
+            <a href="/cookies/">Cookies</a>
+          
+        
+          
+            <a href="/security/">Security</a>
+          
+        
+      </div>
+      
+    </div>
+    <div class="footer-bottom">
+      
+      
+      <p class="mb-0">Spectra by ROMBO AI · © 2026 ROMBO AI S.r.l.</p>
+      
+
+
+
+
+      <p class="mb-0 footer-legal">Open Campus, SS 195 KM 2,300, 09123 Cagliari, Italy</p>
+      
+
+
+
+
+      
+      
+      
+
+
+
+
+      
+      
+      
+
+
+
+
+      
+      
+      
+      <p class="mb-0 footer-legal">
+        VAT IT03533390922
+        
+        
+      </p>
+      
+      <p class="mb-0"><a href="https://rombo.ai" data-analytics="external_rombo_clicked">ROMBO AI website</a></p>
+    </div>
+  </div>
+</footer>
+
+  <script src="/assets/js/utm.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

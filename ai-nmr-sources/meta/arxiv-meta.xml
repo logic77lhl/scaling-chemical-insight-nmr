@@ -1,0 +1,428 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/f5mHEEjAv+5CnK6ZdXrG0wN31pI</id>
+  <title>arXiv Query: search_query=&amp;id_list=2606.20756,2509.21861,2602.10158,2601.18524,2512.03127,2602.08752,2603.23101,2601.15763,2605.18791,2512.18531&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-18T03:17:52Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=50&amp;id_list=2606.20756,2509.21861,2602.10158,2601.18524,2512.03127,2602.08752,2603.23101,2601.15763,2605.18791,2512.18531" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>10</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2601.18524v2</id>
+    <title>From Human Labels to Literature: Semi-Supervised Learning of NMR Chemical Shifts at Scale</title>
+    <updated>2026-09-06T19:28:05Z</updated>
+    <link href="https://arxiv.org/abs/2601.18524v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.18524v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate prediction of nuclear magnetic resonance (NMR) chemical shifts is fundamental to spectral analysis and molecular structure elucidation, yet existing machine learning methods rely on limited, labor-intensive atom-assigned datasets. We propose a semi-supervised framework that learns NMR chemical shifts from millions of literature-extracted spectra without explicit atom-level assignments, integrating a small amount of labeled data with large-scale unassigned spectra. We formulate chemical shift prediction from literature spectra as a permutation-invariant set supervision problem, and show that under commonly satisfied conditions on the loss function, optimal bipartite matching reduces to a sorting-based loss, enabling stable large-scale semi-supervised training beyond traditional curated datasets. Our models achieve substantially improved accuracy and robustness over state-of-the-art methods and exhibit stronger generalization on significantly larger and more diverse molecular datasets. Moreover, by incorporating solvent information at scale, our approach captures systematic solvent effects across common NMR solvents for the first time. Overall, our results demonstrate that large-scale unlabeled spectra mined from the literature can serve as a practical and effective data source for training NMR shift models, suggesting a broader role of literature-derived, weakly structured data in data-centric AI for science.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-26T14:35:25Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yongqi Jin</name>
+    </author>
+    <author>
+      <name>Yecheng Wang</name>
+    </author>
+    <author>
+      <name>Jun-jie Wang</name>
+    </author>
+    <author>
+      <name>Rong Zhu</name>
+    </author>
+    <author>
+      <name>Guolin Ke</name>
+    </author>
+    <author>
+      <name>Weinan E</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.08752v3</id>
+    <title>NMRPeak: a ready-to-use intelligent system for molecular structure elucidation enabled by synergistic cross-modal learning</title>
+    <updated>2026-03-29T13:00:45Z</updated>
+    <link href="https://arxiv.org/abs/2602.08752v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.08752v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One-dimensional nuclear magnetic resonance (NMR) spectroscopy is essential for molecular structure elucidation in organic synthesis, drug discovery, natural product characterization, and metabolomics, yet its interpretation remains heavily dependent on expert knowledge and difficult to scale. Although machine learning has been applied to NMR spectrum prediction, library retrieval, and structure generation, these tasks have evolved in isolation using simulated data and incompatible spectral representations, limiting their utility under real experimental scenarios. Here we present NMRPeak, a unified cross-modal learning system that integrates these three tasks through experimentally grounded design. We curate approximately 1.8 million experimental and simulated spectra to construct the largest benchmark for NMR-based structure elucidation and systematically quantify the distribution shift between these domains. We introduce a chemically-aware adaptive tokenizer that dynamically balances discretization granularity to preserve spectral semantics while controlling vocabulary size, and an assignment-free peak-aware similarity metric that enables direct comparison between predicted and experimental spectra. Through a unified molecule-to-spectrum paradigm and synergistic coupling of prediction, retrieval, and generation modules, NMRPeak achieves transformative performance on experimental benchmarks: it overcomes the longstanding simulation-to-experiment gap in spectrum prediction while delivering over 95% top-1 accuracy in molecular retrieval and approximately 75% top-1 accuracy in stereochemistry-aware de novo structure generation. These capabilities establish a foundation for automated, high-throughput molecular structure elucidation in organic synthesis, drug discovery, and chemical biology.</summary>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-09T14:55:09Z</published>
+    <arxiv:comment>35 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mtrl-sci"/>
+    <author>
+      <name>Fanjie Xu</name>
+    </author>
+    <author>
+      <name>Jinyuan Hu</name>
+    </author>
+    <author>
+      <name>Jingxiang Zou</name>
+    </author>
+    <author>
+      <name>Junjie Wang</name>
+    </author>
+    <author>
+      <name>Boying Huang</name>
+    </author>
+    <author>
+      <name>Zhifeng Gao</name>
+    </author>
+    <author>
+      <name>Xiaohong Ji</name>
+    </author>
+    <author>
+      <name>Weinan E</name>
+    </author>
+    <author>
+      <name>Zhong-Qun Tian</name>
+    </author>
+    <author>
+      <name>Fujie Tang</name>
+    </author>
+    <author>
+      <name>Jun Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.21861v3</id>
+    <title>SpecMol: A Spectroscopy-Grounded Foundation Model for Multi-Task Molecular Learning</title>
+    <updated>2026-03-20T20:58:21Z</updated>
+    <link href="https://arxiv.org/abs/2509.21861v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.21861v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models have emerged as transformative tools in molecular science, demonstrating remarkable potential in molecular property prediction and de novo molecular design. However, their application to spectroscopy remains notably limited, despite its foundational role in experimental molecular characterization and structural validation. Progress in spectroscopy-grounded reasoning has been hindered by the lack of standardized spectral representations and comprehensive evaluation protocols, making cross-study comparisons difficult. To bridge this gap, we present a unified framework for spectroscopy-grounded molecular modeling and evaluation. At its core, the SpecMol foundation model integrates spectral interpretation, molecular representation learning, and three-dimensional structure generation within a single interface. Complementing this, we establish SpecMol-Bench as a systematic evaluation protocol encompassing cross-modal tasks: spectra-to-structure elucidation, structure-to-spectra simulation, and SMILES-to-3D conformation generation. Under this unified framework, SpecMol achieves accurate spectra-driven structure elucidation and reproduces experimental nuclear magnetic resonance characteristics with high fidelity. The model also generates chemically valid three-dimensional conformations directly from SMILES strings and consistently outperforms existing general-purpose molecular language models across standardized evaluation metrics. Code is available at https://github.com/Eurekashen/SpecMol</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-26T04:37:44Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shuaike Shen</name>
+    </author>
+    <author>
+      <name>Jiaqing Xie</name>
+    </author>
+    <author>
+      <name>Zhuo Yang</name>
+    </author>
+    <author>
+      <name>Antong Zhang</name>
+    </author>
+    <author>
+      <name>Shuzhou Sun</name>
+    </author>
+    <author>
+      <name>Ben Gao</name>
+    </author>
+    <author>
+      <name>Tianfan Fu</name>
+    </author>
+    <author>
+      <name>Biqing Qi</name>
+    </author>
+    <author>
+      <name>Yuqiang Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.15763v1</id>
+    <title>NMRGym: A Comprehensive Benchmark for Nuclear Magnetic Resonance Based Molecular Structure Elucidation</title>
+    <updated>2026-01-22T08:56:05Z</updated>
+    <link href="https://arxiv.org/abs/2601.15763v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.15763v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Nuclear Magnetic Resonance (NMR) spectroscopy is the cornerstone of small-molecule structure elucidation. While deep learning has demonstrated significant potential in automating structure elucidation and spectral simulation, current progress is severely impeded by the reliance on synthetic datasets, which introduces significant domain shifts when applied to real-world experimental spectra. Furthermore, the lack of standardized evaluation protocols and rigorous data splitting strategies frequently leads to unfair comparisons and data leakage. To address these challenges, we introduce \textbf{NMRGym}, the largest and most comprehensive standardized dataset and benchmark derived from high-quality experimental NMR data to date. Comprising \textbf{269,999} unique molecules paired with high-fidelity $^1$H and $^{13}$C spectra, NMRGym bridges the critical gap between synthetic approximations and real-world diversity. We implement a strict quality control pipeline and unify data formats to ensure fair comparison. To strictly prevent data leakage, we enforce a scaffold-based split. Additionally, we provide fine-grained peak-atom level annotations to support future usage. Leveraging this resource, we establish a comprehensive evaluation suite covering diverse downstream tasks, including structure elucidation, functional group prediction from NMR, toxicity prediction from NMR, and spectral simulation, benchmarking representative state-of-the-art methodologies. Finally, we release an open-source leadboard with an automated leaderboard to foster community collaboration and standardize future research. The dataset, benchmark and leaderboard are publicly available at \textcolor{blue}{https://AIMS-Lab-HKUSTGZ.github.io/NMRGym/}.</summary>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-22T08:56:05Z</published>
+    <arxiv:primary_category term="cs.CE"/>
+    <author>
+      <name>Zheng Fang</name>
+    </author>
+    <author>
+      <name>Chen Yang</name>
+    </author>
+    <author>
+      <name>Hai-tao Yu</name>
+    </author>
+    <author>
+      <name>Haoming Luo</name>
+    </author>
+    <author>
+      <name>Haitao He</name>
+    </author>
+    <author>
+      <name>Jiaqing Xie</name>
+    </author>
+    <author>
+      <name>Zhuo Yang</name>
+    </author>
+    <author>
+      <name>Jun Xia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.23101v6</id>
+    <title>SpecXMaster Technical Report</title>
+    <updated>2026-11-09T05:45:54Z</updated>
+    <link href="https://arxiv.org/abs/2603.23101v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.23101v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Intelligent spectroscopy serves as a pivotal element in AI-driven closed-loop scientific discovery, functioning as the critical bridge between matter structure and artificial intelligence. However, conventional expert-dependent spectral interpretation encounters substantial hurdles, including susceptibility to human bias and error, dependence on limited specialized expertise, and variability across interpreters. To address these challenges, we propose SpecXMaster, an intelligent framework leveraging Agentic Reinforcement Learning (RL) for NMR molecular spectral interpretation. SpecXMaster enables automated extraction of multiplicity information from both 1H and 13C spectra directly from raw FID (free induction decay) data. This end-to-end pipeline enables fully automated interpretation of NMR spectra into chemical structures. It demonstrates superior performance across multiple public NMR interpretation benchmarks and has been refined through iterative evaluations by professional chemical spectroscopists. We believe that SpecXMaster, as a novel methodological paradigm for spectral interpretation, will have a profound impact on the organic chemistry community.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-24T11:49:41Z</published>
+    <arxiv:comment>Technical report from DP Technology.22 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yutang Ge</name>
+    </author>
+    <author>
+      <name>Yaning Cui</name>
+    </author>
+    <author>
+      <name>Hanzheng Li</name>
+    </author>
+    <author>
+      <name>Jun-Jie Wang</name>
+    </author>
+    <author>
+      <name>Fanjie Xu</name>
+    </author>
+    <author>
+      <name>Jinhan Dong</name>
+    </author>
+    <author>
+      <name>Yongqi Jin</name>
+    </author>
+    <author>
+      <name>Dongxu Cui</name>
+    </author>
+    <author>
+      <name>Peng Jin</name>
+    </author>
+    <author>
+      <name>Guojiang Zhao</name>
+    </author>
+    <author>
+      <name>Hengxing Cai</name>
+    </author>
+    <author>
+      <name>Tianci Yangfeng</name>
+    </author>
+    <author>
+      <name>Xueqing Chen</name>
+    </author>
+    <author>
+      <name>Hongshuai Wang</name>
+    </author>
+    <author>
+      <name>Changhao Nai</name>
+    </author>
+    <author>
+      <name>Jiarun Liu</name>
+    </author>
+    <author>
+      <name>Zheng Zhang</name>
+    </author>
+    <author>
+      <name>Rong Zhu</name>
+    </author>
+    <author>
+      <name>Linfeng Zhang</name>
+    </author>
+    <author>
+      <name>Xiaohong Ji</name>
+    </author>
+    <author>
+      <name>Zhifeng Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.03127v1</id>
+    <title>Atomic Diffusion Models for Small Molecule Structure Elucidation from NMR Spectra</title>
+    <updated>2025-12-02T18:59:13Z</updated>
+    <link href="https://arxiv.org/abs/2512.03127v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.03127v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Nuclear Magnetic Resonance (NMR) spectroscopy is a cornerstone technique for determining the structures of small molecules and is especially critical in the discovery of novel natural products and clinical therapeutics. Yet, interpreting NMR spectra remains a time-consuming, manual process requiring extensive domain expertise. We introduce ChefNMR (CHemical Elucidation From NMR), an end-to-end framework that directly predicts an unknown molecule's structure solely from its 1D NMR spectra and chemical formula. We frame structure elucidation as conditional generation from an atomic diffusion model built on a non-equivariant transformer architecture. To model the complex chemical groups found in natural products, we generated a dataset of simulated 1D NMR spectra for over 111,000 natural products. ChefNMR predicts the structures of challenging natural product compounds with an unsurpassed accuracy of over 65%. This work takes a significant step toward solving the grand challenge of automating small-molecule structure elucidation and highlights the potential of deep learning in accelerating molecular discovery. Code is available at https://github.com/ml-struct-bio/chefnmr.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-02T18:59:13Z</published>
+    <arxiv:comment>NeurIPS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ziyu Xiong</name>
+    </author>
+    <author>
+      <name>Yichi Zhang</name>
+    </author>
+    <author>
+      <name>Foyez Alauddin</name>
+    </author>
+    <author>
+      <name>Chu Xin Cheng</name>
+    </author>
+    <author>
+      <name>Joon Soo An</name>
+    </author>
+    <author>
+      <name>Mohammad R. Seyedsayamdost</name>
+    </author>
+    <author>
+      <name>Ellen D. Zhong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.10158v1</id>
+    <title>NMRTrans: Structure Elucidation from Experimental NMR Spectra via Set Transformers</title>
+    <updated>2026-02-10T03:37:41Z</updated>
+    <link href="https://arxiv.org/abs/2602.10158v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10158v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Nuclear Magnetic Resonance (NMR) spectroscopy is fundamental for molecular structure elucidation, yet interpreting spectra at scale remains time-consuming and highly expertise-dependent. While recent spectrum-as-language modeling and retrieval-based methods have shown promise, they rely heavily on large corpora of computed spectra and exhibit notable performance drops when applied to experimental measurements. To address these issues, we build NMRSpec, a large-scale corpus of experimental $^1$H and $^{13}$C spectra mined from chemical literature, and propose NMRTrans, which models spectra as unordered peak sets and aligns the model's inductive bias with the physical nature of NMR. To our best knowledge, NMRTrans is the first NMR Transformer trained solely on large-scale experimental spectra and achieves state-of-the-art performance on experimental benchmarks, improving Top-10 Accuracy over the strongest baseline by +17.82 points (61.15% vs. 43.33%), and underscoring the importance of experimental data and structure-aware architectures for reliable NMR structure elucidation.</summary>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-10T03:37:41Z</published>
+    <arxiv:primary_category term="physics.chem-ph"/>
+    <author>
+      <name>Liujia Yang</name>
+    </author>
+    <author>
+      <name>Zhuo Yang</name>
+    </author>
+    <author>
+      <name>Jiaqing Xie</name>
+    </author>
+    <author>
+      <name>Yubin Wang</name>
+    </author>
+    <author>
+      <name>Ben Gao</name>
+    </author>
+    <author>
+      <name>Tianfan Fu</name>
+    </author>
+    <author>
+      <name>Xingjian Wei</name>
+    </author>
+    <author>
+      <name>Jiaxing Sun</name>
+    </author>
+    <author>
+      <name>Jiang Wu</name>
+    </author>
+    <author>
+      <name>Conghui He</name>
+    </author>
+    <author>
+      <name>Yuqiang Li</name>
+    </author>
+    <author>
+      <name>Qinying Gu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.18531v2</id>
+    <title>Pushing the limits of one-dimensional NMR spectroscopy for automated structure elucidation using artificial intelligence</title>
+    <updated>2026-06-09T17:07:47Z</updated>
+    <link href="https://arxiv.org/abs/2512.18531v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.18531v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One-dimensional NMR spectroscopy is one of the most widely used techniques for the characterization of organic compounds and natural products. For molecules with up to 36 non-hydrogen atoms, the number of possible structures has been estimated to range from $10^{20} - 10^{60}$. The task of determining the structure (formula and connectivity) of a molecule of this size using only its one-dimensional $^1$H and/or $^{13}$C NMR spectrum, i.e. de novo structure generation, thus appears completely intractable. Here we show how it is possible to achieve this task for systems with up to 40 non-hydrogen atoms across the full elemental coverage typically encountered in organic chemistry (C, N, O, H, P, S, Si, B, and the halogens) using a deep learning framework, thus covering a vast portion of the drug-like chemical space. Leveraging insights from natural language processing, we show that our transformer-based architecture predicts the correct molecule with 60.4% accuracy within the first 15 predictions using only the $^1$H and $^{13}$C NMR spectra, thus overcoming the combinatorial growth of the chemical space while also being extensible to experimental data via fine-tuning.</summary>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-20T22:56:49Z</published>
+    <arxiv:primary_category term="physics.chem-ph"/>
+    <author>
+      <name>Frank Hu</name>
+    </author>
+    <author>
+      <name>Jonathan M. Tubb</name>
+    </author>
+    <author>
+      <name>Dimitris Argyropoulos</name>
+    </author>
+    <author>
+      <name>Sergey Golotvin</name>
+    </author>
+    <author>
+      <name>Mikhail Elyashberg</name>
+    </author>
+    <author>
+      <name>Grant M. Rotskoff</name>
+    </author>
+    <author>
+      <name>Matthew W. Kanan</name>
+    </author>
+    <author>
+      <name>Thomas E. Markland</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.20756v1</id>
+    <title>A large-scale foundation model enables simulation-to-real adaptation for nuclear magnetic resonance-based molecular structure analysis</title>
+    <updated>2026-06-18T07:58:33Z</updated>
+    <link href="https://arxiv.org/abs/2606.20756v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.20756v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Nuclear Magnetic Resonance (NMR) spectroscopy is a powerful tool for molecular structure analysis, and spectral artificial intelligence offers great potential for its rapid and automated interpretation. However, the scarcity of experimental NMR datasets has constrained deep learning in this domain to narrow, task-specific applications that lack broad generalization. Here, we introduce UltraNMR, a large-scale foundation model for NMR that leverages the intrinsic properties of NMR spectra to learn generalizable spectral representations. We collected 158 million paired simulated $^{1}$H and $^{13}$C NMR spectra to train UltraNMR, employing multiple domain-specific pre-training objectives. UltraNMR captures both intra-spectral and inter-spectral dependencies, enabling seamless simulation-to-real adaptation. We demonstrate that adapting UltraNMR to a range of molecular structure analysis tasks on experimental NMR spectra consistently yields state-of-the-art performance and clearly outperforms UltraNMR variants trained directly on downstream data without simulation pre-training. We also construct a large-scale NMR spectral vector library by encoding simulated NMR spectra using UltraNMR, covering 94 million unique molecules and enabling effective structure-aware retrieval. In real-world applications, UltraNMR facilitates the structural elucidation of two previously unknown natural products from Chinese herbal medicines recorded in the Chinese Pharmacopoeia. These results suggest that large-scale simulation pre-training can effectively bridge the simulation-to-real gap, enabling robust and generalizable molecular structure analysis of real-world NMR spectra.</summary>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-18T07:58:33Z</published>
+    <arxiv:primary_category term="physics.chem-ph"/>
+    <author>
+      <name>Chen Yang</name>
+    </author>
+    <author>
+      <name>Zheng Fang</name>
+    </author>
+    <author>
+      <name>Hanyu Sun</name>
+    </author>
+    <author>
+      <name>Fanjie Xu</name>
+    </author>
+    <author>
+      <name>Hongxin Xiang</name>
+    </author>
+    <author>
+      <name>Hanyu Gao</name>
+    </author>
+    <author>
+      <name>Xiangxiang Zeng</name>
+    </author>
+    <author>
+      <name>Yuqiang Li</name>
+    </author>
+    <author>
+      <name>Xiaojian Wang</name>
+    </author>
+    <author>
+      <name>Jun Xia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.18791v1</id>
+    <title>SpecX: A Large-Scale Benchmark for Multi-Modal Spectroscopy and Cross-Paradigm Evaluation</title>
+    <updated>2026-05-11T04:12:58Z</updated>
+    <link href="https://arxiv.org/abs/2605.18791v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.18791v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing spectral benchmarks are limited in scale, modality alignment, and evaluation scope, and typically focus on either specialized models or multimodal language models (MLLMs). We introduce SpecX, a large-scale benchmark for multi-modal spectroscopy with cross-paradigm evaluation. SpecX contains 1.7M molecules with diverse spectral modalities, including NMR (1H, 13C, HSQC), IR, MS,UV,Raman and FL, and is organized into three tiers: a large-scale dataset for pretraining, an aligned multi-spectral subset for benchmarking, and a high-quality experimental subset for evaluation. SpecX supports a range of tasks such as molecular elucidation, spectrum simulation, and spectral understanding, and enables unified evaluation across both specialized spectral models and MLLMs. Experiments show that specialized models excel at signal-level modeling, while MLLMs exhibit strengths in high-level reasoning but lack precise spectral grounding. SpecX establishes a unified benchmark for spectral intelligence and highlights the need for spectrum-native foundation models.</summary>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.OT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-11T04:12:58Z</published>
+    <arxiv:comment>9 pages,1 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.IV"/>
+    <author>
+      <name>Chengrui Xiang</name>
+    </author>
+    <author>
+      <name>Tengfei Ma</name>
+    </author>
+    <author>
+      <name>Yujie Chen</name>
+    </author>
+    <author>
+      <name>Tong Wang</name>
+    </author>
+    <author>
+      <name>Haowen Chen</name>
+    </author>
+    <author>
+      <name>Xiangxiang Zeng</name>
+    </author>
+  </entry>
+</feed>

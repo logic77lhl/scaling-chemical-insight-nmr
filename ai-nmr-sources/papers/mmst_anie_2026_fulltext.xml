@@ -1,0 +1,758 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="anie70373" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Angew Chem Int Ed Engl</journal-id><journal-id journal-id-type="iso-abbrev">Angew Chem Int Ed Engl</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0370543</journal-id><journal-id journal-id-type="publisher-id">ANIE</journal-id><journal-title-group><journal-title>Angewandte Chemie (International Ed. in English)</journal-title></journal-title-group><issn pub-type="ppub">1433-7851</issn><issn pub-type="epub">1521-3773</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12790320</article-id><article-id pub-id-type="pmcid-ver">PMC12790320.1</article-id><article-id pub-id-type="pmcaid">12790320</article-id><article-id pub-id-type="pmcaiid">12790320</article-id><article-id pub-id-type="pmid">41294214</article-id><article-id pub-id-type="doi">10.1002/anie.202517611</article-id><article-id pub-id-type="publisher-id">ANIE70373</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject><subj-group subj-group-type="heading"><subject>Structure Elucidation</subject></subj-group></subj-group></article-categories><title-group><article-title>Advancing Structure Elucidation with a Flexible Multi‐Spectral AI Model</article-title></title-group><contrib-group><contrib id="anie70373-cr-0001" contrib-type="author"><name name-style="western"><surname>Priessner</surname><given-names initials="M">Martin</given-names><prefix>Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0005-7349-283X</contrib-id><xref rid="anie70373-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie70373-cr-0002" contrib-type="author"><name name-style="western"><surname>Lewis</surname><given-names initials="RJ">Richard J.</given-names><prefix>Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9404-8520</contrib-id><xref rid="anie70373-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="anie70373-cr-0003" contrib-type="author"><name name-style="western"><surname>Lemurell</surname><given-names initials="I">Isak</given-names></name><xref rid="anie70373-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie70373-cr-0004" contrib-type="author"><name name-style="western"><surname>Johansson</surname><given-names initials="MJ">Magnus J.</given-names><prefix>Prof.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8811-2629</contrib-id><xref rid="anie70373-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="anie70373-cr-0005" contrib-type="author"><name name-style="western"><surname>Goodman</surname><given-names initials="J">JonathanM.</given-names><prefix>Prof.</prefix></name><xref rid="anie70373-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="anie70373-cr-0006" contrib-type="author"><name name-style="western"><surname>Janet</surname><given-names initials="JP">Jon Paul</given-names><prefix>Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7825-4797</contrib-id><xref rid="anie70373-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="anie70373-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tomberg</surname><given-names initials="A">Anna</given-names><prefix>Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0718-5381</contrib-id><xref rid="anie70373-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>anna.tomberg@astrazeneca.com</email></address></contrib></contrib-group><aff id="anie70373-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Medicinal Chemistry, Research and Early Development, Cardiovascular, Renal and Metabolism</named-content>
+<named-content content-type="organisation-division">BioPharmaceuticals R&amp;D</named-content>
+<institution>AstraZeneca</institution>
+<named-content content-type="street">Pepparedsleden 1</named-content>
+<city>Mölndal</city>
+<postal-code>43183</postal-code>
+<country country="SE">Sweden</country>
+</aff><aff id="anie70373-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicinal Chemistry</named-content>
+<named-content content-type="organisation-division">Research &amp; Early Development, Respiratory &amp; Immunology</named-content>
+<named-content content-type="organisation-division">BioPharmaceuticals R&amp;D</named-content>
+<institution>AstraZeneca</institution>
+<named-content content-type="street">Pepparedsleden 1</named-content>
+<city>Mölndal</city>
+<postal-code>43183</postal-code>
+<country country="SE">Sweden</country>
+</aff><aff id="anie70373-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Centre for Molecular Informatics</named-content>
+<named-content content-type="organisation-division">Yusuf Hamied Department of Chemistry</named-content>
+<institution>University of Cambridge</institution>
+<named-content content-type="street">Lensfield Road</named-content>
+<city>Cambridge</city>
+<postal-code>CB2 1EW</postal-code>
+<country country="GB">UK</country>
+</aff><aff id="anie70373-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Molecular AI</named-content>
+<named-content content-type="organisation-division">Discovery Sciences, R&amp;D</named-content>
+<institution>AstraZeneca</institution>
+<named-content content-type="street">Pepparedsleden 1</named-content>
+<city>Mölndal</city>
+<postal-code>43183</postal-code>
+<country country="SE">Sweden</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>E‐mail: <email>anna.tomberg@astrazeneca.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>26</day><month>11</month><year>2025</year></pub-date><pub-date pub-type="ppub"><day>09</day><month>1</month><year>2026</year></pub-date><volume>65</volume><issue seq="1150">2</issue><issue-id pub-id-type="pmc-issue-id">504796</issue-id><issue-id pub-id-type="doi">10.1002/anie.v65.2</issue-id><elocation-id>e17611</elocation-id><history>
+<date date-type="rev-recd"><day>10</day><month>10</month><year>2025</year></date>
+<date date-type="received"><day>11</day><month>8</month><year>2025</year></date>
+<date date-type="accepted"><day>09</day><month>11</month><year>2025</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>10</day><month>01</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>11</day><month>01</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-01-11 10:25:12.723"><day>11</day><month>01</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 AstraZeneca AB. Angewandte Chemie International Edition published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ANIE-65-e17611.pdf"><?pdf-name ANIE-65-e17611.pdf?><?pdf-size 1979453?><?pdf-md5 a9ff27f3ea0641d7968f2737e60a5f08?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:bd6d/12790320/a9ff27f3ea06/ANIE-65-e17611.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ANIE-65-e17611.pdf"/><abstract><title>Abstract</title><p>Validating chemical synthesis success requires confirming the desired product using various analytical techniques. While spectroscopic data collection is increasingly automated, interpreting results remains a major bottleneck, often requiring expert input. With advances in laboratory automation and high‐throughput synthesis, this challenge is expected to intensify. We introduce the MultiModalSpectralTransformer (MMST), a machine learning method that predicts chemical structures directly from diverse spectral data (NMR, IR, and MS). Trained on 4 million simulated compounds, MMST achieves 72% and 80% as top‐1 and top‐3 accuracy, respectively. To address out‐of‐distribution challenges, we implemented an active learning improvement cycle that generates molecules in similar chemical spaces, enabling the model to adapt to chemical structures beyond its original training data. We demonstrate MMST's capabilities through comprehensive benchmarking across diverse molecular weight ranges and chemical spaces. Notably, despite training solely on simulated data, MMST demonstrates good performance with experimental spectra. This research represents a significant advancement in automated structure elucidation, offering a powerful and adaptable tool that bridges the gap between simulated and real‐world data.</p></abstract><abstract id="anie70373-abs-0001" abstract-type="graphical"><p>The MultiModalSpectralTransformer (MMST) is an automated tool that helps identify molecular structures by combining different spectroscopic methods, including 2D and 1D NMR, IR, and MS, within a unified AI framework. Trained on 4 million simulated compounds, MMST achieves 72% top‐1 accuracy in molecular identification and adapts to new chemical spaces through an innovative improvement cycle, bridging simulated and experimental data.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ANIE-65-e17611-g006.jpg"><?image-name ANIE-65-e17611-g006.jpg?><?image-size 17298?><?image-md5 39b6f147cb634702d869c585011dace7?><?image-image-server-status NEVER_LOAD?><?image-original-height 128?><?image-original-width 180?><?image-scaled-height 128?><?image-scaled-width 180?><?image-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/39b6f147cb63/ANIE-65-e17611-g006.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="anie70373-kwd-0001">Computer‐assisted structure elucidation</kwd><kwd id="anie70373-kwd-0002">IR</kwd><kwd id="anie70373-kwd-0003">Machine learning</kwd><kwd id="anie70373-kwd-0004">NMR</kwd><kwd id="anie70373-kwd-0005">Transformer</kwd></kwd-group><counts><fig-count count="7"/><table-count count="0"/><page-count count="11"/><word-count count="6480"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>9 January 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.8 mode:remove_FC converted:10.01.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="anie70373-cite-0001">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Priessner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Lewis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Lemurell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Johansson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Goodman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Janet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tomberg</surname>
+</string-name>, <source>Angew. Chem. Int. Ed.</source>. <year>2026</year>, <volume>65</volume>, <elocation-id>e17611</elocation-id>. <pub-id pub-id-type="doi">10.1002/anie.202517611</pub-id>
+<pub-id pub-id-type="pmcid">PMC12790320</pub-id><pub-id pub-id-type="pmid">41294214</pub-id></mixed-citation>
+</p></notes></front><body><sec id="anie70373-sec-0010"><title>Introduction</title><p>When we think about the future chemistry laboratory,<sup>[</sup>
+<xref rid="anie70373-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+<sup>]</sup> we often envision a fully automated system: scientists enter a molecule they want to create, advanced software suggests a synthetic route, which is then executed by a robot. This is followed by a purification step to prepare the sample for analysis by a range of analytical instruments. Finally, an automated process determines the structure of the molecule based on the spectral data collected. Achieving this vision requires advancements in multiple areas, from route predictions to synthesis and purification automation.<sup>[</sup>
+<xref rid="anie70373-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> A critical component of this pipeline is the automated interpretation of spectroscopic data for molecular structure elucidation. While spectroscopic data collection might be automated, its interpretation remains a challenge and requires expert intervention. In light of growth in lab automation and high‐throughput synthesis, the need for fast and automated methods for the interpretation of spectroscopic data and molecular structure elucidation will only become more acute.<sup>[</sup>
+<xref rid="anie70373-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="anie70373-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>]</sup> In this work, we present a flexible model that can translate spectroscopic data directly into molecules, while addressing several limitations of current Computer‐Assisted Structure Elucidation (CASE) programs.</p><p>CASE programs use spectroscopic data to elucidate molecular structures. <sup>1</sup>H and <sup>13</sup>C nuclear magnetic resonance (NMR) are the most widely used spectroscopic techniques for characterizing molecules and provide detailed insights into the chemical environments of hydrogen and carbon atoms.<sup>[</sup>
+<xref rid="anie70373-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>]</sup> Additionally, 2D techniques, such as Correlation Spectroscopy (COSY) and Heteronuclear Single Quantum Coherence (HSQC), contribute important connectivity information.<sup>[</sup>
+<xref rid="anie70373-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> Mass spectrometry (MS) provides essential data regarding molecular weight and formulas, which are critical for confirming molecular structures. Infrared (IR) spectroscopy facilitates the rapid identification of functional groups but can be difficult to interpret for a human, a challenge that may be addressed by modern machine learning (ML) algorithms. In the case of molecules containing stereogenic centers, other experiments are necessary to determine the stereochemistry.<sup>[</sup>
+<xref rid="anie70373-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="anie70373-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> Each type of spectroscopic data provides different yet limited information. Therefore, to successfully elucidate a structure from spectra, information from several sources must be combined. While existing CASE programs and spectral comparison methods have made significant strides, they are often constrained by reliance on databases, a narrow applicability domain, and a limited integration of multiple spectral modalities.<sup>[</sup>
+<xref rid="anie70373-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="anie70373-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="anie70373-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+<sup>]</sup>
+</p><p>To propose a molecule that fits the provided spectra, CASE programs generally follow three essential steps: (1) interpreting spectral data, (2) generating potential molecular structures, and (3) ranking these candidates. Spectral interpretation has greatly advanced through ML techniques,<sup>[</sup>
+<xref rid="anie70373-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>]</sup> encompassing everything from baseline correction to automated peak identification. However, ML models require substantial amounts of data for effective training. Since acquiring large volumes of high‐quality experimental spectral data is difficult, simulated data is frequently employed,<sup>[</sup>
+<xref rid="anie70373-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="anie70373-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="anie70373-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>]</sup> which restricts the model's ability to generalize to real data. The same issues arise during the ranking phase of the structure elucidation process, where ranking typically relies on simulating spectra and comparing them against the provided experimental data. Efforts to compile experimental spectroscopic data into accessible, FAIR‐compliant databases may alleviate these problems in the future, but it will take time to acquire enough data to cover the vastness of chemical space.<sup>[</sup>
+<xref rid="anie70373-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="anie70373-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="anie70373-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>]</sup>
+</p><p>Recent reviews outline several well‐established CASE approaches.<sup>[</sup>
+<xref rid="anie70373-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="anie70373-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> Despite the numerous available programs, both commercial and open‐source, and the evidence suggesting that using CASE software minimizes the risk of incorrect molecular assignments, many chemists still do not use these tools on a regular basis.<sup>[</sup>
+<xref rid="anie70373-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>]</sup> A more flexible approach that combines multiple spectral modalities while enabling rapid adaptation to new chemical spaces could overcome these barriers and make automated structure elucidation more practical for everyday use.</p><p>Recent work has demonstrated the effectiveness of transformer architectures for structure elucidation from <sup>1</sup>H and <sup>13</sup>C NMR spectra<sup>[</sup>
+<xref rid="anie70373-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>]</sup> and the potential of IR spectroscopy alone for automated structure prediction.<sup>[</sup>
+<xref rid="anie70373-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> Building on these advances, we present the MultiModalSpectralTransformer (MMST), an advanced model that integrates a broader range of spectral modalities—<sup>1</sup>H NMR, <sup>13</sup>C NMR, HSQC, COSY, IR, and MS data—within a unified transformer architecture.<sup>[</sup>
+<xref rid="anie70373-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> MMST uses an attention mechanism to analyze relationships among all input elements simultaneously,<sup>[</sup>
+<xref rid="anie70373-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="anie70373-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup> allowing it to combine multiple spectral data sources to solve complex molecular structures.</p><p>Its flexible architecture allows the incorporation of additional spectral types if necessary. The MMST model processes these various types of spectral data by embedding and encoding them into a feature vector, which is then input into a transformer model. This transformer decodes the information to suggest molecules that match the provided spectra and molecular weight, employing both deterministic greedy sampling to generate the single most likely structure, and probabilistic multinomial sampling to produce a set of diverse candidate structures. These structures are then ranked using simulated HSQC spectra compared to the original input, utilizing a methodology we developed in previous research.<sup>[</sup>
+<xref rid="anie70373-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+<sup>]</sup> Figure <xref rid="anie70373-fig-0001" ref-type="fig">1</xref> provides a schematic overview of the MMST architecture, illustrating the flow from input spectral data through to the generation and ranking of molecular structures.</p><fig position="float" fig-type="Figure" id="anie70373-fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Schematic overview of the MMST architecture. Input spectral data (2D NMR, 1D NMR, IR, and MS) are processed through embedding and encoding layers to create a unified feature vector. This vector is decoded to generate structures either through multinomial sampling (generating a pool of molecules) or greedy sampling (generating only the most likely molecule). In the case of multinomial sampling, molecular structures are ranked by comparing simulated and experimental HSQC spectra. For further details on the optimization and training of the MMST, refer to Supporting Information Section <xref rid="anie70373-supinfo-0001" ref-type="">1</xref> and Figure <xref rid="anie70373-supinfo-0001" ref-type="">S1</xref>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ANIE-65-e17611-g005.jpg"><?image-name ANIE-65-e17611-g005.jpg?><?image-size 83939?><?image-md5 b65adf6f86270f4b3533f80bfa61bcdf?><?image-image-server-status NEVER_LOAD?><?image-original-height 454?><?image-original-width 720?><?image-scaled-height 454?><?image-scaled-width 720?><?image-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/b65adf6f8627/ANIE-65-e17611-g005.jpg?><?thumb-name ANIE-65-e17611-g005.gif?><?thumb-size 7710?><?thumb-md5 a29dd01004949760c630b793d802d64d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 126?><?thumb-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/a29dd0100494/ANIE-65-e17611-g005.gif?></graphic></fig><p>To make the model's inner workings more transparent, we present how the removal of each spectral type impacts performance. As mentioned above, the reliance on synthetic data can be seen as a limitation; however, we show that it can be overcome provided the model has sufficient coverage of relevant chemical space. To predict novel, diverse targets, we demonstrate the model's ability to dynamically expand its chemical space coverage by selectively simulating additional spectra, thus providing key generalization capabilities even when working with experimental input spectra. Our Improvement Cycle (IC) strategy allows for rapid retraining on‐the‐fly, focusing the model on specific areas of chemical space without requiring experimental data. While this approach shares similarities with active learning methods used in molecular generation,<sup>[</sup>
+<xref rid="anie70373-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="anie70373-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+<sup>]</sup> our IC differs fundamentally: rather than querying an external oracle for labels, it generates structural analogues to target molecules and uses their simulated spectra for fine‐tuning. This self‐correcting loop with active data generation enables targeted adaptation to difficult chemical spaces using only simulation. Furthermore, we highlight MMST's proficiency in interpreting experimental spectra for the automatic elucidation of complex molecular structures.</p></sec><sec id="anie70373-sec-0020"><title>Results and Discussion</title><sec id="anie70373-sec-0030"><title>MMST Performance</title><p>To assess MMST's efficacy, we conducted an analysis using a diverse set of compounds. The performance of the base model was evaluated using a randomly chosen subset of the ZINC database, consisting of 4000 compounds representing approximately 1% of the full test set. We simulated the NMR and IR spectra for these molecules (see Methods) and, together with computed MS outputs, used the MMST model to predict molecular structures. Using greedy sampling, MMST achieved 60% accuracy in identifying the correct molecular structure. However, utilizing multinomial sampling to explore various potential molecular structures, the model demonstrated significantly enhanced predictive capabilities. With our HSQC matching and ranking approach, MMST successfully identified the correct molecule as the top‐1 prediction for 72% of the compounds based solely on spectral data. When considering the top‐3 predictions, the correct molecule was found in 80% of cases (see Figure <xref rid="anie70373-supinfo-0001" ref-type="">S4</xref>). Importantly, the model was able to generate at least one valid molecular structure for nearly all of the test compounds, with only 0.2% of cases resulting in no valid predictions. This low failure rate underscores the model's ability to consistently produce chemically sensible structures, even when it does not predict the exact target molecule in its top rankings. Encouraged by these results, we investigated the robustness of our model when provided with limited input data.</p></sec><sec id="anie70373-sec-0040"><title>Impact of Spectral Modalities on Model Performance</title><p>In an everyday scenario, it is likely that not all spectral types are available for a given compound. Therefore, it is crucial to determine which type(s) of data have the most significant impact on the model's performance. To assess the relative importance of different spectral inputs on the performance of MMST, we conducted an ablation study. This involved systematically excluding each spectral modality in turn and conducting a single epoch of fine‐tuning iterations without this data. For simplicity, at the sampling and filtering stage, we generated only one molecule using greedy sampling, which removed the necessity of ranking the proposed compounds. We evaluated performance using four key metrics: percentage of invalid molecules generated, probability of generating the correct SMILES, greedy match accuracy (percentage of correctly predicted molecules with a single greedy sample), and averaged Tanimoto similarity between generated and target molecules (a numerical value ranging from 0 (different) to 1 (identical)). For the ablation study, we employed greedy sampling rather than our standard multinomial sampling with HSQC ranking to isolate the transformer's learned representations from the influence of the post‐hoc ranking algorithm. This approach provides a direct assessment of how effectively the model learns spectral‐structure relationships for each input modality.</p><p>The results, obtained for over 490,000 compounds in the ZINC database that were not part of the training data, show that 2D NMR data (specifically HSQC and COSY) have the most significant impact on the model's performance across all metrics. As shown in Figure <xref rid="anie70373-fig-0002" ref-type="fig">2a</xref>, omitting HSQC or COSY data led to a substantial increase in invalid molecule generation (9.2% and 7.9%, respectively) compared to using all modalities (2.0%). For the probability of generating the correct SMILES (Figure <xref rid="anie70373-fig-0002" ref-type="fig">2b</xref>), removing HSQC resulted in the most dramatic decrease (from 0.51 to 0.04), followed by COSY omission (0.06). This pattern is mirrored in the exact match accuracy (Figure <xref rid="anie70373-fig-0002" ref-type="fig">2c</xref>), where performance dropped from 59.7% with all modalities to just 7.7% without HSQC and 8.1% without COSY. Similarly, the average Tanimoto similarity (Figure <xref rid="anie70373-fig-0002" ref-type="fig">2d</xref>) decreased substantially when excluding HSQC (from 0.82 to 0.43) or COSY (to 0.48). The omission of <sup>1</sup>H and <sup>13</sup>C NMR data resulted in moderate performance decreases across all metrics, while the absence of IR data had minimal effect. We attempted to assess the impact of removing molecular weight and molecular formula information, but this resulted in instability and an inability to generate valid molecular structures. Unlike the other spectral modalities, which can be selectively omitted, MW and MF are architecturally integrated into our transformer design—concatenated to each spectral embedding and serving as constraints throughout the interpretation and decoding process (see Figures <xref rid="anie70373-fig-0001" ref-type="fig">1</xref> and <xref rid="anie70373-supinfo-0001" ref-type="">S1</xref>).</p><fig position="float" fig-type="Figure" id="anie70373-fig-0002" orientation="portrait"><label>Figure 2</label><caption><p>Ablation study results for the MMST model. Impacts of omitting individual spectral modalities on a) percentage of invalid molecules generated, b) probability of generating correct SMILES, c) exact match accuracy (Tanimoto = 1.0), and d) average Tanimoto similarity. Results from the smaller dataset (1% data) are shown in orange for comparison.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ANIE-65-e17611-g003.jpg"><?image-name ANIE-65-e17611-g003.jpg?><?image-size 96131?><?image-md5 c9ef007abdc9014378528d271db1ae3d?><?image-image-server-status NEVER_LOAD?><?image-original-height 582?><?image-original-width 720?><?image-scaled-height 582?><?image-scaled-width 720?><?image-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/c9ef007abdc9/ANIE-65-e17611-g003.jpg?><?thumb-name ANIE-65-e17611-g003.gif?><?thumb-size 6741?><?thumb-md5 ed544858e3f0610d1b9b60ba1f78186d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 81?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/ed544858e3f0/ANIE-65-e17611-g003.gif?></graphic></fig><p>Our findings strongly align with the historical development of CASE systems, where the introduction of 2D NMR methods “<italic toggle="yes">literally revolutionized</italic>” structure elucidation and became “<italic toggle="yes">the cornerstone of modern chemical structure elucidation methodology</italic>”.<sup>[</sup>
+<xref rid="anie70373-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup> The substantial performance degradation observed when excluding HSQC and COSY data can be attributed to the unique structural information these modalities provide. While 1D NMR spectra can be information‐dense to the point of ambiguity due to peak overlap and complex splitting, 2D NMR experiments resolve these signals across a second dimension. This dispersion of peaks greatly reduces spectral congestion and clarifies the underlying correlations. HSQC directly reveals carbon‐hydrogen connectivity, while COSY provides crucial information about hydrogen‐hydrogen coupling relationships through molecular bonds.</p><p>Despite the importance of 2D NMR, our model demonstrates some robustness in compensating with other modalities when not all spectra are available. For instance, MMST makes up for the absence of <sup>13</sup>C spectra, which, while easy for humans to interpret, have the longest acquisition times among common NMR techniques. The minimal impact of IR spectroscopy in our ablation study should also be interpreted with caution. It is plausible that this low reliance stems from the specific simulation method used; alternative simulations or experimental data could reveal a greater contribution from IR. Furthermore, it is important to note that our ablation study involved fine‐tuning a model pre‐trained on all modalities, which may not fully reflect the potential of models trained from scratch on a reduced set of spectra. As demonstrated in other work, a model trained exclusively on IR and molecular formula can achieve reasonable performance,<sup>[</sup>
+<xref rid="anie70373-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> suggesting that a model can learn to rely more heavily on the available data if trained for that specific task from the beginning. Nevertheless, our findings strongly suggest that for a multi‐modal system like MMST, prioritizing the acquisition of HSQC and COSY spectra offers the most direct path to enhancing structure elucidation accuracy, especially when balancing time and resource constraints. While our ablation analysis used greedy sampling to isolate transformer performance from ranking effects, the substantial performance differences observed between modalities (particularly the critical importance of 2D NMR data) represent fundamental differences in the model's learned spectral embeddings that would likely be preserved or amplified in multinomial sampling scenarios.</p><p>For practical reasons and to enhance computational efficiency in subsequent experiments, we also evaluated model performance on a smaller test subset (1% of the original test set size). This validation using a reduced test subset confirms that performance trends are consistent regardless of test set size, enabling computationally efficient evaluation without compromising the reliability of our findings. As shown in Figure <xref rid="anie70373-fig-0002" ref-type="fig">2</xref>, the performance trends with this reduced dataset (labeled “All (1% data)”) closely mirror those of the full dataset, with only minor variations in metrics. The similarity in performance patterns validates our use of this smaller test set for subsequent experiments, providing a more efficient framework for model evaluation while maintaining representative results.</p></sec><sec id="anie70373-sec-0050"><title>Applicability Domain</title><p>While the model demonstrated strong performance on molecules resembling those in the training set, our objective was to assess its performance outside of this particular chemical space. It is widely acknowledged that ML models generally lack the ability to extrapolate or generalize beyond their training data,<sup>[</sup>
+<xref rid="anie70373-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="anie70373-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+<sup>]</sup> a concept known as the applicability domain.</p><p>MMST was initially trained on compounds from the ZINC database. To assess the model's performance across a broader range of molecular weights and chemical structures beyond its original training set, we conducted testing on a part of the PubChem dataset. We randomly selected three sets of 1000 molecules from PubChem (ensuring they were not in ZINC), categorized based on molecular weight ranges: 0–250 Da (set 1), 250–350 Da (set 2), and 350–500 Da (set 3). Our hypothesis was that the model would encounter challenges with sets 1 and 3, while performing moderately well on set 2, given the similarity in size to the training set. To visualize the chemical space learned by the model, we derived a single feature vector for each molecule. This per‐molecule representation was generated by processing its complete multi‐modal spectral data through the MMST encoder stack and then taking the mean of the output sequence from the final cross‐modality encoder. This vector serves as a holistic, learned representation of the molecule's overall spectroscopic signature. We then applied t‐SNE to these per‐molecule vectors to visualize the distribution of our validation sets relative to the ZINC training space (Figure <xref rid="anie70373-fig-0003" ref-type="fig">3a–c</xref>). These plots measure the similarity between data points in the feature vector based on all embeddings and represent them in two dimensions. As expected, sets 1 and 3 appeared more on the periphery, while compounds from set 2 were slightly more evenly spread. However, all three sets differed from the training molecules. This disparity is reflected in the model's performance: set 2 exhibited the best performance, with a top‐1 success rate of 43%, followed by set 1 and set 3, with 39% and 13% success rates, respectively, as illustrated in Figure <xref rid="anie70373-fig-0003" ref-type="fig">3d</xref>. From these results, we can conclude that MMST needs fine‐tuning to reach good performance on new chemical space. To dynamically adapt its applicability domain, incorporating a self‐improvement feature is essential.</p><fig position="float" fig-type="Figure" id="anie70373-fig-0003" orientation="portrait"><label>Figure 3</label><caption><p>MMST applicability domain analysis across molecular weight ranges. t‐SNE plots based on MMST feature vectors comparing chemical space distribution between ZINC training set (blue) and PubChem test sets (orange) for different molecular weight ranges: a) Set 1: 0–250 Da, b) Set 2: 250–350 Da, and c) Set 3: 350–500 Da. The plots reveal varying degrees of overlap between training and test sets, with Set 2 showing the closest distribution to the training data. d) Top‐1 accuracy of MMST on sets 1–3 and the ZINC test set for reference (where “failed” corresponds to invalid molecular structures).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ANIE-65-e17611-g002.jpg"><?image-name ANIE-65-e17611-g002.jpg?><?image-size 78539?><?image-md5 c5fc5a844ab12073e494cde098171e74?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 545?><?image-original-width 820?><?image-scaled-height 363?><?image-scaled-width 546?><?image-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/c5fc5a844ab1/ANIE-65-e17611-g002.jpg?><?thumb-name ANIE-65-e17611-g002.gif?><?thumb-size 7586?><?thumb-md5 69c90c905de67ae957c2caf5c61e3d4f?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 120?><?thumb-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/69c90c905de6/ANIE-65-e17611-g002.gif?></graphic></fig></sec><sec id="anie70373-sec-0060"><title>Improvement Cycle on Failed Predictions</title><p>The vastness of chemical space makes it impossible for any model to be trained on its entirety. To tackle this issue, we have implemented an iterative refinement cycle that enables the model to retrain itself with simulated spectra to learn about specific target regions of chemical space. This cycle incorporates a generative model designed to propose structurally similar molecules to a given target compound, thereby forming a customized dataset. We then simulate the necessary spectra for these compounds (Methods), allowing the model to expand its knowledge of the relevant chemical space. This approach enables MMST to dynamically adapt to new areas of chemical space without requiring more input data.</p><p>In short, the improvement cycle (IC) begins by generating 30 close analogues to a guess molecule (Figure <xref rid="anie70373-fig-0004" ref-type="fig">4a</xref>) using the Mol2Mol model.<sup>[</sup>
+<xref rid="anie70373-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="anie70373-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="anie70373-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="anie70373-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+<sup>]</sup> Then, the <sup>1</sup>H, <sup>13</sup>C, HSQC, COSY, and IR spectra are generated for each analogue using the corresponding neural networks and reconstruction algorithms. The simulated spectra are then used to retrain MMST and fine‐tune it on the chemical space surrounding the target molecule. The details on the implementation and performance benchmarking of the IC can be found in Supporting Information Section <xref rid="anie70373-supinfo-0001" ref-type="">2</xref>.</p><fig position="float" fig-type="Figure" id="anie70373-fig-0004" orientation="portrait"><label>Figure 4</label><caption><p>MMST improvement cycle: design and effectiveness across molecular weight ranges. a) Schematic representation of the improvement cycle for enhancing the MMST model. The key steps are analogue generation, spectra simulation, and model re‐training/fine‐tuning. b) MMST performance analysis after IC on 100 randomly selected molecules that were failed cases from each set.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ANIE-65-e17611-g001.jpg"><?image-name ANIE-65-e17611-g001.jpg?><?image-size 37620?><?image-md5 346a4e96bad7038e9b5a922ea19ac1ed?><?image-image-server-status NEVER_LOAD?><?image-original-height 456?><?image-original-width 400?><?image-scaled-height 456?><?image-scaled-width 400?><?image-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/346a4e96bad7/ANIE-65-e17611-g001.jpg?><?thumb-name ANIE-65-e17611-g001.gif?><?thumb-size 6345?><?thumb-md5 592790a2684897b94798380af9e67ed4?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 114?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/592790a26848/ANIE-65-e17611-g001.gif?></graphic></fig><p>We systematically evaluated the improvement cycle's performance across different numbers of generated analogues (10, 30, 50, and 100) to optimize the balance between computational efficiency and prediction accuracy. As detailed in Figure <xref rid="anie70373-supinfo-0001" ref-type="">S5</xref>, our analysis across multiple molecular weight ranges revealed that 30 analogues generally provided optimal performance improvements, with diminishing returns observed beyond this threshold. For the ZINC dataset, performance plateaued at 30 analogues, while larger molecules (350–500 Da) showed continued improvement with higher analogue counts. The 30‐analogue configuration was selected as it consistently delivered substantial improvements across all tested chemical spaces while maintaining computational feasibility for rapid model adaptation.</p><p>The IC demonstrated remarkable effectiveness in recovering initially failed predictions across all molecular weight ranges. After applying the cycle to 100 failed molecules from each set, we observed substantial improvements in prediction accuracy, with top‐1 success rates ranging from 57% to 72% across the sets (Figure <xref rid="anie70373-fig-0004" ref-type="fig">4b</xref>). The consistently low failure rates (≤1% for most sets) further underscore the robustness of our approach. The computational requirements for the improvement cycle are practical for routine application, with each iteration requiring 20–30 min per molecule on NVIDIA V100 GPUs. This timing encompasses the complete workflow including analogue generation via Mol2Mol, spectral simulation for all generated analogues, and model fine‐tuning. The variation in processing time primarily depends on the molecular complexity and the number of Mol2Mol iterations required to generate sufficient structural analogues for each target molecule. The refinement cycle significantly improves structure identification accuracy, with notable results even when using just 30 analogs in the targeted training. These results demonstrate that the improvement cycle effectively addresses the applicability domain limitations of the base model, successfully adapting it to new chemical spaces.</p><p>To further assess the impact of the Improvement Cycle on the model's global representational capacity, we evaluated how the finetuned model performs on the same test sets. The base model was tuned on a single, aggregated dataset of analogues derived from the failed predictions across the three PubChem sets. As detailed in Figure <xref rid="anie70373-supinfo-0001" ref-type="">S7</xref>, the results reveal a nuanced trade‐off: performance improved on the out‐of‐distribution sets (Set 1 and Set 3), but slightly decreased for Set 2, which had the most overlap with the original ZINC training data. This suggests that while the IC is highly effective for targeted recovery, applying it broadly across diverse chemical spaces can shift the model's focus, causing minor performance degradation on domains where it was already competent—a known challenge in model fine‐tuning.<sup>[</sup>
+<xref rid="anie70373-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="anie70373-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup> This reinforces the IC's primary strength as a precise, on‐demand tool for addressing specific out‐of‐distribution challenges rather than a method for general model retraining.</p><p>While the IC can correct failed predictions, understanding <italic toggle="yes">why</italic> the model fails is also valuable for building trust and guiding future development. To gain insight into the model's internal workings, we conducted a preliminary investigation into using token‐level probabilities as a proxy for prediction confidence. Our initial findings suggest that lower token probabilities may correlate with regions of structural uncertainty in the model's predictions. However, as this was not the primary focus of our study and requires more rigorous validation, this analysis is detailed in Supporting Information Section <xref rid="anie70373-supinfo-0001" ref-type="">3</xref>.</p><p>Having demonstrated MMST's capabilities with multiple spectral modalities, we sought to benchmark our approach against existing methods. Recently, Alberts et al.<sup>[</sup>
+<xref rid="anie70373-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> reported impressive results using only IR spectroscopy combined with the molecular formula for automated structure elucidation. To evaluate whether our multi‐modal approach provides advantages over single‐modality methods, we compared MMST's performance to this IR‐only baseline on the same molecular dataset.</p></sec><sec id="anie70373-sec-0070"><title>Benchmarking Against IR‐Only Structure Elucidation</title><p>To evaluate MMST's performance against established single‐modality approaches, we compared our method with the recent IR‐only structure elucidation work by Alberts et al.,<sup>[</sup>
+<xref rid="anie70373-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> which demonstrated state‐of‐the‐art results using IR spectra combined with molecular formula constraints (IR + MF). Their model was trained on a dataset of simulated IR spectra generated using molecular dynamics (MD) with the PCFF force field. This simulation approach, which requires an equilibration step for each molecule before calculating the spectrum, has practical limitations for scalability. The computational cost and the challenge of sampling the vast conformational space of larger molecules likely contributed to their decision to restrict their dataset to small molecules containing only 6–13 heavy atoms. We conducted a direct comparison by training MMST from scratch on the same molecular dataset described in their study. While the original study included additional fine‐tuning on experimental IR data, this was not feasible for our comparison due to the absence of experimental data for the other spectroscopic modalities required by MMST. Nevertheless, this simulated‐data comparison provides a robust approximation of relative model performance under controlled conditions.</p><p>The chemical space analysis revealed substantial differences between our original ZINC training set and the Alberts dataset (Figure <xref rid="anie70373-fig-0005" ref-type="fig">5a,b</xref>). The t‐SNE visualization shows distinct clustering patterns, with Albert's dataset molecules having a significantly lower average molecular weight. This distribution difference necessitated training a new MMST model from scratch rather than fine‐tuning our existing architecture, following our established two‐stage protocol: initial SMILES reconstruction training followed by multi‐modal training with spectral dropout adapted for IR‐only input (Methods). This new MMST instance still leveraged all available simulated spectral modalities (<sup>1</sup>H, <sup>13</sup>C, HSQC, COSY, IR, and MS data) collected from the Alberts dataset as its training. The primary objective of this exercise was to assess the full multi‐modal architecture's performance within this specific chemical space, not to replicate a single‐modality approach.</p><fig position="float" fig-type="Figure" id="anie70373-fig-0005" orientation="portrait"><label>Figure 5</label><caption><p>Chemical space and molecular weight comparison between ZINC and Alberts datasets. a) t‐SNE visualization of chemical space overlap between ZINC and Alberts datasets based on 1024‐bit Morgan fingerprints, showing distinct clustering patterns. b) Molecular weight distribution comparison between ZINC and Alberts datasets within the 70–370 Da range. c) Performance comparison between MMST and IR + MF baseline (Alberts et al.), with accuracy percentages above bars and correct prediction counts inside bars.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ANIE-65-e17611-g004.jpg"><?image-name ANIE-65-e17611-g004.jpg?><?image-size 128870?><?image-md5 b8d8ba51153da2dbd0ee0de6261d9f4a?><?image-image-server-status NEVER_LOAD?><?image-original-height 722?><?image-original-width 720?><?image-scaled-height 722?><?image-scaled-width 720?><?image-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/b8d8ba51153d/ANIE-65-e17611-g004.jpg?><?thumb-name ANIE-65-e17611-g004.gif?><?thumb-size 6818?><?thumb-md5 f4a138c498c276d2cd832997dc64629c?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 100?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/f4a138c498c2/ANIE-65-e17611-g004.gif?></graphic></fig><p>The comparative results demonstrate MMST's advantages over the IR + MF baseline across multiple evaluation strategies. For direct transformer comparison, MMST achieved 54.3% accuracy using greedy sampling and 50.0% using multinomial sampling versus 45.3% for the IR + MF method, demonstrating the benefit of multi‐modal learning even at the raw model level. To compare the raw transformers' output more comprehensively, we examined different sample sizes and model performance, excluding ranking from the MMST procedure, studying the ability of each transformer to produce the target molecule within a pool of samples of different sizes (results are collected in Figure <xref rid="anie70373-fig-0005" ref-type="fig">5c</xref>). Even without HSQC ranking, MMST's multinomial sampling strategies consistently outperformed the IR + MF baseline across all sampling sizes. The performance progression across multinomial sampling ranks (sample size = 1: 50.0% (MMST) and 45.3% (IR + MF) to sample size = 10: 84.0% (MMST) and 78.5% (IR + MF)) illustrates the value of generating diverse molecular candidates. These improvements demonstrate that training on multiple spectroscopic modalities provides advantages for learning complex spectral‐structure relationships. The substantial gain from post‐hoc HSQC ranking (achieving 83.9% top‐1 accuracy) demonstrates that when the correct molecule appears among the multinomial candidates, it can be effectively identified through spectral matching, significantly boosting the effective top‐1 accuracy of the multinomial sampling approach.</p><p>Having established MMST's competitive performance against state‐of‐the‐art methods using simulated data, we next sought to evaluate its robustness under real‐world experimental conditions.</p></sec><sec id="anie70373-sec-0080"><title>Experimental Validation</title><p>MMST was trained exclusively on simulated data and had never encountered real experimental spectra during training. To evaluate its performance under real‐world conditions, we gathered 34 compounds (Figure <xref rid="anie70373-supinfo-0001" ref-type="">S8</xref>) along with all necessary experimental data modalities (<sup>1</sup>H, <sup>13</sup>C, HSQC, COSY, IR, and MS). These compounds were selected from a previously published dataset<sup>[</sup>
+<xref rid="anie70373-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>]</sup> with careful manual peak picking and validation to ensure data quality. Compounds with unclear assignments, artifacts, or inconsistent spectral features were excluded, as these would pose challenges even for expert manual structure elucidation.</p><p>The experimental spectra underwent manual peak picking and curation to remove clear artifacts, following established practices in computational spectroscopy applications.<sup>[</sup>
+<xref rid="anie70373-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="anie70373-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="anie70373-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="anie70373-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+<sup>]</sup> While evaluating model robustness against spectral noise and artifacts represents important future work, our approach focuses on demonstrating fundamental multi‐modal advantages under controlled experimental conditions.</p><p>We expected a slight decline in accuracy compared to MMST's baseline performance with simulated spectra and a more significant drop when using experimental inputs. However, we aimed to leverage the IC to enhance the model's performance in these challenging scenarios.</p><p>As shown in Figure <xref rid="anie70373-fig-0006" ref-type="fig">6a</xref>, the baseline MMST model achieved promising results when provided with simulated spectra for these molecules as input, correctly identifying 58% of compounds in top‐1 predictions, with marginal improvement in top‐10 (61%) ranking. However, when tested on experimental spectra, the performance dropped significantly, resulting in no correct predictions in top‐1 or top‐3, and only 3% in top‐10 ranking.</p><fig position="float" fig-type="Figure" id="anie70373-fig-0006" orientation="portrait"><label>Figure 6</label><caption><p>Experimental validation of MMST performance and improvement cycle effectiveness. a) Performance comparison of MMST across different experimental conditions. The baseline MMST and (IC) accuracies are shown for both simulated and experimental data. The IC was evaluated in two scenarios: using the target molecule directly (“on target”) and using a structural analogue (“on analogue”) as the starting point. b) Examples of molecules that are part of the experimental validation set: target and its analogues.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="ANIE-65-e17611-g007.jpg"><?image-name ANIE-65-e17611-g007.jpg?><?image-size 77204?><?image-md5 2e235c13b9bfeeb9eedaa19723476fad?><?image-image-server-status NEVER_LOAD?><?image-original-height 560?><?image-original-width 720?><?image-scaled-height 560?><?image-scaled-width 720?><?image-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/2e235c13b9bf/ANIE-65-e17611-g007.jpg?><?thumb-name ANIE-65-e17611-g007.gif?><?thumb-size 5762?><?thumb-md5 db5fc9091a997096105cf22839e204eb?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 102?><?thumb-cloudpmc-urn urn:cdn:blobs/bd6d/12790320/db5fc9091a99/ANIE-65-e17611-g007.gif?></graphic></fig><p>This dramatic performance decline can be attributed to the substantial chemical space differences between the experimental validation molecules and the training data, as illustrated in Figure <xref rid="anie70373-supinfo-0001" ref-type="">S11</xref>, which shows distinct clustering patterns between the experimental and simulated datasets using per‐molecule representations derived from the MMST encoder in t‐SNE space. The experimental molecules cluster outside the training data distribution, whereas the simulated spectra patterns remain within the distribution, explaining the superior performance on simulated examples compared to experimental data as inputs.</p><p>We experimented with two approaches to bridge this gap, simulating real‐world structure elucidation scenarios: one where the IC was initiated using the exact target molecules (IC on target) and another using regio‐isomers as starting points, referred to as IC on analogue. The latter approach mimics a common challenge in structure elucidation where chemists might initially propose a plausible but incorrect molecule based on preliminary spectral analysis or knowledge of the reagents used in the synthesis and potential side‐products. Figure <xref rid="anie70373-fig-0006" ref-type="fig">6b</xref> illustrates a few examples of target molecules and their analogues used for the refinement cycles (more structures are shown in Figure <xref rid="anie70373-supinfo-0001" ref-type="">S9</xref>).</p><p>The IC on target approach demonstrated remarkable success with simulated data, reaching 97% accuracy for top‐1 predictions and perfect accuracy (100%) for both top‐3 and top‐10 rankings. More importantly, when applied to experimental data, the model's performance improved substantially, achieving 31% accuracy in top‐1 predictions and 56% in top‐3 rankings, with 81% of correct structures appearing within the top‐10 predictions. Despite only being trained on simulated spectra, the MMST model is able to make correct predictions of molecular structures when provided with experimental spectra, without any specific fine‐tuning on experimental data. Further, this clearly demonstrates that whatever limitations training based on simulated spectra may bring, the ability to expand the domain of applicability of the model on the fly represents a key advantage.</p><p>The IC on analogue approach, starting from regioisomers of the target molecules, proved particularly interesting as it represents a more realistic scenario in structure elucidation workflows. The experimental molecules represent structurally challenging cases with median Tanimoto similarity of 0.596 between target molecules and their regiosiosmers (Figures <xref rid="anie70373-supinfo-0001" ref-type="">S12</xref> and <xref rid="anie70373-supinfo-0001" ref-type="">13</xref>), indicating meaningfully different structural arrangements. These analogues were generated through systematic manual modification of functional group connectivity patterns while preserving molecular weight and formula, as detailed in the Methods section (experimental evaluation of MMST). Despite initiating the IC with incorrect structural assumptions, the model still achieved significant improvements over the baseline. With simulated data, MMST reached 53% top‐1 and 56% top‐3 accuracy, while for experimental data, it achieved 12% and 38% top‐1 and top‐3 accuracy, respectively. This experiment demonstrates not only the model's adaptability but also its capability to overcome initial structural misconceptions—a common challenge in structure elucidation. Starting from a wrong regioisomer, the model could still identify the correct structural isomer among its top predictions, highlighting MMST's potential as a powerful tool for validating or correcting initial structural hypotheses in real‐world applications.</p><p>To facilitate the practical application of these insights, we have implemented the full improvement cycle workflow as a GUI in the form of an HTML website. This interface allows users to compare simulated spectra of generated molecules with experimental data and includes preliminary token probabilities as explainability visualizations for suggested molecules that can be further explored by users. The code is provided on GitHub, and the user manual is provided in the Supporting Information Section <xref rid="anie70373-supinfo-0001" ref-type="">4</xref>, offering chemists a powerful tool to elucidate structures based on our MMST model.</p></sec></sec><sec id="anie70373-sec-0090"><title>Conclusion</title><p>In this study, we developed the MultiModalSpectralTransformer (MMST) model, an innovative architecture for molecular structure elucidation that integrates multiple spectroscopic modalities, including NMR, IR, and MS data. Our research shows that integrating diverse spectral data improves molecular structure prediction accuracy. By applying an HSQC ranking methodology to multinomial sampling candidates, we achieved a 72% top‐1 accuracy rate for correct structural predictions with the baseline model. We observed that the accuracy of the model is limited principally by the applicability domain of the training data, with degraded performance when generalizing to molecules substantially larger or smaller than those it was trained on. To counteract this, we implemented a robust data generation and simulation pipeline and an iterative retraining cycle, enabling effective performance on chemistry outside of the original training distribution. Remarkably, applying this method to experimental spectra revealed good predictive power despite training the model on simulated data exclusively. The compounds used in the test were complex molecules that have billions of isomers, and still, MMST was able to maintain substantial predictive power even with incorrect starting guesses for the refinement protocol.</p><p>These results suggest that the inherent differences between simulated and experimental spectra are less important than having appropriate coverage of related structures in the model. While there is potential for further improvement through increased experimental data training and automated peak‐picking, the current model already serves as a powerful tool for chemists, bridging the gap between simulated and experimental data. Its adaptability makes it particularly valuable for real‐world applications where perfect initial structural information may not be available, representing a significant advancement in automated structure elucidation.</p></sec><sec sec-type="COI-statement" id="anie70373-sec-0110"><title>Conflict of Interests</title><p>The authors declare no conflict of interest.</p></sec><sec id="anie70373-sec-0120"><title>Author Contributions</title><p>
+<bold>M.P</bold>. developed the methodology, implemented the data generation pipeline, conducted experiments, performed formal analysis, data curation, and investigation, developed and finalized the HTML website, and drafted the initial manuscript. <bold>A.T</bold>. supervised the project, provided guidance, co‐wrote and edited the manuscript, and contributed to figure preparation. <bold>J.P.J</bold>. and <bold>J.M.G</bold>. supervised the project and provided critical revisions to the manuscript. <bold>R.J.L</bold>. provided expertise on NMR‐related topics, reviewed and corrected the manuscript, and provided feedback. <bold>M.J.J</bold>. reviewed the manuscript and provided feedback. <bold>I.L</bold>. contributed to generating the HTML website.</p></sec><sec sec-type="data-availability" id="anie70373-sec-0150"><title>Data and Code Availability</title><p>The code for this study is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/mpriessner/MultiModalSpectralTransformer" ext-link-type="uri">https://github.com/mpriessner/MultiModalSpectralTransformer</ext-link>. The simulated data used for training the networks can be downloaded from Zenodo (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.5281/zenodo.16076914" ext-link-type="uri">https://doi.org/10.5281/zenodo.16076914</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.5281/zenodo.17284940" ext-link-type="uri">https://doi.org/10.5281/zenodo.17284940</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.5281/zenodo.16257786" ext-link-type="uri">https://doi.org/10.5281/zenodo.16257786</ext-link>).</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="anie70373-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="anie70373-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ANIE-65-e17611-s001.pdf" position="float" orientation="portrait"><?suppdata-name ANIE-65-e17611-s001.pdf?><?suppdata-size 4688178?><?suppdata-md5 e3f6cf6ba3fd8cfa94da22fb4e516894?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:bd6d/12790320/e3f6cf6ba3fd/ANIE-65-e17611-s001.pdf?></media></supplementary-material></sec></body><back><ack id="anie70373-sec-0100"><title>Acknowledgements</title><p>The authors gratefully acknowledge AstraZeneca for their support and funding of the Postdoctoral position, instrumental in the success of this research.</p></ack><sec sec-type="data-availability" id="anie70373-sec-0140"><title>Data Availability Statement</title><p>The data that support the findings of this study are openly available in Zenodo at [DOI], reference number 16076914.</p></sec><ref-list id="anie70373-bibl-0001"><ref id="anie70373-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="anie70373-cite-0002">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mullin</surname>
+</string-name>, <source>C&amp;EN Global Enterprise</source>
+<year>2021</year>, <volume>99</volume>, <fpage>28</fpage>–<lpage>33</lpage>, <pub-id pub-id-type="doi">10.1021/cen-09911-cover</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="anie70373-cite-0003">
+<string-name name-style="western">
+<given-names>J.‐M.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐Z.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.‐M.</given-names>
+<surname>Mo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Fang</surname>
+</string-name>, <source>Artif. Intell. Chem.</source>
+<year>2024</year>, <volume>2</volume>, <elocation-id>100057</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.aichem.2024.100057</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="anie70373-cite-0004">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Hein</surname>
+</string-name>, <source>Nat. Synth.</source>
+<year>2023</year>, <volume>2</volume>, <fpage>464</fpage>–<lpage>466</lpage>, <pub-id pub-id-type="doi">10.1038/s44160-023-00335-1</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="anie70373-cite-0005">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Vervoort</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Goossens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Baeten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Chen</surname>
+</string-name>, <source>Anal. Sci. Adv.</source>
+<year>2021</year>, <volume>2</volume>, <fpage>109</fpage>–<lpage>127</lpage>, <pub-id pub-id-type="doi">10.1002/ansa.202000155</pub-id>.<pub-id pub-id-type="pmid">38716456</pub-id>
+<pub-id pub-id-type="pmcid">PMC10989611</pub-id></mixed-citation></ref><ref id="anie70373-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="anie70373-cite-0006">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Elyashberg</surname>
+</string-name>, <source>TrAC, Trends Anal. Chem.</source>
+<year>2015</year>, <volume>69</volume>, <fpage>88</fpage>–<lpage>97</lpage>, <pub-id pub-id-type="doi">10.1016/j.trac.2015.02.014</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0006"><label>6</label><mixed-citation publication-type="book" id="anie70373-cite-0007">
+<string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Klein</surname>
+</string-name>, <source>Organic Chemistry</source>, <publisher-name>Wiley</publisher-name>, <publisher-loc>Hoboken</publisher-loc>
+<year>2020</year>.</mixed-citation></ref><ref id="anie70373-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="anie70373-cite-0008">
+<string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Oh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Lee</surname>
+</string-name>, <source>Arch. Pharm. Res.</source>
+<year>2020</year>, <volume>43</volume>, <fpage>1114</fpage>–<lpage>1127</lpage>, <pub-id pub-id-type="doi">10.1007/s12272-020-01277-4</pub-id>.<pub-id pub-id-type="pmid">33123961</pub-id>
+</mixed-citation></ref><ref id="anie70373-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="anie70373-cite-0009">
+<string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Rowlands</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Jonsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Goodman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. W. A.</given-names>
+<surname>Howe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Czechtizky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Leek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Lewis</surname>
+</string-name>, <source>Chem. Sci.</source>
+<year>2025</year>, <pub-id pub-id-type="doi">10.1039/D5SC06866E</pub-id>.<pub-id pub-id-type="pmcid">PMC12530135</pub-id><pub-id pub-id-type="pmid">41111534</pub-id></mixed-citation></ref><ref id="anie70373-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="anie70373-cite-0010">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Griffiths</surname>
+</string-name>, <source>Magn. Reson. Chem.</source>
+<year>2000</year>, <volume>38</volume>, <fpage>444</fpage>–<lpage>451</lpage>, <pub-id pub-id-type="doi">10.1002/1097-458X(200006)38:6&lt;444::AID-MRC673&gt;3.0.CO;2-Z</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="anie70373-cite-0011">
+<string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Burns</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. P.</given-names>
+<surname>Mazzola</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. F.</given-names>
+<surname>Reynolds</surname>
+</string-name>, <source>Nat. Prod. Rep.</source>
+<year>2019</year>, <volume>36</volume>, <fpage>919</fpage>–<lpage>933</lpage>, <pub-id pub-id-type="doi">10.1039/C9NP00007K</pub-id>.<pub-id pub-id-type="pmid">30994691</pub-id>
+</mixed-citation></ref><ref id="anie70373-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="anie70373-cite-0012">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kuhn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Jesus</surname>
+</string-name> , <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Borges</surname>
+</string-name>, <source>Encyclopedia</source>
+<year>2024</year>, <volume>4</volume>, <fpage>1568</fpage>–<lpage>1580</lpage>, <pub-id pub-id-type="doi">10.3390/encyclopedia4040102</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="anie70373-cite-0013">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Guan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. V.</given-names>
+<surname>Shree Sowndarya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Gallegos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. C.</given-names>
+<suffix>St.</suffix>
+<surname>John</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Paton</surname>
+</string-name>, <source>Chem. Sci.</source>
+<year>2021</year>, <volume>12</volume>, <fpage>12012</fpage>–<lpage>12026</lpage>, <pub-id pub-id-type="doi">10.1039/D1SC03343C</pub-id>.<pub-id pub-id-type="pmid">34667567</pub-id>
+<pub-id pub-id-type="pmcid">PMC8457395</pub-id></mixed-citation></ref><ref id="anie70373-bib-0013"><label>13</label><mixed-citation publication-type="miscellaneous" id="anie70373-cite-0014">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alberts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Schilter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zipoli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Hartrampf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Laino</surname>
+</string-name>, Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Curran Associates, Inc., pp. 125780–125808, 2024. DOI: <pub-id pub-id-type="doi">10.52202/079017-3996</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="anie70373-cite-0015">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Qu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Orekhov</surname>
+</string-name>, <source>Angew. Chem. Int. Ed.</source>
+<year>2020</year>, <volume>59</volume>, <fpage>10297</fpage>–<lpage>10300</lpage>, <pub-id pub-id-type="doi">10.1002/anie.201908162</pub-id>.<pub-id pub-id-type="pmid">31490596</pub-id></mixed-citation></ref><ref id="anie70373-bib-0015"><label>15</label><mixed-citation publication-type="miscellaneous" id="anie70373-cite-0016">University of Cologne, NMRShiftDB, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://nmrshiftdb.nmr.uni-koeln.de/" ext-link-type="uri">https://nmrshiftdb.nmr.uni‐koeln.de/</ext-link>. Accessed Nov. 13th 2025.</mixed-citation></ref><ref id="anie70373-bib-0016"><label>16</label><mixed-citation publication-type="miscellaneous" id="anie70373-cite-0017">National Institute of Advanced Industrial Science and Technology (AIST). Spectral Database for Organic Compounds (SDBS), <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://sdbs.db.aist.go.jp" ext-link-type="uri">https://sdbs.db.aist.go.jp</ext-link>. Accessed Nov. 13th 2025.</mixed-citation></ref><ref id="anie70373-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="anie70373-cite-0018">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Elyashberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Argyropoulos</surname>
+</string-name>, <source>Magn. Reson. Chem.</source>
+<year>2021</year>, <volume>59</volume>, <fpage>669</fpage>–<lpage>690</lpage>, <pub-id pub-id-type="doi">10.1002/mrc.5115</pub-id>.<pub-id pub-id-type="pmid">33197069</pub-id>
+</mixed-citation></ref><ref id="anie70373-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="anie70373-cite-0019">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Elyashberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Williams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Blinov</surname>
+</string-name>, <source>Nat. Prod. Rep.</source>
+<year>2010</year>, <volume>27</volume>, <fpage>1296</fpage>, <pub-id pub-id-type="doi">10.1039/c002332a</pub-id>.<pub-id pub-id-type="pmid">20480119</pub-id>
+</mixed-citation></ref><ref id="anie70373-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="anie70373-cite-0020">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. M.</given-names>
+<surname>Rotskoff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Kanan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. E.</given-names>
+<surname>Markland</surname>
+</string-name>, <source>ACS Cent. Sci.</source>
+<year>2024</year>, <volume>10</volume>, <fpage>2162</fpage>–<lpage>2170</lpage>, <pub-id pub-id-type="doi">10.1021/acscentsci.4c01132</pub-id>.<pub-id pub-id-type="pmid">39634219</pub-id>
+<pub-id pub-id-type="pmcid">PMC11613330</pub-id></mixed-citation></ref><ref id="anie70373-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="anie70373-cite-0021">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alberts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Laino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Vaucher</surname>
+</string-name>, <source>Commun. Chem.</source>
+<year>2024</year>, <volume>7</volume>, <fpage>1</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.1038/s42004-024-01341-w</pub-id>.<pub-id pub-id-type="pmid">39550488</pub-id>
+<pub-id pub-id-type="pmcid">PMC11569215</pub-id></mixed-citation></ref><ref id="anie70373-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="anie70373-cite-0022">
+<string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. P.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. K.</given-names>
+<surname>Liu</surname>
+</string-name>, <source>Anal. Chem.</source>
+<year>2024</year>, <volume>96</volume>, <fpage>7959</fpage>–<lpage>7975</lpage>, <pub-id pub-id-type="doi">10.1021/acs.analchem.4c01639</pub-id>.<pub-id pub-id-type="pmid">38662943</pub-id>
+</mixed-citation></ref><ref id="anie70373-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="anie70373-cite-0023">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kroll</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ranjan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Lercher</surname>
+</string-name>, <source>PLoS Comput. Biol.</source>
+<year>2024</year>, <volume>20</volume>, <elocation-id>e1012100</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pcbi.1012100</pub-id>.<pub-id pub-id-type="pmid">38768223</pub-id>
+<pub-id pub-id-type="pmcid">PMC11142704</pub-id></mixed-citation></ref><ref id="anie70373-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="anie70373-cite-0024">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alberts</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Zipoli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Vaucher</surname>
+</string-name>, <source>ChemRxiv.</source>
+<year>2023</year>, <italic toggle="yes">ChemRxiv</italic>. 2023, <pub-id pub-id-type="doi">10.26434/CHEMRXIV-2023-8WXCZ</pub-id>. <italic toggle="yes">Preprint</italic>.</mixed-citation></ref><ref id="anie70373-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="anie70373-cite-0025">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Priessner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Lewis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Johansson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Goodman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Janet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tomberg</surname>
+</string-name>, <source>J. Chem. Inf. Model.</source>
+<year>2023</year>, <volume>64</volume>, <fpage>34</fpage>, <pub-id pub-id-type="doi">10.1021/acs.jcim.3c01735</pub-id>.<pub-id pub-id-type="pmid">38533705</pub-id></mixed-citation></ref><ref id="anie70373-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="anie70373-cite-0026">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dodds</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Löhr</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tibo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Engkvist</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Janet</surname>
+</string-name>. <source>Chem. Sci.</source>
+<year>2024</year>, <volume>15</volume>, <fpage>4146</fpage>–<lpage>4160</lpage>, <pub-id pub-id-type="doi">10.1039/D3SC04653B</pub-id>.<pub-id pub-id-type="pmid">38487235</pub-id>
+<pub-id pub-id-type="pmcid">PMC10935729</pub-id></mixed-citation></ref><ref id="anie70373-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="anie70373-cite-0027">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Loeffler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tibo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Janet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Voronov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Mervin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Engkvist</surname>
+</string-name>, <source>J. Cheminform.</source>
+<year>2024</year>, <volume>16</volume>, <fpage>1</fpage>–<lpage>16</lpage>, <pub-id pub-id-type="doi">10.1186/s13321-024-00812-5</pub-id>.<pub-id pub-id-type="pmid">38383444</pub-id>
+<pub-id pub-id-type="pmcid">PMC10882833</pub-id></mixed-citation></ref><ref id="anie70373-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="anie70373-cite-0028">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Xiong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hu</surname>
+</string-name>, <source>Comput. Mater. Sci.</source>
+<year>2020</year>, <volume>171</volume>, <elocation-id>109203</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.commatsci.2019.109203</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="anie70373-cite-0029">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rubungo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Persaud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Choudhary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>DeCost</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Dieng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hattrick‐Simpers</surname>
+</string-name>, <source>Commun. Mater.</source>
+<year>2025</year>, <volume>6</volume>, <fpage>9</fpage>, <pub-id pub-id-type="doi">10.1038/s43246-024-00731-w</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="anie70373-cite-0030">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ranjan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Singh</surname>
+</string-name>, <source>Expert Syst Appl.</source>
+<year>2025</year>, <volume>267</volume>, <elocation-id>125997</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.eswa.2024.125997</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="anie70373-cite-0031">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kirkpatrick</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pascanu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rabinowitz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Veness</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Desjardins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rusu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Milan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Quan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ramalho</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Grabska‐Barwinska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hassabis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Clopath</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kumaran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hadsell</surname>
+</string-name>, <source>Proc. Natl. Acad. Sci. USA.</source>
+<year>2017</year>, <volume>114</volume>, <fpage>3521</fpage>–<lpage>3526</lpage>, <pub-id pub-id-type="doi">10.1073/pnas.1611835114</pub-id>.<pub-id pub-id-type="pmid">28292907</pub-id>
+<pub-id pub-id-type="pmcid">PMC5380101</pub-id></mixed-citation></ref><ref id="anie70373-bib-0031"><label>31</label><mixed-citation publication-type="miscellaneous" id="anie70373-cite-0032">
+<string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Lewis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Rowlands</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. R.</given-names>
+<surname>Jonsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Goodman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Howe</surname>
+</string-name>, <italic toggle="yes">Chem. Sci</italic>. <year>2024</year>, <pub-id pub-id-type="doi">10.1039/D5SC06866E</pub-id>.<pub-id pub-id-type="pmcid">PMC12530135</pub-id><pub-id pub-id-type="pmid">41111534</pub-id></mixed-citation></ref><ref id="anie70373-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="anie70373-cite-0033">
+<string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Hansen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bruschweiler‐Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Brüschweiler</surname>
+</string-name>, <source>Nat. Commun.</source>
+<year>2021</year>, <volume>12</volume>, <fpage>1</fpage>–<lpage>13</lpage>, <pub-id pub-id-type="doi">10.1038/s41467-021-25496-5</pub-id>.<pub-id pub-id-type="pmid">34471142</pub-id>
+<pub-id pub-id-type="pmcid">PMC8410766</pub-id></mixed-citation></ref><ref id="anie70373-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="anie70373-cite-0034">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Lemm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Falk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Cd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Anatole Von Lilienfeld</surname>
+</string-name>, <source>Digit. Discov.</source>
+<year>2024</year>, <volume>3</volume>, <fpage>136</fpage>–<lpage>144</lpage>, <pub-id pub-id-type="doi">10.1039/d3dd00132f</pub-id>.</mixed-citation></ref><ref id="anie70373-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="anie70373-cite-0035">
+<string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Hansen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bruschweiler‐Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Brüschweiler</surname>
+</string-name>, <source>J. Biomol. NMR.</source>
+<year>2022</year>, <volume>76</volume>, <fpage>49</fpage>–<lpage>57</lpage>, <pub-id pub-id-type="doi">10.1007/s10858-022-00393-1</pub-id>.<pub-id pub-id-type="pmid">35389128</pub-id>
+<pub-id pub-id-type="pmcid">PMC9246764</pub-id></mixed-citation></ref><ref id="anie70373-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="anie70373-cite-0036">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Liao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Liang</surname>
+</string-name>, <source>Pet. Sci.</source>
+<year>2022</year>, <volume>19</volume>, <fpage>581</fpage>–<lpage>593</lpage>, <pub-id pub-id-type="doi">10.1016/j.petsci.2022.02.001</pub-id>.</mixed-citation></ref></ref-list></back></article>
